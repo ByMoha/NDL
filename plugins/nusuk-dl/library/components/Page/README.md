@@ -20,7 +20,7 @@ Renders a template: an ordered list of sections (patterns) and the bottom bar. I
 | `rawdah-landing` | featured-header · upcoming-requests · categories (products) · categories (faces) · cards-slider · guide · services-box · cards-list · bottom bar |
 | `rawdah-landing-full` | featured-header · upcoming-requests · categories · cards-slider · cards-slider (grid) · category-chips · guide · playlist · bento-grid · services-box · list-side-by-side · cards-list · leaderboard · bottom bar |
 
-The JSON is in `templates/rawdah-landing.json` and as `NusukDL.templates`.
+The JSON is in `templates/rawdah-landing.json` and as `NDL.templates`.
 
 ## Section model
 

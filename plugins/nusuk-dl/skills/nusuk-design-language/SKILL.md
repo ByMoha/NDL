@@ -5,7 +5,7 @@ description: "Nusuk Design Language: use for any Nusuk concept, deck, design, pr
 
 # Nusuk Design Language (DL) · skill
 
-Version 3.8.0 · 27 November 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.9.0 · 1 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -227,7 +227,7 @@ The chat is one aspect of this skill, a **Proposed lane** of the DL built from F
 | `reference/components.md` | Every component's card in one file (search `# <Name>`, e.g. `# StatusSheet`): props, variants, use, don't, accessibility, the Figma set it mirrors |
 | `reference/brand.md`, `reference/writing.md`, `reference/behaviour.md`, `reference/dx-practice.md`, `reference/targets-and-kpis.md`, `reference/devices-accessibility.md`, `reference/using-with-claude.md` | The design system's own sections, word for word (DESIGN.md carries their rules) |
 | `assets/logos/` | The Nusuk logo in ink, white and gold (SVG); clear space and misuse rules are in `reference/brand.md` |
-| `assets/bundle.js`, `assets/bundle.css`, `assets/tokens.css`, `assets/starter.html` | Building a prototype with the coded components (React 18, `window.NusukDL`) |
+| `assets/bundle.js`, `assets/bundle.css`, `assets/tokens.css`, `assets/starter.html` | Building a prototype with the coded components (React 18, `window.NDL`) |
 | `scripts/figma-count-behind.js`, `scripts/figma-accept-updates.js` | Carrying a library update into other Figma files, safely |
 | `../../library/` (the plugin's library folder; also on GitHub https://github.com/ByMoha/NDL › plugins/nusuk-dl/library) | The full DL tree this skill condenses: one folder per component with its preview page, the coded package, every migration and the developer handoff. The skill carries the cards, chat cards and migrations as one file each so it stays light to load |
 

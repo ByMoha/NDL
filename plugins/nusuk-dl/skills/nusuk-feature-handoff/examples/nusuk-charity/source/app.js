@@ -2,7 +2,7 @@
    Source: Figma 🌱 Nusuk Charity (cBtXOQA9rgnQVmCMgx3UA8), section 87401:38512 + Payment Confirmation 87427:7523.
    A reducer drives the flow; #stage hashes replay it. All data is sample data. */
 (function () {
-  var N = window.NusukDL, h = React.createElement, useReducer = React.useReducer, useEffect = React.useEffect, useRef = React.useRef;
+  var N = window.NDL, h = React.createElement, useReducer = React.useReducer, useEffect = React.useEffect, useRef = React.useRef;
   var IMG = window.IMG || {};
   var FIG = 'https://www.figma.com/design/cBtXOQA9rgnQVmCMgx3UA8/?node-id=';
 

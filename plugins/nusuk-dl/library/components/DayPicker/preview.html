@@ -5,7 +5,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage white" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   var st = [['Unselected', 'unselected'], ['Disabled', 'disabled'], ['Current Date', 'current'], ['Selected Date', 'selected']];
   var av = ['almost-full', 'available', 'filling-up', 'not-available'];
   var cells = st.map(function (s) { return h('span', { key: 'h' + s[1], className: 'h' }, s[0]); });

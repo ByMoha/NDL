@@ -18,7 +18,7 @@ A field with every Nusuk input type: input, text area, search, select, multi sel
 - **Credit Card** is two rows divided by an Ivory line: card number, then expiry | security code.
 - **Avatar** puts the 42 picture with its Positive badge at the start.
 - **OTP** boxes share the width, 8 apart.
-- **Error Messages Content** (27 approved Arabic errors) ships as `NusukDL.ERROR_MESSAGES`; pass `errorType` (Figma name, e.g. `"Name Min10"`, `"ID Length"` with `errorValue`).
+- **Error Messages Content** (27 approved Arabic errors) ships as `NDL.ERROR_MESSAGES`; pass `errorType` (Figma name, e.g. `"Name Min10"`, `"ID Length"` with `errorValue`).
 
 **14 November 2026:** 12 types × Status × Filled; Error adds the 20-high Hint 8 under the field.
 

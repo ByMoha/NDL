@@ -4,7 +4,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage col" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(N.StepCard,{status:'completed',number:1,title:'التأشيرة',tag:'مكتمل',description:'صدرت التأشيرة.'}),h(N.StepCard,{status:'current',number:2,title:'تصريح العمرة',description:'اختر موعدًا لأداء العمرة.',action:'احجز التصريح'}),h(N.StepCard,{status:'disabled',number:3,title:'السكن'})));
 </script>
 </body>

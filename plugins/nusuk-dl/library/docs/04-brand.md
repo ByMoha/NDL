@@ -182,11 +182,11 @@ A blue-tone-only correction changes hue/chroma while preserving light/dark value
 
 ### Creation and refinement
 
-Use built-in Imagegen for raster painting. Assign references clear roles: painting/palette, exact edit target and necessary subject geometry. For a continuation, preserve the selected crop, pose, scale and layout unless a change is requested. Reconstructing from scratch changes the painting rather than the agreed composition.
+Use built-in Imagegen for raster painting, with the references attached. Never paint from text alone: a text-only generator (Figma's `generate_image` is one) never sees the library, so when no tool that takes the references is available, say so and ask for one, such as Weave linked to Figma, instead of falling back (27 November 2026). Assign references clear roles: painting/palette, exact edit target and necessary subject geometry. For a continuation, preserve the selected crop, pose, scale and layout unless a change is requested. Reconstructing from scratch changes the painting rather than the agreed composition.
 
 Keep bounded edits local. In a colour-only step, do not darken shadows; in a position-only step, move the subject and its grounding shadow without redesigning the scene. A blank folded map remains unmarked unless information is requested.
 
-Inspect the actual output for reference resemblance, one focus, economical construction, intact geometry, soft supporting forms, natural lost edges and correct colour. Refine observed mismatches, normally within two focused passes. Report remaining limitations accurately. Save the final artwork separately with its prompt and concise QA record; add new references only when requested.
+Inspect the actual output beside its named references for reference resemblance, one focus, economical construction, intact geometry, soft supporting forms, natural lost edges and correct colour; it fails when the viewpoint, the light or the crowd differs from them, whatever the colour match says. Refine observed mismatches, normally within two focused passes. Report remaining limitations accurately. Save the final artwork separately with its prompt and concise QA record; add new references only when requested.
 
 ## Iconography
 

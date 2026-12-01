@@ -4,6 +4,33 @@ For developers and coding agents. Newest first. Figma is the source of truth; re
 
 Sizes are pt on iOS and dp on Android: 1 Figma px = 1 pt = 1 dp; text is sp on Android. The values are also shipped as code: `native/NusukTokens.swift` and `native/NusukTokens.kt`. How to use them: *iOS and Android handoff*.
 
+## 1 December 2026, 16:00 (the name is NDL: repository, marketplace and code) · DESIGN.md 3.9.0 · tokens 3.12 unchanged
+
+**Figma:** no library file changed. The name follows the repository, renamed to [ByMoha/NDL](https://github.com/ByMoha/NDL) on 18 November; on 1 December the DL Advisor asked for NDL everywhere (DL-47).
+
+### Changed: the name
+
+- **Code:** the coded library is `window.NDL` (`NDL.Button`, `NDL.Page({ template })`, `NDL.strings`, `NDL.setLang('en')`, `NDL.templates`, `NDL.ERROR_MESSAGES`), and the bundle's namespace is `NDL`. The old global stays as an alias of `window.NDL`, typed as deprecated in `index.d.ts`, so pages and Claude Design boards built before 3.9.0 keep running; it goes at 4.0. Every component preview, the starter page and the Charity example use `window.NDL`.
+- **Repository and marketplace:** every install step, link and README names https://github.com/ByMoha/NDL, and the plugin's marketplace file points there. Claude Code: `/plugin marketplace add https://github.com/ByMoha/NDL`, then `/plugin install nusuk-dl@nusuk-dl`; the plugin keeps its name, `nusuk-dl`. claude.ai keeps the name a marketplace had when it was added, so an account or organization that added the repository before the rename lists it under the old name until it removes the marketplace and adds https://github.com/ByMoha/NDL again (F135).
+- **Docs:** every module, card, guide page, release note and earlier change-log entry now says NDL, and the Arabic guide follows.
+- **Nusuk AI chat 2.9.3:** loads the DL as `window.NDL`; nothing else changed.
+
+### Changed: the visual system (Moha's Hateem chat, 27 November)
+
+- `nusuk-visual-system` and design system › Brand: a painting is made with the references attached, never from text alone (a text-only generator such as Figma's `generate_image` never sees the library); when no tool takes the references, say so and ask (Weave linked to Figma). QA puts the output beside its named references and fails it on viewpoint, light or crowd, whatever the colour match says. `LEARNINGS.md` records the case.
+
+### Changed: process
+
+- `RELEASE.md`, the release tools and plugin health use the new name; plugin health checks that `window.NDL` exists and that the alias is still in `bundle.js` and `index.d.ts`.
+
+### iOS
+
+- No change: native code never used the web global.
+
+### Android
+
+- No change: native code never used the web global.
+
 ## 27 November 2026, 02:30 (the 19–26 November rounds: Navigation, Cards, Chips, Inputs, Tabs and Chat UI; NusukCard, QuoteWidget, SupportSheet, LoginForm, Device; seventeen skills) · DESIGN.md 3.8.0 · tokens 3.12 unchanged
 
 **Figma:** [🧭 Navigation](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-24950) (Toolbar, Connected Shorts [70356-11383](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70356-11383), [Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), [Support Bottom Sheet](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=69401-7457), [Direction Sheet](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25104)) · [🃏 Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70838-7738) (Nusuk Cards; [Quote Widget](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70337-6095), [Hints Widget](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70306-7523), [Request Card Status](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68492-1271), [Request Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281)) · [🍟 Chips](https://www.figma.com/design/VVGHy0fAHuPqL6dhBD5Ai6/?node-id=72392-427) · [⌨️ Inputs](https://www.figma.com/design/DATayAnynnSQqdJQLAi7DR/?node-id=68394-7766) (Input; [Error Messages Content](https://www.figma.com/design/DATayAnynnSQqdJQLAi7DR/?node-id=69305-8177), [Login Form](https://www.figma.com/design/DATayAnynnSQqdJQLAi7DR/?node-id=69471-5284)) · [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880) · [📻 Switches](https://www.figma.com/design/zhcTb4a0XbF3YeYF9XI6zw/) · [📅 Date & Time › Day Picker](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU/?node-id=74392-1944) · [⚡️ Animation › Header Effect](https://www.figma.com/design/LbeMBujAsmfjZ4NCezrY1b/) · [🔌 Misc › Headers](https://www.figma.com/design/ZpduRx4IDZO8eLHTq9nXbj/?node-id=2402-18252) · [👩🏻‍💻 Avatar](https://www.figma.com/design/doe7J5GzfjwD9ysWHZuVIG/) · [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80451-18766) (_Chat Container, [AI Chat Messages](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80392-4523), [General Error](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80759-6908), [Badge](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80840-63916), [Closure](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80835-63106), [Loading Text](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80700-13922), [AI Tab Bar](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80392-4481)).
@@ -39,7 +66,7 @@ The changes were published to the design system page between 18 and 26 November 
 ### Changed: the prototype frame and the API (this release)
 
 - **Device (new):** the 402 × 874 iPhone frame for coded prototypes, with the 02:22 status bar and the home indicator; it hides its own layers when a Toolbar or TabBar inside draws them (DL-45). **StatusBar** draws the battery percentage (`battery`, default 100); on dark screens the island stays black.
-- **`index.d.ts`:** types for NusukCard, QuoteWidget, SupportSheet, LoginForm, ResendTimer, NusukBot, `ERROR_MESSAGES` and Device; the props that 21 components already read but did not type (TabBar's player and AI handlers, SectionHeader's end slot, NusukCard's captions, DayPicker's long availability names, among others); `window.NusukDL` now lists all 109 exports (42 were missing). 24 component cards gained the matching rows, so card, type and code agree (plugin health checks all three now).
+- **`index.d.ts`:** types for NusukCard, QuoteWidget, SupportSheet, LoginForm, ResendTimer, NusukBot, `ERROR_MESSAGES` and Device; the props that 21 components already read but did not type (TabBar's player and AI handlers, SectionHeader's end slot, NusukCard's captions, DayPicker's long availability names, among others); `window.NDL` now lists all 109 exports (42 were missing). 24 component cards gained the matching rows, so card, type and code agree (plugin health checks all three now).
 
 ### Changed: Nusuk AI chat (NusukChat 2.8.6 → 2.9.2, the Chat UI chat)
 
@@ -56,7 +83,7 @@ The changes were published to the design system page between 18 and 26 November 
 - **Thikr:** the house spelling (not dhikr) in M1, M3, M5, the DESIGN.md opening, Behaviour, Targets and KPIs, the guide, and the `nusuk-ux`, `nusuk-content-writer` and `nusuk-dx` glossaries (DL-46).
 - **Plugin, seventeen skills:** `gestures` and `learn-taste` from [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT, commit 64eb3de), each with a Nusuk section (DL motion values win; corrections come from Moha's own account only and go to `UNRELEASED.md`). `break-ui`, `mobile-native` and `review-animations` no longer point to skills the plugin does not ship. The upstream sources were checked: no other change.
 - **DL skill §9:** every prototype screen sits in `Device`. **LEARNINGS.md:** Figma boards, the Device frame, the working log, and what broke (the trashed handoff zip, chat-lane builds, untyped components).
-- **Release:** RELEASE.md 1.8 (open the guide's handoff file before building) and 1.9 (fast-forward the GitHub mirror over chat-lane builds); plugin health adds five rows (code ↔ types, the `window.NusukDL` type, the prototype chrome, the guide's download is live, learnings folded). The repository is [ByMoha/NDL](https://github.com/ByMoha/NDL) everywhere.
+- **Release:** RELEASE.md 1.8 (open the guide's handoff file before building) and 1.9 (fast-forward the GitHub mirror over chat-lane builds); plugin health adds five rows (code ↔ types, the `window.NDL` type, the prototype chrome, the guide's download is live, learnings folded). The repository is [ByMoha/NDL](https://github.com/ByMoha/NDL) everywhere.
 
 ### Breaking
 
@@ -374,8 +401,8 @@ These were made on the design system page in answer to the DL Advisor's comments
 
 ### Changed
 
-- **Install steps:** wherever the DL says how to install the plugin, it names the repository by its full link, [https://github.com/ByMoha/NusukDL](https://github.com/ByMoha/NusukDL): the guide's design system tab and Downloads, the skill's `GETTING-STARTED.md`, `LEARNINGS.md` and `SKILL.md`, the README files on GitHub, and this design system's README and release notes.
-- **Claude Code** takes the link as it is: `/plugin marketplace add https://github.com/ByMoha/NusukDL`, then `/plugin install nusuk-dl@nusuk-dl`, tried on 17 November in a clean Claude Code setup. The short form `ByMoha/NusukDL` still works.
+- **Install steps:** wherever the DL says how to install the plugin, it names the repository by its full link, [https://github.com/ByMoha/NDL](https://github.com/ByMoha/NDL): the guide's design system tab and Downloads, the skill's `GETTING-STARTED.md`, `LEARNINGS.md` and `SKILL.md`, the README files on GitHub, and this design system's README and release notes.
+- **Claude Code** takes the link as it is: `/plugin marketplace add https://github.com/ByMoha/NDL`, then `/plugin install nusuk-dl@nusuk-dl`, tried on 17 November in a clean Claude Code setup. The short form `ByMoha/NDL` still works.
 - **Google Drive** keeps one copy of each download, the newest. The copies from earlier releases are in the Drive trash.
 
 ### iOS
@@ -402,7 +429,7 @@ These were made on the design system page in answer to the DL Advisor's comments
 ### Changed
 
 - **M9C and the chat README** state the rule: before it is answered, a question is one Nusuk bubble (type row, question, controls, one Primary MD). Once answered, that bubble is dismissed and the answer is one user bubble whose header row carries the question beside the 12 × 14 Nusuk mark, then "Edit answer". Pass the question as `question` on the answer. Replies to suggestions after a result stay plain user bubbles.
-- **The DL as a Claude plugin:** ByMoha/NusukDL now has `.claude-plugin/marketplace.json` and `plugins/nusuk-dl`, which carries the DL skill. An owner syncs it once in Organization settings › Plugins & skills › Sync from GitHub; every release raises the plugin's version and reaches members on the next sync. The skill's GETTING-STARTED.md and the guide's Downloads say how.
+- **The DL as a Claude plugin:** ByMoha/NDL now has `.claude-plugin/marketplace.json` and `plugins/nusuk-dl`, which carries the DL skill. An owner syncs it once in Organization settings › Plugins & skills › Sync from GitHub; every release raises the plugin's version and reaches members on the next sync. The skill's GETTING-STARTED.md and the guide's Downloads say how.
 - **DL guide:** entries of one day get their own anchors; the time stays in the link.
 
 ### Still open
@@ -505,7 +532,7 @@ These were made on the design system page in answer to the DL Advisor's comments
 - **Icons:** `alert-01`, `information-circle`, `file-not-found`, `no-internet`, `notification-square`, `cancel-circle-half-dot`, `settings-02`, `credit-card`, `wallet-01`, `multiplication-sign`, `arrow-up-01`, `package-open`, `star-solid`.
 - **Patterns and templates:** the contracts name the new cards: cancellation (the reason space is ReasonSelection; the confirmation is StatusSheet `template` refund or wallet-refund), payment (payment-failed, and payment-expired when a hold runs out), address-selection (location, then location-settings), pass-sheet and pass-viewer (SectionError when the pass can't load), request-tracking (CustomerFeedback). Composition: a section that fails to load shows SectionError in its place (M9P rule 7, `patterns/index.json`, `14-templates-and-patterns.md`). A reviews space for item-details is a question, not an edit (Q-D37).
 - **DESIGN.md 3.3:** M9 inventory and the Fate rule; M9P rule 7.
-- **Skill and downloads:** the skill zip holds fewer than 200 files (claude.ai refuses more): the component cards, the chat cards and the migrations travel as one file each. The guide's downloads are three packages, for developers, for designers and everything, each on Google Drive and on GitHub ([ByMoha/NusukDL](https://github.com/ByMoha/NusukDL), team access), which also holds the full DL tree.
+- **Skill and downloads:** the skill zip holds fewer than 200 files (claude.ai refuses more): the component cards, the chat cards and the migrations travel as one file each. The guide's downloads are three packages, for developers, for designers and everything, each on Google Drive and on GitHub ([ByMoha/NDL](https://github.com/ByMoha/NDL), team access), which also holds the full DL tree.
 - **Pattern table:** the "Used by" column of *Templates and patterns* is now written from `patterns/index.json`, which is derived from the contracts, and a release stops on any `contract › space` that does not exist. The column still had `commitment-state`, `featured` and `categories` from before the 11 November recheck, and CardsList in `service-landing › item-rows`; the contracts were right.
 - **Chat lane:** NusukChat 2.8.0, which the chat lane published to `chat/` on 17 November (entry below), is merged into this release: DESIGN.md M9C, the skill's §10 and `reference/chat/`, the three packages and the guide carry it. **Breaking for chat code:** SelCard's `radio` prop is gone.
 
@@ -734,7 +761,7 @@ Q-D03 (`Defualt`, `State5`), Q-D10, Q-D14, B10 (no focus ring), B14, N1, N10, N1
 - **Steps is a replica of Steps / `_Step Master`:** start padding and gaps 18 (were 20), label 18 / 32 (were 20 / 30); the current step's line is Slate fading to clear at 76%, the next steps' Mist fading the same way; the current icon sits on the Breathing Effect (34 × 34 at 60%, gradient `surface-illumination` → `surface-shade-5`, blur 10.9), which breathes once in 4 s to a small `surface-shade-3` glow and rests (DL-17; none under reduced motion). A step may pass `state` to override `current`. F38.
 - **Alert follows Alerts again:** Primary is the neutral Default palette (`alerts-surface-default`, `alerts-icons-default`, `alerts-text-default`, icon `icons-black`), not gold; the message is `notes-1-light` in `text-heading` (was `notes-1-regular` in `text-subtle`); icons are Figma's Hugeicons (alert-circle, checkmark-circle-02, spam, alert-02); Below Buttons are a Primary SM at the start and a Ghost SM, 12 apart (was one Secondary XS). New props `icon`, `primary`, `secondary`, `onPrimary`, `onSecondary`, `onClose`; `action` still works and is the Ghost button. F39.
 - **Icon `checkmark-circle-02`** is now the Stroke Standard glyph (outline), as Alerts use it; the solid glyph is `checkmark-circle-02-solid`, which DropdownItem uses. 143 icons.
-- Screen readers hear «مكتملة» / «قادمة» (completed / upcoming) after each done and next step in both trackers; `NusukDL.strings` has `stepDone`, `stepNext`.
+- Screen readers hear «مكتملة» / «قادمة» (completed / upcoming) after each done and next step in both trackers; `NDL.strings` has `stepDone`, `stepNext`.
 
 ### Fixed in Figma
 
@@ -1325,7 +1352,7 @@ Template contracts. No token, component or coded pattern changed; nothing to mig
 
 ### For coding agents
 
-- A page model (`templates/rawdah-landing.json`) is unchanged and still drives `NusukDL.Page`.
+- A page model (`templates/rawdah-landing.json`) is unchanged and still drives `NDL.Page`.
 - To validate a page or screen: every section sits in a space of its contract, in order; no `forbidden` line is true; each `required` space is present; the state only changes content.
 - Contracts are `draft`: report conflicts with shipped flows as questions.
 
@@ -1442,7 +1469,7 @@ Five releases in one day: patterns and templates (morning), button sizes (aftern
 ### Added
 
 - **Tap padding on every control.** A 48 touch target (44 in the top bar) whatever the drawn size; never grow the drawn control. `contentShape` on iOS, `minimumInteractiveComponentSize()` on Android. Per-control amounts: DESIGN.md › M11.
-- **Names for every control.** A visible label names its field and the hint describes it; a placeholder is never the only name. Icon buttons name the outcome. Arabic and English defaults are in `NusukDL.strings`.
+- **Names for every control.** A visible label names its field and the hint describes it; a placeholder is never the only name. Icon buttons name the outcome. Arabic and English defaults are in `NDL.strings`.
 - **Surface allocation** (DESIGN.md › M9S, and the Surface tab of the guide): the model that decides where each of the 53 services shows, when and for whom. Placement P0 to P5 (withheld, Today, stage hub, search, positional, permanent), app level L1 to L4, service DNA (Core, Supportive, Extra mile, Ancillary), render bands that order Today and every landing, interrupt tiers T0 to T3 for pushes and notifications, mindsets, suppression in sacred windows, and the atlas of 123 journey steps. Every pattern and template section now carries its `band`, `placement` and `dna`. Rule for builders: commerce never enters bands 1 to 5 or a rite step, and a booking control is never shown to someone who cannot book.
 - **Patterns and templates.** Twelve page sections (`FeaturedHeader`, `UpcomingRequests`, `Categories`, `CategoryChips`, `CardsSlider`, `PlaylistRow`, `ListSideBySide`, `Leaderboard`, `Guide`, `ServicesBox`, `BentoGrid`, `CardsList`), `Page({ template })` and two Rawdah landing templates. A page is an ordered list of sections: change sections, not styles.
 - **Tokens:** `scale-44`, `shadow-avatar`.

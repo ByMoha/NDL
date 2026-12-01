@@ -4,7 +4,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage col" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   var S = ['default','pending','success','info','error','gold','white'], L = {default:'عام',pending:'قيد الانتظار',success:'مؤكد',info:'معلومة',error:'ملغي',gold:'مميز',white:'أبيض'};
   function row(k, f){ return h('div',{key:k,style:{display:'flex',flexWrap:'wrap',gap:8,alignItems:'center'}}, S.map(f)); }
   ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,

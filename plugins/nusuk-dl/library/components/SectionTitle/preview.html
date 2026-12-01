@@ -4,7 +4,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage col white" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   function F(label, el){ return h('figure',{style:{margin:0,display:'flex',flexDirection:'column',gap:4}}, h('figcaption',{className:'notes-2-regular',style:{color:'var(--text-note)',direction:'ltr',textAlign:'left'}},label), h('div',{style:{width:402,maxWidth:'100%'}}, el)); }
   ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(402px,1fr))',gap:12,alignItems:'start'}},
     F('01 Hero — variant="hero"', h(N.SectionTitle,{variant:'hero',title:'ادخل روضة النبي ﷺ',description:'روضة من رياض الجنة بانتظار دعائك.'})),

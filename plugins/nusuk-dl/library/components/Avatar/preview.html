@@ -5,7 +5,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage col white" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement, PHOTO = '/_blob/9716a02b60759c8fe5caa48282476c47';
+  var N = window.NDL, h = React.createElement, PHOTO = '/_blob/9716a02b60759c8fe5caa48282476c47';
   var sizes = ['xs', 'sm', 'md', 'lg', 'xl'];
   var kinds = [['Initials', { initials: 'A' }], ['Icon', { icon: true }], ['Picture', { src: PHOTO }], ['Emojis', { emoji: '🧕' }]];
   var cells = [h('span', { key: 'c', className: 'h' }, 'Kind \\ Size')].concat(sizes.map(function (s) { return h('span', { key: 's' + s, className: 'h', style: { justifySelf: 'center' } }, s + ' · N / P'); }));

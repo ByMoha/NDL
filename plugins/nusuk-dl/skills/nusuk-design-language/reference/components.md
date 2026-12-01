@@ -2513,7 +2513,7 @@ Renders a template: an ordered list of sections (patterns) and the bottom bar. I
 | `rawdah-landing` | featured-header · upcoming-requests · categories (products) · categories (faces) · cards-slider · guide · services-box · cards-list · bottom bar |
 | `rawdah-landing-full` | featured-header · upcoming-requests · categories · cards-slider · cards-slider (grid) · category-chips · guide · playlist · bento-grid · services-box · list-side-by-side · cards-list · leaderboard · bottom bar |
 
-The JSON is in `templates/rawdah-landing.json` and as `NusukDL.templates`.
+The JSON is in `templates/rawdah-landing.json` and as `NDL.templates`.
 
 ## Section model
 
@@ -3911,7 +3911,7 @@ A field with every Nusuk input type: input, text area, search, select, multi sel
 - **Credit Card** is two rows divided by an Ivory line: card number, then expiry | security code.
 - **Avatar** puts the 42 picture with its Positive badge at the start.
 - **OTP** boxes share the width, 8 apart.
-- **Error Messages Content** (27 approved Arabic errors) ships as `NusukDL.ERROR_MESSAGES`; pass `errorType` (Figma name, e.g. `"Name Min10"`, `"ID Length"` with `errorValue`).
+- **Error Messages Content** (27 approved Arabic errors) ships as `NDL.ERROR_MESSAGES`; pass `errorType` (Figma name, e.g. `"Name Min10"`, `"ID Length"` with `errorValue`).
 
 **14 November 2026:** 12 types × Status × Filled; Error adds the 20-high Hint 8 under the field.
 

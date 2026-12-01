@@ -4,7 +4,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage col" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   function F(label, el){ return h('figure',{style:{margin:0,display:'flex',flexDirection:'column',gap:6,alignItems:'flex-start'}}, h('figcaption',{className:'notes-2-regular',style:{color:'var(--text-note)',direction:'ltr'}},label), el); }
   ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,
   F('Default · Full', h(N.MemberCard,{name:'اسم المستخدم',details:'التفاصيل الإضافية',meta:'العنوان',badge:'absher',action:'Button Text'})),

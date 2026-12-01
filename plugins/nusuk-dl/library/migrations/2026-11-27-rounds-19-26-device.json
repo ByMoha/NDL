@@ -89,7 +89,7 @@
   "PriceOptions": "Figma variants only; earlier price before the tag; hugs",
   "StatusBar": "battery percentage (battery); island black on dark screens",
   "navigation bars": "Reduce Transparency and no-backdrop-filter fallback: solid fade",
-  "index.d.ts": "21 components' untyped props typed; window.NusukDL lists all 109 exports"
+  "index.d.ts": "21 components' untyped props typed; window.NDL lists all 109 exports"
  },
  "renamed": {
   "StatusChip": {

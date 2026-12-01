@@ -8,7 +8,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage white" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement, C = N.Switch;
+  var N = window.NDL, h = React.createElement, C = N.Switch;
   var cols = [['Default', {}], ['Selected', { checked: true }], ['Disabled', { status: 'disabled' }], ['Disabled Selected', { status: 'disabled', checked: true }], ['Error', { status: 'error' }]];
   var cells = [h('span', { key: 'c' })].concat(cols.map(function (c) { return h('span', { key: 'h' + c[0], className: 'h' }, c[0]); }));
   ['sm', 'md', 'lr'].forEach(function (s) {

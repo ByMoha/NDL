@@ -58,7 +58,7 @@ Every release renders every preview and measures it; the numbers go in the relea
 | Shipped a skill zip with 217 files (one per card, chat card and migration) | claude.ai refused the upload: at most 200 files | The release joins the cards, chat cards and migrations into one file each and fails above 200 (17 Nov 2026) |
 | Offered every DL file as its own download | A long page and no clear choice | Three packages (developers, designers, everything) on Google Drive and GitHub; single files are not listed (17 Nov 2026) |
 | Edited the chat's manifest and cards by hand | `tools/build-dl-package.js` would have put the old text back | Change the registry in `nk-chat.js`: the cards and `manifest.proposed.json` are built from it (NusukChat 2.8.4, 17 Nov 2026) |
-| Synced ByMoha/NusukDL with no marketplace manifest | claude.ai could not sync it as the organization's plugin | The release writes `.claude-plugin/marketplace.json` and `plugins/nusuk-dl`, and raises the plugin's version every time (17 Nov 2026) |
+| Synced ByMoha/NDL with no marketplace manifest | claude.ai could not sync it as the organization's plugin | The release writes `.claude-plugin/marketplace.json` and `plugins/nusuk-dl`, and raises the plugin's version every time (17 Nov 2026) |
 | Gave change-log entries of one day the same anchor (the colon in "15:30" cut the link) | A link to one entry opened another | Anchors keep the time; the release fails on a duplicate (17 Nov 2026) |
 | Shipped the plugin with the DL skill alone | Members had no visual-system artworks and no content skills | The plugin carries the seven Nusuk skills; the DL skill also carries the content guide and the voice rules (17 Nov 2026) |
 | Left single-file downloads on the design system tab after the Downloads tab moved to three packages | Two download stories in one guide | Every tab offers the same three packages: everything, developers, designers (17 Nov 2026) |
@@ -112,9 +112,9 @@ Each is a rule in `DESIGN.md`; they are listed here because they were decided un
 
 ## 8 · Using this skill in a new account
 
-1. For a whole organization, sync https://github.com/ByMoha/NusukDL as a plugin marketplace (Organization settings › Plugins & skills › Sync from GitHub): the `nusuk-dl` plugin carries this skill and the six other Nusuk skills, and every release updates them. Otherwise upload the skill zip in Customize › Skills (or share it from a Team or Enterprise plan). It holds fewer than 200 files, the most claude.ai accepts; the full DL tree is in GitHub (https://github.com/ByMoha/NusukDL) and in the guide's Downloads.
+1. For a whole organization, sync https://github.com/ByMoha/NDL as a plugin marketplace (Organization settings › Plugins & skills › Sync from GitHub): the `nusuk-dl` plugin carries this skill and the six other Nusuk skills, and every release updates them. Otherwise upload the skill zip in Customize › Skills (or share it from a Team or Enterprise plan). It holds fewer than 200 files, the most claude.ai accepts; the full DL tree is in GitHub (https://github.com/ByMoha/NDL) and in the guide's Downloads.
 2. For work on Nusuk, also add `DESIGN.md` to the project so every chat has it.
-3. To build with the coded components, use `assets/bundle.js`, `assets/bundle.css` and `assets/tokens.css` with React 18 (`window.NusukDL`); `assets/starter.html` shows the wiring.
+3. To build with the coded components, use `assets/bundle.js`, `assets/bundle.css` and `assets/tokens.css` with React 18 (`window.NDL`); `assets/starter.html` shows the wiring.
 4. The live design system and guide are linked in `DESIGN.md` §2. When they are newer than this skill, they win; ask for a fresh skill file.
 
 ## Working alongside another session (11 November 2026)
@@ -311,3 +311,10 @@ From this account only (RELEASE.md › 1.7): Moha's complaints-flow and Golf Car
 - The chat lane also pushed four plugin builds to GitHub between releases. The release fast-forwards the local mirror to the remote before it builds, so its push does not fail or undo them.
 - New components reached the page without types in `index.d.ts` (NusukCard, QuoteWidget, SupportSheet, LoginForm, ResendTimer), so their API cards lagged. A component published between releases adds its types in the same publish.
 
+## Paintings follow the references (27 November 2026)
+
+From this account only (RELEASE.md › 1.7): Moha's Hateem chat, where the `nusuk-visual-system` skill painted the "no appointments" state for Hijr Ismail.
+
+- **What happened.** The painting came from Figma's `generate_image`, which takes text only, so the model never saw the library; the skill's own QA still called it a family match. Moha rejected it as not following the references. Beside the library it missed the fundamentals: an elevated, model-like view instead of a close, monumental crop whose base dissolves into mist; flat, evenly lit mid-blue instead of one warm light (gold planes against near-silhouette ultramarine); a crowd of heads instead of mist.
+- **Rule.** Paint only with a tool that takes the reference images: Imagegen with the references attached, or Weave through Figma once it is linked (app.weavy.ai › Settings › Profile). When none is available, say so and ask; never fall back to a text-only generator. QA puts the output beside its named references and fails it when the viewpoint, the light or the crowd differs, whatever the blue match says. The skill's Creation and refinement section and design system › Brand carry the rule.
+- **Tool facts.** Figma's `generate_image` cannot take references. With "transparent" in the prompt, one model returned semi-transparent PNGs: flatten onto white before any colour step.

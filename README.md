@@ -1,6 +1,6 @@
 # Nusuk DL
 
-The Nusuk Design Language for Claude and for developers. Release 2026-11-27 (DESIGN.md 3.8.0, tokens 3.12), plugin 2026.11.270222, built 2026-11-27T02:22+03:00.
+The Nusuk Design Language for Claude and for developers. Release 2026-12-01 (DESIGN.md 3.9.0, tokens 3.12), plugin 2026.12.11453, built 2026-12-01T14:53+03:00.
 
 Since 17 November 2026 (DL-42) the DL reaches people in two ways only:
 
@@ -11,8 +11,8 @@ Since 17 November 2026 (DL-42) the DL reaches people in two ways only:
 
 ## Install the plugin
 
-- **Organization (Owners, once):** claude.ai › Organization settings › Plugins & skills › Add › Sync from GitHub › https://github.com/ByMoha/NusukDL, with Sync automatically on. Each push to `main` reaches members.
-- **Yourself:** claude.ai › Customize › Plugins › Add › Add marketplace › https://github.com/ByMoha/NusukDL (needs access to this repository), or Add › Upload plugin with `nusuk-dl.plugin`.
-- **Claude Code:** `/plugin marketplace add https://github.com/ByMoha/NusukDL`, then `/plugin install nusuk-dl@nusuk-dl`.
+- **Organization (Owners, once):** claude.ai › Organization settings › Plugins & skills › Add › Sync from GitHub › https://github.com/ByMoha/NDL, with Sync automatically on. Each push to `main` reaches members.
+- **Yourself:** claude.ai › Customize › Plugins › Add › Add marketplace › https://github.com/ByMoha/NDL (needs access to this repository), or Add › Upload plugin with `nusuk-dl.plugin`.
+- **Claude Code:** `/plugin marketplace add https://github.com/ByMoha/NDL`, then `/plugin install nusuk-dl@nusuk-dl`.
 
 Every file here is rebuilt by the DL release; don't edit it by hand. Source of truth: the Figma library (32 files).

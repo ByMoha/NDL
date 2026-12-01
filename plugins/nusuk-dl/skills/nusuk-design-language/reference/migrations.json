@@ -3576,7 +3576,7 @@
    ],
    "hosts": [
     "Google Drive",
-    "GitHub ByMoha/NusukDL › downloads/ on main (raw links)"
+    "GitHub ByMoha/NDL › downloads/ on main (raw links)"
    ],
    "removed": "single-file downloads in the guide"
   },
@@ -4166,7 +4166,7 @@
    "PriceOptions": "Figma variants only; earlier price before the tag; hugs",
    "StatusBar": "battery percentage (battery); island black on dark screens",
    "navigation bars": "Reduce Transparency and no-backdrop-filter fallback: solid fade",
-   "index.d.ts": "21 components' untyped props typed; window.NusukDL lists all 109 exports"
+   "index.d.ts": "21 components' untyped props typed; window.NDL lists all 109 exports"
   },
   "renamed": {
    "StatusChip": {
@@ -4208,6 +4208,38 @@
   "process": {
    "RELEASE.md": "1.8 open the guide's handoff file; 1.9 fast-forward the mirror over chat-lane builds",
    "plugin_health": "code<->types, window type, prototype chrome, guide download live, learnings folded"
+  },
+  "repository": "https://github.com/ByMoha/NDL"
+ },
+ "2026-12-01-ndl.json": {
+  "id": "2026-12-01-ndl",
+  "date": "2026-12-01",
+  "designMd": "3.9.0",
+  "tokens": "3.12",
+  "figma": [],
+  "breaking": false,
+  "renamed": {
+   "window.NusukDL": "window.NDL (the old global stays as a deprecated alias of window.NDL until DESIGN.md 4.0)",
+   "bundle namespace": "NusukDL -> NDL",
+   "repository": "https://github.com/ByMoha/NusukDL -> https://github.com/ByMoha/NDL",
+   "claude.ai marketplace": "keeps the name it had when it was added; remove it and add https://github.com/ByMoha/NDL to list it as NDL"
+  },
+  "chat": {
+   "from": "2.9.2",
+   "to": "2.9.3",
+   "change": "loads the DL as window.NDL"
+  },
+  "skills": {
+   "nusuk-visual-system": "paint with the references attached, never from text alone; QA beside the named references fails on viewpoint, light or crowd"
+  },
+  "modules": {
+   "M7 / Brand": "the visual-system rule above",
+   "M9C": "NusukChat 2.9.3",
+   "M12": "DL-47 (the name is NDL)"
+  },
+  "process": {
+   "RELEASE.md": "the NDL marketplace and the renamed local mirror",
+   "plugin_health": "window.NDL exists and the alias is still in bundle.js and index.d.ts"
   },
   "repository": "https://github.com/ByMoha/NDL"
  }

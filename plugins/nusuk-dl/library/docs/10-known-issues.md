@@ -529,3 +529,11 @@ From the DL Advisor's comment threads on the design system page (19–23 Novembe
 | F133 | Values the Chat UI chat measured on the DL side: _Master Select Card gap 12 (the DL card and code say 18, read 16 November); Hotel Offer 318 × 515 and Flight Ticket Full 259 (AI9); Day Picker 40 × 48 | Checked 27 November: 📅 Date & Time › Day Picker's four states are 40 × 40 (node 74392:1944) and PrayCard renders 110 × 90, both matching Figma. Select Card, Hotel Offer and Flight Ticket Full stay open until the sets are re-read |
 | F134 | The DL TabBar `ai` type mirrors the chat composer's Text state; the chat's Status=Actions (2.9.0) is not in the DL TabBar | Use the chat lane's TabBar for chat screens until the DL Manager accepts Actions |
 
+## The name NDL (1 December 2026)
+
+DESIGN.md 3.9.0 renamed the repository, the marketplace and the code to NDL (DL-47).
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F135 | claude.ai keeps the name a marketplace had when it was added, so the DL Advisor's account (and any organization that synced the repository before 18 November) still lists the NDL marketplace under its old name | Open. In Customize › Plugins › Manage marketplaces, remove that marketplace, add https://github.com/ByMoha/NDL, then turn `nusuk-dl` on again if it is off |
+| F136 | Pages and prototypes published before 3.9.0 carry their own copy of the library and call it by the old global | They run as they are. Move each to `window.NDL` when it is next republished; until 4.0 the alias also covers any that load the new bundle |

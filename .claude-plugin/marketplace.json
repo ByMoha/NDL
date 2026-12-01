@@ -2,20 +2,20 @@
   "name": "nusuk-dl",
   "owner": {
     "name": "Nusuk DL",
-    "url": "https://github.com/ByMoha/NusukDL"
+    "url": "https://github.com/ByMoha/NDL"
   },
   "description": "Everything Nusuk for Claude, rebuilt by every DL release.",
   "plugins": [
     {
       "name": "nusuk-dl",
       "source": "./plugins/nusuk-dl",
-      "description": "Everything Nusuk for Claude: the Nusuk Design Language (DESIGN.md, tokens, components, patterns, template contracts, the Nusuk AI chat, native files), the DX and UX practice, Nusuk writing and visual skills, feature handoff, and ten general methods (accessibility, critique, UX writing, humanizer, Apple-style motion, gestures, native feel, stress tests, motion review, learning from corrections), plus the whole DL library. Release 2026-11-27: DESIGN.md 3.8.0, tokens 3.12, NusukChat 2.9.2.",
-      "version": "2026.11.270222",
+      "description": "Everything Nusuk for Claude: the Nusuk Design Language (DESIGN.md, tokens, components, patterns, template contracts, the Nusuk AI chat, native files), the DX and UX practice, Nusuk writing and visual skills, feature handoff, and ten general methods (accessibility, critique, UX writing, humanizer, Apple-style motion, gestures, native feel, stress tests, motion review, learning from corrections), plus the whole DL library. Release 2026-12-01: DESIGN.md 3.9.0, tokens 3.12, NusukChat 2.9.3.",
+      "version": "2026.12.11453",
       "author": {
         "name": "Nusuk DL"
       },
-      "homepage": "https://github.com/ByMoha/NusukDL",
-      "repository": "https://github.com/ByMoha/NusukDL",
+      "homepage": "https://github.com/ByMoha/NDL",
+      "repository": "https://github.com/ByMoha/NDL",
       "keywords": [
         "nusuk",
         "design-language",

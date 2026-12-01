@@ -36,7 +36,7 @@ Install the **nusuk-dl** plugin (17 November 2026, DL-42): an owner syncs it onc
 
 ## In code
 
-Load `tokens.css`, `components/bundle.css`, React 18 and `components/bundle.js`, then use `window.NusukDL.Button`, `NusukDL.TextField` and the rest. Set `data-theme` on `<html>` (`gold-light`, `gold-dark`, `green-light`, `green-dark`, `lavender-light`, `lavender-dark`) and `dir="rtl"` for Arabic.
+Load `tokens.css`, `components/bundle.css`, React 18 and `components/bundle.js`, then use `window.NDL.Button`, `NDL.TextField` and the rest. Set `data-theme` on `<html>` (`gold-light`, `gold-dark`, `green-light`, `green-dark`, `lavender-light`, `lavender-dark`) and `dir="rtl"` for Arabic.
 
 ## What Claude must not do
 

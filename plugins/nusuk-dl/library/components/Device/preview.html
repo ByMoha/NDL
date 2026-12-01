@@ -4,7 +4,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage" dir="rtl" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   function F(label, el){ return h('figure',{style:{margin:0,display:'flex',flexDirection:'column',gap:8}}, h('figcaption',{className:'notes-2-regular',style:{color:'var(--text-note)',direction:'ltr',textAlign:'left'}},label), el); }
   ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
     F('Light · Toolbar, cards and an action bar', h(N.Device,{dir:'rtl',lang:'ar',label:'نموذج شاشة'},

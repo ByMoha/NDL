@@ -4,7 +4,7 @@
 <body style="margin:0">
 <div id="root" class="nk nk-stage col" dir="rtl"></div>
 <script>
-  var N = window.NusukDL, h = React.createElement;
+  var N = window.NDL, h = React.createElement;
   ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(N.FileUploader,{label:'صورة الجواز',placeholder:'ارفع صورة الجواز'}),h(N.FileUploader,{type:'loading',fileName:'passport.pdf',progress:60}),h(N.FileUploader,{type:'uploaded',fileName:'passport.pdf',fileSize:'1.2 MB'})));
 </script>
 </body>
