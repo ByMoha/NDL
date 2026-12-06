@@ -5,7 +5,7 @@ description: "Nusuk Design Language: use for any Nusuk concept, deck, design, pr
 
 # Nusuk Design Language (DL) · skill
 
-Version 3.9.0 · 1 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.10.0 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -161,7 +161,7 @@ Every prototype simulates native iOS motion and shows the status bar at 02:22 (t
 
 ## 10 · Skills that work with this one
 
-This skill ships inside the `nusuk-dl` plugin with sixteen other skills, and the plugin is the only way it is distributed (DL-42, 17 November 2026). They cover what the DL does not; the DL still decides tokens, components, placement and the never-ship list, and where a general skill and a Nusuk rule disagree, the Nusuk rule wins. The plugin's `library/` folder (two levels up from this file: `../../library/`) holds the whole DL tree: every component folder with its preview, the coded package, every migration and the developer handoff.
+This skill ships inside the `nusuk-dl` plugin with seventeen other skills, and the plugin is the only way it is distributed (DL-42, 17 November 2026). They cover what the DL does not; the DL still decides tokens, components, placement and the never-ship list, and where a general skill and a Nusuk rule disagree, the Nusuk rule wins. The plugin's `library/` folder (two levels up from this file: `../../library/`) holds the whole DL tree: every component folder with its preview, the coded package, every migration and the developer handoff.
 
 | Task | Use with this skill | What it adds |
 |---|---|---|
@@ -169,6 +169,7 @@ This skill ships inside the `nusuk-dl` plugin with sixteen other skills, and the
 | Arabic or English copy, notifications, store replies | `nusuk-content-writer`, `nusuk-voice-rules`, `nusuk-ux` | The writing guide in full. M6 › House rules records where they disagreed: adverse outcomes are agentless and never use تم («أُلغي حجزك») |
 | Illustrations and campaign art | `nusuk-visual-system` (with its 18 reference paintings and `scripts/match_blue_tone.py`) | The watercolour painting language, colour discipline and the create, refine and QA steps (M7) |
 | A feature from brief to developer handoff | `nusuk-feature-handoff` | Project Canvas, a clickable DL prototype, the gaps questionnaire and the iOS and Android handoff page |
+| Feature intro films, grid reels, the app overview film, motion studies, which motion may ship in the app | `nusuk-motion` (Proposed, 6 December 2026, DL-48) | A frame-exact engine with 104 presets for the 114 usable motions of its catalogue (kinetic Arabic type, UI choreography, data, camera, light, transitions, brand moments, Nusuk rituals), real DL components in a `Device`, an MP4 renderer, templates, the rulebook (no melodic music, nothing celebratory on worship, the logo never animated in parts) and the in-app subset on M8's tokens |
 | Any change in Figma | `figma-use` (with `figma-generate-library` for library work) | The Plugin API rules; never run two Figma calls at once |
 | A full accessibility audit | `accessibility-audit` | The five-layer audit (automated, keyboard, screen reader, visual, flow) behind the M10 floor |
 | A structured design critique | `design-critique` | Heuristics, UX laws, pattern and excise reviews; M13 › Critique and review protocol sets the Nusuk scales (S0–S4, E0–E4) and the closing lines |
@@ -192,7 +193,7 @@ Several skills you may have installed choose fonts, palettes, spacing, shadows o
 | The taste-skill family (`design-taste-frontend`, `gpt-taste`, `high-end-visual-design`, `minimalist-ui`, `industrial-brutalist-ui`, `redesign-existing-projects`, `brandkit`, `imagegen-frontend-*`, `image-to-code`) | Nothing in product UI | Set any visual direction; their bans (on fonts, layouts, emoji) do not apply to Nusuk |
 | `stitch-design-taste` | Nothing | Write a DESIGN.md: Nusuk has one |
 | `brand-guidelines` | Nothing | Apply Anthropic's brand to Nusuk |
-| `emil-design-eng`, `animate`, `improve-animations`, `find-animation-opportunities` | Suggest where motion helps | Override M8 and M13 motion values |
+| `emil-design-eng`, `animate`, `improve-animations`, `find-animation-opportunities` | Suggest where motion helps | Override M8 and M13 motion values; films and the motion catalogue are `nusuk-motion`'s |
 | `web-design-guidelines`, `writing-guidelines` (Vercel) | Check generic web quality | Override the M10 floor or the Nusuk writing guide |
 
 If one of these starts to restyle a Nusuk screen, stop, say which skill did it, and return to the DL.

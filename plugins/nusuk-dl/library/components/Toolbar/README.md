@@ -4,6 +4,8 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 
 **Figma source:** 🧭 Navigation › Toolbar (40 variants: Type [16] × Status × Light), read 8 November 2026. Built from `_Icon Block`, `_Search-bar`, `_DatePicker`, `_Profile`, `_Nusuk AI` and `Glass BG` (Foundation).
 
+**5 December 2026 ([🧭 Navigation › Toolbar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-24950), 24 types):** Landings / LoggedIn shows the account status under the greeting, a Default XS chip «حساب غير موثق» (`accountStatus`, `false` hides it). Landings / Search cycles suggestions after «ابحث عن» (Figma's Cycling-Text: «التمور»، «مياه زمزم»، «إحرام»… one at a time, moving up; held still with Reduce Motion; `suggestions`). Modal / Default draws no chip. Connected Shorts still has two forward arrows in Figma (F142).
+
 **24 November 2026 (Figma re-read):** new type **Connected Shorts** (`type="Connected Shorts"`, also `connected-shorts`): the stepper widget at the start, «4 من 8» in Headline 2 over the `_Progress Bar` (`step`, `steps`), and a glass group at the end with `cancel-01` and two `arrow-right-01`, as Figma draws them (`icons`, `labels` to override). Toolbar is now 24 types. Figma note: the two arrows are the same glyph; the DL Manager should say which is previous and which is next ([Figma](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70356-11383)).
 
 **19–23 November 2026 (the DL Advisor's comments on the design system page):** the 23 types are previewed in three groups, each with Darkmode, right to left by default. The **Header Effect** is coded ([⚡️ Animation › Header Effect](https://www.figma.com/design/LbeMBujAsmfjZ4NCezrY1b/)): two ellipses blurred 102 px, in Illumination and Shade 2, drift behind the bar on a 12 s loop; `effect={false}` turns it off and Reduce Motion holds the first frame (settles F117; the endless loop is an open question against M8, see Known issues). The 62 status-bar area is always kept above the bar (`safeArea`, `.nk-tb-safe`). Profile's row is an Avatar 56 Positive and a Primary SM share button; Companion shows the people and a user-edit avatar, at most 6; the Almatar booking pill is 44 high and its «…» shows only with `onMore`. On the bar only the container is glass: its buttons draw no background of their own, a white-fill button takes black text and icon, and every button follows the bar's dark mode.
@@ -67,6 +69,8 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 | `icons`, `labels` | `string[]` | Connected Shorts: the end glass group's icons and names |
 | `cartIcon` | `string` | Market types: the cart icon, default `shopping-basket-01` |
 | `edit` / `editLabel` | `boolean` / `string` | Companion: `false` hides the user-edit avatar; its name, default «تعديل» |
+| `accountStatus` | `string \| false` | Landings / LoggedIn: the chip under the greeting, default «حساب غير موثق» |
+| `suggestions` | `string[] \| false` | Landings / Search: the words that cycle after the placeholder |
 
 ### Parts you can use on their own
 

@@ -4,6 +4,65 @@ For developers and coding agents. Newest first. Figma is the source of truth; re
 
 Sizes are pt on iOS and dp on Android: 1 Figma px = 1 pt = 1 dp; text is sp on Android. The values are also shipped as code: `native/NusukTokens.swift` and `native/NusukTokens.kt`. How to use them: *iOS and Android handoff*.
 
+## 6 December 2026, 04:30 (the motion skill; 🪁 Booking Experience replaces 📅 Date & Time; the 5 December Figma round; eighteen skills) · DESIGN.md 3.10.0 · tokens 3.12 unchanged
+
+**Figma:** [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627) (📅 Date & Time page 72212-11314, 🏖️ Tickets and Reservation 70393-17066; the file was 🏖️ Travel) · deprecated: [📅 Date & Time (Backup)](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU/?node-id=2402-18252) · [🃏 Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/) (Option Cards 68435-974, Request Cards 69244-4281, Member Card 68400-9755) · [🧭 Navigation](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/) (Toolbar 68392-24950, Tab Bar 68392-25296) · [📻 Switches › Checkbox](https://www.figma.com/design/zhcTb4a0XbF3YeYF9XI6zw/?node-id=70408-108114) · [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880) · [⭐️ Rating & CSAT › Customer Feedback Bottom Sheet](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl/?node-id=76404-3106) · [💸 Payment › Tickets Payment Details](https://www.figma.com/design/dDCL4mpAsg5Juht7XBAHEF/?node-id=72392-2124) · [⬇️ Dropdown item](https://www.figma.com/design/wLDgE56pPpJnaZ3eZOjHco/?node-id=76393-75643) · [⬆️ Modals & Sheets › Fullscreen sheets](https://www.figma.com/design/amc1XbBjs5YtztnLxoKvh6/?node-id=68640-6552). The motion skill reads no Figma file: it mounts the coded DL.
+
+The two Figma rounds were published to the design system page on 6 December by the DL sync chat, each logged in `UNRELEASED.md`; this release ships them to every output together with the motion skill, asked for by the DL Advisor on 5 December.
+
+### Added: the motion skill (Proposed, DL-48)
+
+- **`nusuk-motion`**, the eighteenth skill in the plugin, makes feature intro films, 2×2, 2×3 and 3×3 grid reels and the app overview film's storyboard, and says which motion may ship in the app. Built from Leo's article on Apple's product films (empathy, focus, impute; ideation, then adaptation) and a 2:50 reference reel analysed frame by frame.
+- **Catalogue:** 119 motions (91 from the reel, 28 for Nusuk: tawaf ring counter-clockwise, sa'ee path, prayer arc, qibla settle, permit seal, ticket rise, watercolour bloom, arch reveal, eight-point pattern, group gather, crowd levels, journey rail, dawn, thikr ripple, genuine hold timer, heat gauge, gate status, hilal, queue, miqat and more), each with its timing, variants, a verdict (81 use, 33 adapt, 5 avoid) and, where it may ship, its M8 token.
+- **Engine:** one file (`engine/nm.js`), every frame a pure function of time; 104 presets with 242 variants, 13 scene transitions, and a film kit that mounts real DL components in the DL `Device`. **Gallery:** every motion playing, in 2×2, 3×2 and 3×3 views. **Renderer:** `render/render.mjs` → MP4 (H.264, yuv420p), poster, contact sheet and stills, offline (IBM Plex Sans Arabic Light and Regular are bundled, SIL OFL) and frame-exact. **Templates:** a feature intro and a grid reel; **examples:** Golf Carts v2 (9:16) and a four-service 2×2 reel (16:9).
+- **Rules:** the person before the product; one idea per scene; shots 1.5–3 s; no melodic music (the sound brand's own sounds only, when produced); nothing celebratory on worship; sacred places abstract until reviewed; the logo only faded in or revealed by a mask (never spun, extruded or assembled, so the reel's logo coins and extrusions carry an icon or the eight-point star instead); Light and Regular only (DL-38); Arabic by whole words, from the right; no manufactured urgency.
+- **In app:** 21 motions at M8's tokens, `motion.css` for web prototypes (presented sheets follow M13's iOS values: 500 ms, `cubic-bezier(.32, .72, 0, 1)`), and SwiftUI and Compose notes. Nothing changes a token.
+- **DESIGN.md:** M8 › Motion points to the skill; M12 **DL-48**; known issues **F146** (Toolbar › Landings / Search cycles its suggestions on a loop, a resting loop against M8, decided with Q-D40) and **F147** (the in-app column is a proposal).
+
+### Changed: dates, days and time slots come from 🪁 Booking Experience (DL sync chat, 6 December, 02:30)
+
+- 📅 Date & Time is a deprecated backup; its sets are on 🪁 Booking Experience › 📅 Date & Time under the same names. Day Picker, Availability Status, the year and month pickers, Information and the time-picker parts are identical (DayPicker and InfoTile change their source only). 🏖️ Travel is the same file renamed, so every Travel card names 🪁 Booking Experience › 🏖️ Tickets and Reservation.
+- **DayTab:** no availability bar (say it with `availabilityLabel`); Available Ivory (was white); Selected a 1 Longing line (was 1.5); Unavailable white with an Ivory line and text at 60%; weekday Notes 2 Light, date Headline 1 Light (Regular when selected); new `month` and `icon`; the today chip is White XS unless the day is selected.
+- **DayList (new):** List of Dates, a scrolling row of DayTabs with month labels and the «التاريخ» calendar tile.
+- **TimeSlot:** new `large` (72): the icon at the start, an optional `label` over the range `time` ← `to`, the markers inline with the crowd chip at the end (now Chips Gold MD, was Pending); Large Off markers at −2 / −3.
+- **PrayCard:** a 40 pill with `status` active, selected or disabled; `man` and `woman` in a capsule (were `muslim` and `hijab`). **FlightTicket:** Selected is flat shade 6 (was a shade 4 gradient).
+- Icons `man`, `woman`, `ramadhan-01` (198 in the coded set). Not coded yet: Booking Experience's ticket parts and the date and time picker sheets. Known issues F137–F140.
+
+### Changed: the 5 December Figma round (DL sync chat, 6 December, 03:00)
+
+- **OptionCard:** new type `select` (a ring, ID and link chips, approve Green and reject Fate). **RequestCard:** one header row on every type, the service as a Default MD chip without a background and the status at the end; the «upcoming» and service lines are gone; new `hateem`; Umrah Package «من أبها إلى المدينة ومكة». **MemberCard:** `gray`; Selection On is the Primary Green tick (K1 fixed in Figma).
+- **Checkbox:** a circle with a 1.5 line (Checkbox Icon Master, 29 November). **TabBar:** new `book-now` and `selection`; Payment reads «متابعة الدفع». **Toolbar:** Landings / LoggedIn shows «حساب غير موثق»; Landings / Search cycles suggestions (held still with Reduce Motion; F146); Modal / Default without a chip. **HeaderTabs:** 8 between tabs, the fill rule kept (F143).
+- **CustomerFeedback:** `scale="sheet"` (comment first, then the five faces). **ReviewSummary:** plain Ivory avatars. **PaymentDetails:** `type="tickets"`. **DropdownItem:** the Download selector adds play. **CollapsedSection:** the chevron turns up when open.
+- **FullscreenSheet (new):** ⬆️ Modals & Sheets › Fullscreen Sheet With (X) and With (<).
+- Icons `check-list`, `ticket-star` added; `credit-card` redrawn (22 × 18). Figma only, not coded: Manasek, Try Nusuk AI, Start Journey Animated, 🔦 Tracker › Timeline Tracker, Dropdown › List Screen, the multiple file uploader and its sheet, Booking Experience's ticket parts. Known issues F141–F145.
+
+### Added: Hateem Flow, the booking flow for every ticket and permit (Proposed; the DL Advisor's Patterns chat, 6 December)
+
+- [⠏ Patterns › Hateem Flow](https://www.figma.com/design/fIjmiUpwy5UE9KJ9aXfhrn/?node-id=70582-17312), from 🪁 Booking Experience › [Hateem Flow](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627): slot and party size, review and confirm (also when free), then a protected pass, with the screenshot block and the priority-card explainer as optional overlays. Listed in `patterns/index.json › proposed` and M9P; nothing is coded or migrated.
+- The review-and-confirm step has no template contract yet (Q-D44); Golf Carts' package picker before the date (TC23) stays outside the flow.
+
+### Learnings (DL sync chat, 5 December)
+
+- A Figma file is part of the DL only when it is listed in *Library files* (`02-library.md`, `library-dependencies.json`); a file outside the Design System folder (for example *Nusuk Masar - Design system DGA*) is not read, mapped or coded until the DL Advisor lists it.
+- 📅 Date & Time is a deprecated backup; dates, days and time slots come from 🪁 Booking Experience › 📅 Date & Time.
+
+### Changed: docs and process
+
+- **M9** brought in line with the cards the DL sync chat published (the inventory lines, Date & Time, Travel, RequestCard, OptionCard, MemberCard, the Checkbox row, the TabBar values). **Using with Claude** and the DL skill's §10 list `nusuk-motion`; the plugin, its README and the guide say eighteen skills; the guide's Design System tab has a Motion block and a motion prompt (with Arabic).
+- **Release process:** the release workspace moved to a new scratch folder (the session's scratch folder changed; RELEASE.md names it); the design system page is now an artifact made from the Design System type, so it is published as files in patch mode.
+
+### iOS
+
+- **Booking Experience:** DayTab drops the availability bar (keep it in the accessibility label); TimeSlot gains a 72 pt large layout (HStack: 24 icon, VStack label and range, Spacer, markers and chip); PrayCard becomes a Capsule (40 pt) with three states; FlightTicket selected is a shade 6 fill. Breaking: PrayCard's gender icons are `man` and `woman`.
+- **Round:** Checkbox becomes a Circle (18 / 24) with a 1.5 stroke; RequestCard header = HStack { chip without a background; Spacer; StatusChip }; TabBar Book Now = Capsule(Ink) HStack { VStack price; Spacer; white Button }; Selection = HStack { glass Circle(check-list); Spacer; a glass HStack of four 40 buttons }; FullscreenSheet = `.fullScreenCover` with the toolbar and the action bar. Breaking: RequestCard no longer draws `upcoming`.
+- **Motion:** no change to any value. Where a screen animates the qibla, the tawaf count, the prayer arc, a permit seal or a gate status, the skill's in-app column gives the token and the Reduce Motion fallback (`@Environment(\.accessibilityReduceMotion)`).
+
+### Android
+
+- **Booking Experience:** as iOS (a Row with `Arrangement.spacedBy(12.dp)` for the large slot; `RoundedCornerShape(54.dp)` for PrayCard; `arrow-left-02` autoMirrored).
+- **Round:** Checkbox `CircleShape`; RequestCard header `Row(Arrangement.SpaceBetween)`; FullscreenSheet a full-screen Dialog (`usePlatformDefaultWidth = false`); the search suggestion ticker uses `AnimatedContent` with a slide-up, off when animations are disabled.
+- **Motion:** no change to any value; the in-app column's Compose notes use `tween` with `CubicBezierEasing` on the M8 durations, and skip movement when `ValueAnimator.areAnimatorsEnabled()` is false.
+
 ## 1 December 2026, 16:00 (the name is NDL: repository, marketplace and code) · DESIGN.md 3.9.0 · tokens 3.12 unchanged
 
 **Figma:** no library file changed. The name follows the repository, renamed to [ByMoha/NDL](https://github.com/ByMoha/NDL) on 18 November; on 1 December the DL Advisor asked for NDL everywhere (DL-47).

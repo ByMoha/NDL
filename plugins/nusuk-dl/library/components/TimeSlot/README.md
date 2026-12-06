@@ -2,7 +2,9 @@
 
 A selectable time slot cut as a ticket, with markers and an optional crowd chip.
 
-**Figma source:** 📅 Date & Time › Time slot card (Selected Default / Selected / Disabled) on _Time slot card Master, Time & Slots section. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Time slot card (Selected Default / Selected / Disabled × Large On / Off) on _Time slot card Master, Time & Slots section. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (from [🪁 Booking Experience › 📅 Date & Time › Time slot card](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11701); 📅 Date & Time is a deprecated backup):** a new **Large** size, 72 high: the 24 icon at the start (`ramadhan-01` in Figma), the text block on the start side — an optional label in Notes 1 Regular over a range «06:00 ص ← 06:00 ص» (times Body 1 Regular, periods Body 2 Light `text-note`, `arrow-left-02` 12 in Icons/Gray) — and at the end the markers in a row with the crowd chip, now **Chips Gold MD** (was Pending). Large Off is the 54 slot as before, its markers on the top end corner at −2 / −3. In Figma's 312 sample the range runs under the chip (known issue); the code lets the slot grow instead.
 
 **18 November 2026 (Golf Carts review, GC-R13):** a disabled slot shows the disabled state only: no «مكتمل» or any other added text.
 
@@ -17,9 +19,13 @@ A selectable time slot cut as a ticket, with markers and an optional crowd chip.
 | `period` | `string` | ص / م when `time` has none |
 | `markers` | `('soon' \| 'instant' \| 'prayer')[]` | Corner markers, each with a spoken label |
 | `crowd` | `string` | Crowd chip; `note` is still read as the same chip |
-| `crowdState` | `string` | Chip state, default pending |
+| `crowdState` | `string` | Chip state, default gold (5 Dec 2026; was pending) |
+| `large` | `boolean` | Figma's Large: 72 high with the label, range, icon and tags in one row. On by default when `to`, `label`, `iconName` or `crowd` is given |
+| `label` | `string` | Large: the line above the range (Notes 1 Regular) |
+| `to, toPeriod` | `string` | Large: the end of the range, «06:00 ص» |
 | `note` | `string` | Older name for `crowd`; read as the same chip |
-| `iconName` | `string` | The master's Show Icon: 24, at the start (Figma uses `ramadhan-01`) |
+| `iconName` | `string` | Large: the master's icon, 24, at the start (Figma uses `ramadhan-01`) |
+| `onClick` | `() => void` | Called when the slot is tapped |
 
 ## Use
 

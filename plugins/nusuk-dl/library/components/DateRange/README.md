@@ -2,7 +2,9 @@
 
 A from–to date pair in one card.
 
-**Figma source:** 🏖️ Travel › From To / Duration (Status Default / Dissabled / Active) on _Master Date From To. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › From To / Duration (Status Default / Dissabled / Active) on _Master Date From To. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **18 November 2026 (review comments of 17 Nov):** «من / 23 Jun / 2025» line up on the start side next to the calendar icon and «إلى / 22 Jun / 2025» on the end side, in the Default, Disabled and Active states (the FromTo fix).
 

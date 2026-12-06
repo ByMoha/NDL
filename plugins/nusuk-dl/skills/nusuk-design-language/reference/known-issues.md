@@ -537,3 +537,37 @@ DESIGN.md 3.9.0 renamed the repository, the marketplace and the code to NDL (DL-
 |---|---|---|
 | F135 | claude.ai keeps the name a marketplace had when it was added, so the DL Advisor's account (and any organization that synced the repository before 18 November) still lists the NDL marketplace under its old name | Open. In Customize › Plugins › Manage marketplaces, remove that marketplace, add https://github.com/ByMoha/NDL, then turn `nusuk-dl` on again if it is off |
 | F136 | Pages and prototypes published before 3.9.0 carry their own copy of the library and call it by the old global | They run as they are. Move each to `window.NDL` when it is next republished; until 4.0 the alias also covers any that load the new bundle |
+
+## 🪁 Booking Experience replaces 📅 Date & Time (5 December 2026)
+
+The DL Advisor made 🪁 Booking Experience (the file was 🏖️ Travel) the source for dates and times; the 📅 Date & Time file is a deprecated backup. Only files listed in *Library files* are DL files (a file outside the Design System folder in Figma is not, until it is listed).
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F137 | Time slot card, Large On at 312: the range «06:00 ص ← 06:00 ص» (166) is wider than its 123 text box and runs under the crowd chip | The code lets the slot grow to its content; ask the DL Manager to widen the sample or let the text hug |
+| F138 | Day Tab Selection › Unavailable has corners 16 / 14 / 16 / 16 (the others 14) | Code copies Figma (16 / 14 / 16 / 16, physical corners); confirm whether 14 all round was meant |
+| F139 | 🪁 Booking Experience still has 📅 Date & Time (Backup) added as a library | **Resolved 5 Dec 2026:** the DL Advisor removed 📅 Date & Time (Backup) from Booking Experience's libraries |
+| F140 | Time slot card: the corner markers in Large Off carry sample colours (Default shows Instant in Longing, Disabled shows Prayer in shade 2 / shade 1) that differ from the master's inline markers | Code keeps the master's colours (Soon Ivory, Instant shade 5, Prayer white; all Longing when selected) |
+
+## Figma round (5 December 2026: Cards, Navigation, Switches, Tabs, Rating, Payment, Dropdown, Modals)
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F141 | ⬇️ Dropdown list (and other files that use the checkbox) still draws the square checkbox; 📻 Switches made it a circle on 29 November | Code draws the circle everywhere; accept the Switches update in Dropdown list and republish |
+| F142 | Toolbar › Connected Shorts still draws two forward arrows (`›` `›`) next to close | Code keeps Figma's three buttons; confirm whether the second should be «previous» |
+| F143 | 🎹 Tabs › Header Tabs: the sample hugs eight tabs 8 apart, while the DL rule is that Header Tabs fill the width in equal shares | Code keeps the fill rule (with the 8 gap); `fill={false}` hugs as Figma draws. DL Advisor to confirm |
+| F144 | 🧭 Navigation › Tab Bar › Selection: the reject button is Fate Darkmode=On (solid red) while 🃏 Cards › Option Cards › Select uses Fate Darkmode=Off (light red) for the same action | Code copies each as drawn |
+| F145 | 🃏 Cards › Request Cards › Ticket: the chip reads «متحف s%» (the placeholder reversed) | Code uses «متحف %s» |
+
+## Motion (6 December 2026: the nusuk-motion skill, Proposed)
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F146 | 🧭 Navigation › Toolbar › Landings / Search cycles its suggestions on a loop (Figma's Cycling-Text, coded 5 Dec): a resting loop, which M8 Motion allows only for a wait. It is the third case after the Haramain tab (Q-D40) and the Header Effect | Code cycles and holds still with Reduce Motion, as Figma draws it. Decide with Q-D40: cycle once per visit (or while the field is focused and empty), then rest on «ابحث عن …» |
+| F147 | The motion catalogue's in-app column (`nusuk-motion` › references/in-app.md) is a proposal: 21 motions with their M8 token. Nothing in it changes a token | Proposed until the DL team adopts it (DL-48); native teams keep the M8 values |
+
+## Hateem Flow (6 December 2026: the DL Advisor's Patterns chat, Proposed)
+
+| # | Question | Why it matters |
+|---|---|---|
+| Q-D44 | Hateem Flow (⠏ Patterns, Proposed) is the flow for every ticket and permit booking, but its review-and-confirm step, with a price breakdown that can read zero, has no template contract: date-slot's rule 5 says the Primary «continues to the summary», and no contract draws that summary. A 21st contract, or a state of booking-details? | Without a contract each service draws the confirm step its own way, and a free booking can read as not yet confirmed |

@@ -2,7 +2,9 @@
 
 A calendar day cell with availability dot.
 
-**Figma source:** 📅 Date & Time › Day Picker (State × Indicator × Moon), Date Picker (Calendar, Year, Month), Availability Status. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Day Picker (State × Indicator × Moon), Date Picker (Calendar, Year, Month), Availability Status. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the source is now [🪁 Booking Experience › 📅 Date & Time › Day Picker](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11417); 📅 Date & Time is a deprecated backup. Compared with the backup set by set: Day Picker and Availability Status are unchanged, so the cell is unchanged.
 
 **19 November 2026 (rebuilt from [📅 Date & Time › Day Picker](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU/?node-id=74392-1944)):** 40 × 40, radius 14. The moon mark sits at the top (`icon`, `iconName`, default `moon-02`), the day in Body 2 under it and the availability dot under the day: available (green), filling (orange), almost full and full (red), not available (grey). Today is Ivory, the selected day Ink with white text. Figma draws the cell 40 × 48 (known issue).
 

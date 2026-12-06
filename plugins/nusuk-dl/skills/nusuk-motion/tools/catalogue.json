@@ -1,0 +1,1816 @@
+{
+ "source": "ScreenRecording 2026-12-05 20:32 (2:50, 1260×2736 @ 60 fps); video area 1260×709",
+ "count": 119,
+ "items": [
+  {
+   "id": "TY01",
+   "family": "Kinetic type",
+   "name": "Word stagger rise",
+   "t": "0:42.9",
+   "what": "Words land one after another, each rising a few pixels into place.",
+   "ms": "words 60–100 ms apart (measured), each 180 ms ease-out, rise 8–12 px",
+   "variants": [
+    "rise",
+    "drop",
+    "scale-in",
+    "Arabic: words enter from the right"
+   ],
+   "verdict": "use",
+   "nusuk": "Feature taglines. Arabic moves by word, never by letter (letters join).",
+   "inapp": "onboarding hero only: 400 ms, no stagger elsewhere"
+  },
+  {
+   "id": "TY02",
+   "family": "Kinetic type",
+   "name": "Baseline settle",
+   "t": "1:26.0 · 2:05.5 · 2:38.5",
+   "what": "Words appear at different heights, then settle onto one baseline.",
+   "ms": "300–400 ms ease-out after the last word",
+   "variants": [
+    "low jitter",
+    "high jitter",
+    "settle with fade"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Keep the jitter small (≤ 0.25 em) so it reads calm; whole Arabic words only.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY03",
+   "family": "Kinetic type",
+   "name": "Typewriter with caret",
+   "t": "0:25.4 · 2:09.2 · 2:42.8",
+   "what": "Text types out with a caret; the caret blinks twice and leaves.",
+   "ms": "25–45 characters/s; caret blink 530 ms × 2",
+   "variants": [
+    "line caret in brand colour",
+    "block caret",
+    "word by word (0:00 \"Built to set the pace\")",
+    "streamed paragraph (2:24)"
+   ],
+   "verdict": "use",
+   "nusuk": "Search, Nusuk AI prompts, form entry. RTL caret sits on the left end of Arabic text. No caret blinking at rest (M8).",
+   "inapp": "typing indicator only while the wait lasts"
+  },
+  {
+   "id": "TY04",
+   "family": "Kinetic type",
+   "name": "Word append",
+   "t": "1:01.4 · 1:06.8 · 2:15.8",
+   "what": "A word is added to the end of a line and the line re-centres.",
+   "ms": "new word 250 ms fade-slide; re-centre 250 ms ease-in-out",
+   "variants": [
+    "append",
+    "prepend",
+    "replace last word"
+   ],
+   "verdict": "use",
+   "nusuk": "«احجز» → «احجز الروضة» → «احجز الروضة بسهولة».",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY05",
+   "family": "Kinetic type",
+   "name": "Word gap close / open",
+   "t": "0:26.1 · 0:52.1 · 1:39.3",
+   "what": "Word spacing eases from wide (or tight) to normal.",
+   "ms": "400–600 ms ease-out",
+   "variants": [
+    "close",
+    "open",
+    "close then hold"
+   ],
+   "verdict": "use",
+   "nusuk": "Subtle title arrival; letter-spacing stays 0 for Arabic, only word gaps move.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY06",
+   "family": "Kinetic type",
+   "name": "Blur in / blur out",
+   "t": "1:57.6 · 2:14.8 · 2:18.2",
+   "what": "Text resolves from blur to sharp, or melts away.",
+   "ms": "blur to sharp 600–800 ms (measured), ease-out; out 300 ms",
+   "variants": [
+    "blur in",
+    "blur out",
+    "blur + scale 1.06→1"
+   ],
+   "verdict": "use",
+   "nusuk": "Calm entrances in films.",
+   "inapp": "no blur on in-app text; use a 250 ms fade"
+  },
+  {
+   "id": "TY07",
+   "family": "Kinetic type",
+   "name": "Highlight box",
+   "t": "1:28–1:38 (3×3 cells)",
+   "what": "A coloured box grows behind words as they type, then jumps to the key phrase; a pill marks one word.",
+   "ms": "box grows with the caret; jump 300 ms ease-in-out",
+   "variants": [
+    "marker sweep",
+    "pill on one word",
+    "underline draw",
+    "RTL sweep for Arabic"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Emphasise meaning (the one term people need), never a price or a promotion.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY08",
+   "family": "Kinetic type",
+   "name": "Number count-up",
+   "t": "0:26.8 · 0:39.5 · 2:36.8 · 2:39",
+   "what": "Numbers count to their value with tabular digits.",
+   "ms": "0.8–1.6 s ease-out; live tick ± every 300–500 ms",
+   "variants": [
+    "count up",
+    "count down",
+    "live tick",
+    "replayed values"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Count real progress (steps done, people in your group, genuine seats left). Digits 0–9. Never money hype.",
+   "inapp": "400 ms for a changed total"
+  },
+  {
+   "id": "TY09",
+   "family": "Kinetic type",
+   "name": "Rank odometer",
+   "t": "0:01–0:12 (2×2 cell)",
+   "what": "Digit columns roll to the next rank (TOP 27 → TOP 50).",
+   "ms": "each roll 250–350 ms",
+   "variants": [
+    "up",
+    "down"
+   ],
+   "verdict": "avoid",
+   "nusuk": "Ranks and rewards turn worship into a contest (M4). Neutral counters (gate 3, day 2) use TY08 instead.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY10",
+   "family": "Kinetic type",
+   "name": "Line by line build",
+   "t": "0:01 · 0:12 · 0:19–0:21",
+   "what": "A title arrives one line at a time.",
+   "ms": "lines 150–250 ms apart, slide 16–24 px, ease-out",
+   "variants": [
+    "slide up",
+    "slide from reading side",
+    "mask reveal"
+   ],
+   "verdict": "use",
+   "nusuk": "Two-line titles; no reward language.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY11",
+   "family": "Kinetic type",
+   "name": "Word roll (slot)",
+   "t": "2:28.2",
+   "what": "A vertical carousel rolls through options; the active one is sharp, neighbours faded.",
+   "ms": "step 350–450 ms ease-in-out, hold 300–500 ms",
+   "variants": [
+    "up",
+    "down",
+    "with icons",
+    "ending on \"and more\""
+   ],
+   "verdict": "use",
+   "nusuk": "«احجز الروضة / عربات العمرة / الفنادق / والمزيد».",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY12",
+   "family": "Kinetic type",
+   "name": "Media inside a sentence",
+   "t": "0:16.6–0:17.6",
+   "what": "The gap between two words opens and a picture or clip slides in.",
+   "ms": "gap opens 300 ms; media scales in 300 ms",
+   "variants": [
+    "thumbnail",
+    "clip strip",
+    "icon"
+   ],
+   "verdict": "adapt",
+   "nusuk": "A real screenshot of the feature between the words of its tagline.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY13",
+   "family": "Kinetic type",
+   "name": "Type style morph",
+   "t": "0:18–0:22",
+   "what": "The same words switch weight, style or fill on each beat.",
+   "ms": "switch every 250–400 ms",
+   "variants": [
+    "weight",
+    "fill",
+    "outline"
+   ],
+   "verdict": "adapt",
+   "nusuk": "One family (IBM Plex Sans Arabic): Light ↔ Regular only (DL-38: no Medium or SemiBold), or a colour change; no outline or novelty fonts.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY14",
+   "family": "Kinetic type",
+   "name": "Gradient sweep through letters",
+   "t": "2:04.5",
+   "what": "Light or colour travels through big letters.",
+   "ms": "one sweep 1.2–1.8 s",
+   "variants": [
+    "left to right",
+    "right to left"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Illumination gold sweeping one brand word, once.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY15",
+   "family": "Kinetic type",
+   "name": "Giant word",
+   "t": "0:08 · 2:14.2–2:15.2",
+   "what": "One word fills the frame and pushes slowly.",
+   "ms": "push 1.06× over 1.5–2 s",
+   "variants": [
+    "push in",
+    "push out",
+    "motion-blurred arrival"
+   ],
+   "verdict": "use",
+   "nusuk": "One word per feature («اكتشف»).",
+   "inapp": "video only"
+  },
+  {
+   "id": "TY16",
+   "family": "Kinetic type",
+   "name": "Text with connector",
+   "t": "2:33.2 · 2:33.5",
+   "what": "A line with an end dot draws to or through the text.",
+   "ms": "draw 400–600 ms ease-out",
+   "variants": [
+    "arrow line",
+    "crosshair through text"
+   ],
+   "verdict": "use",
+   "nusuk": "Points to the next scene; reads like a map path.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI01",
+   "family": "UI choreography",
+   "name": "Dropdown and option walk",
+   "t": "0:33–0:35 · 0:53.1",
+   "what": "A list opens, the highlight steps through options, a check lands.",
+   "ms": "open 200–250 ms; 300 ms per step",
+   "variants": [
+    "open only",
+    "walk and choose",
+    "close on choose"
+   ],
+   "verdict": "use",
+   "nusuk": "Language, city, gate pickers.",
+   "inapp": "250 ms (M8)"
+  },
+  {
+   "id": "UI02",
+   "family": "UI choreography",
+   "name": "Chip select",
+   "t": "0:54.8 · 2:26.8 · 2:30",
+   "what": "The chosen chip fills with the accent and the value updates.",
+   "ms": "100–150 ms",
+   "variants": [
+    "single",
+    "with value count"
+   ],
+   "verdict": "use",
+   "nusuk": "Party size, time slot, amount.",
+   "inapp": "100 ms (M8)"
+  },
+  {
+   "id": "UI03",
+   "family": "UI choreography",
+   "name": "Button enable sweep",
+   "t": "0:55.1",
+   "what": "A light sweep crosses a disabled button, then it fills solid.",
+   "ms": "sweep 400 ms, fill 150 ms",
+   "variants": [
+    "sweep then fill",
+    "fill only"
+   ],
+   "verdict": "use",
+   "nusuk": "Once per state change; never a resting shimmer (M8).",
+   "inapp": "250 ms, once"
+  },
+  {
+   "id": "UI04",
+   "family": "UI choreography",
+   "name": "CTA press",
+   "t": "2:37.5 · 2:39.8",
+   "what": "The button dips and returns; in films the camera may zoom on it.",
+   "ms": "1 → 0.96 → 1 in 200 ms",
+   "variants": [
+    "press",
+    "press + camera zoom"
+   ],
+   "verdict": "use",
+   "nusuk": "Every primary action shown in a film.",
+   "inapp": "100 ms (M8)"
+  },
+  {
+   "id": "UI05",
+   "family": "UI choreography",
+   "name": "Button becomes the screen",
+   "t": "2:27.8",
+   "what": "A button grows to full bleed in its colour and becomes the next scene.",
+   "ms": "400–600 ms ease-in-out",
+   "variants": [
+    "grow",
+    "grow + colour shift"
+   ],
+   "verdict": "use",
+   "nusuk": "«احجز» grows into the confirmation scene.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI06",
+   "family": "UI choreography",
+   "name": "Tab underline slide",
+   "t": "2:12.2",
+   "what": "The underline slides to the new tab; others fade.",
+   "ms": "≈350 ms ease-out (measured)",
+   "variants": [
+    "underline",
+    "pill"
+   ],
+   "verdict": "use",
+   "nusuk": "DL Header Tabs.",
+   "inapp": "250 ms (M8)"
+  },
+  {
+   "id": "UI07",
+   "family": "UI choreography",
+   "name": "Stepper and redistributing bars",
+   "t": "0:37–0:39",
+   "what": "A stepper changes and a row of bars re-shares the total.",
+   "ms": "value 150 ms; bars 300 ms, 40 ms apart",
+   "variants": [
+    "equal → weighted",
+    "add bar",
+    "remove bar"
+   ],
+   "verdict": "use",
+   "nusuk": "Companions count; seats per day.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI08",
+   "family": "UI choreography",
+   "name": "Prompt typing and send",
+   "t": "2:18.5–2:20.5",
+   "what": "A question types into the input, wraps, the send button lights, the camera pushes into it.",
+   "ms": "typing 30–40 chars/s; push 300 ms",
+   "variants": [
+    "type only",
+    "type + send",
+    "type + send + zoom"
+   ],
+   "verdict": "use",
+   "nusuk": "Nusuk AI (M9C).",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI09",
+   "family": "UI choreography",
+   "name": "Sheet content morph",
+   "t": "0:54.1",
+   "what": "A sheet swaps content: header slides down, old content lifts away, new content rises.",
+   "ms": "≈350 ms",
+   "variants": [
+    "swap",
+    "grow taller",
+    "shrink"
+   ],
+   "verdict": "use",
+   "nusuk": "DL BottomSheet steps.",
+   "inapp": "250 ms (M8)"
+  },
+  {
+   "id": "UI10",
+   "family": "UI choreography",
+   "name": "List stream-in",
+   "t": "2:10.1–2:11.5",
+   "what": "Items arrive top to bottom with fade and slight blur.",
+   "ms": "120–200 ms apart, 250 ms each",
+   "variants": [
+    "fade",
+    "fade + blur",
+    "slide"
+   ],
+   "verdict": "use",
+   "nusuk": "Guidance steps, announcements.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI11",
+   "family": "UI choreography",
+   "name": "Timeline with NOW line",
+   "t": "2:06.8–2:08",
+   "what": "Cards scroll past a NOW line, then the view pulls back to the whole list.",
+   "ms": "scroll 600 ms; pull back 800 ms",
+   "variants": [
+    "scroll",
+    "pull back"
+   ],
+   "verdict": "use",
+   "nusuk": "Prayer times and the day plan; NOW line in a DL colour.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI12",
+   "family": "UI choreography",
+   "name": "Card stack scroll",
+   "t": "2:34.2",
+   "what": "Stacked cards scroll up with stagger and slight scale.",
+   "ms": "80 ms apart, 400 ms each",
+   "variants": [
+    "up",
+    "down"
+   ],
+   "verdict": "use",
+   "nusuk": "My bookings.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI13",
+   "family": "UI choreography",
+   "name": "Row lift",
+   "t": "0:02 · 0:05.5 · 1:23.6",
+   "what": "One row lifts out as a card while the list blurs past behind it.",
+   "ms": "lift 300 ms; list blur scroll 600 ms",
+   "variants": [
+    "lift",
+    "lift + highlight"
+   ],
+   "verdict": "adapt",
+   "nusuk": "\"Your booking among many\", without ranking or rewards.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI14",
+   "family": "UI choreography",
+   "name": "Checklist ticks",
+   "t": "0:16.6–0:17.6",
+   "what": "Checks tick on, one by one.",
+   "ms": "150 ms each, 120 ms apart",
+   "variants": [
+    "on",
+    "on/off"
+   ],
+   "verdict": "use",
+   "nusuk": "Permit requirements; what to bring.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI15",
+   "family": "UI choreography",
+   "name": "Skeleton to content",
+   "t": "1:30–1:37",
+   "what": "Placeholder blocks resolve into real content; the button lights.",
+   "ms": "300 ms crossfade",
+   "variants": [
+    "fade",
+    "wipe"
+   ],
+   "verdict": "use",
+   "nusuk": "Loading done right; only the wait may loop (M8).",
+   "inapp": "250 ms"
+  },
+  {
+   "id": "UI16",
+   "family": "UI choreography",
+   "name": "Focus callout",
+   "t": "0:46.8",
+   "what": "The interface defocuses and one label or control stays sharp in the centre.",
+   "ms": "defocus 400 ms",
+   "variants": [
+    "label",
+    "control"
+   ],
+   "verdict": "use",
+   "nusuk": "Point at one control.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI17",
+   "family": "UI choreography",
+   "name": "Thinking dots and streamed answer",
+   "t": "2:22.2–2:25",
+   "what": "Dots pulse while waiting; answer cards and text stream in.",
+   "ms": "dots 1.2 s cycle while waiting; text 40–60 chars/s",
+   "variants": [
+    "dots",
+    "stream",
+    "stacked answer cards"
+   ],
+   "verdict": "use",
+   "nusuk": "Nusuk AI; the dots loop only while the wait lasts (M8).",
+   "inapp": "wait loop only"
+  },
+  {
+   "id": "UI18",
+   "family": "UI choreography",
+   "name": "Source tree",
+   "t": "2:20.8–2:21.8",
+   "what": "A line branches from the question to the sources; each source lands with a dot.",
+   "ms": "branch 300 ms each, 120 ms apart",
+   "variants": [
+    "tree",
+    "fan"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Show the sources Nusuk AI really used, only when true.",
+   "inapp": "video only"
+  },
+  {
+   "id": "UI19",
+   "family": "UI choreography",
+   "name": "Raised tile press",
+   "t": "0:21–0:22",
+   "what": "A raised 3D tile depresses; small balls drop from it.",
+   "ms": "press 200 ms",
+   "variants": [
+    "press",
+    "press + drop"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Tactile pause or help control; no playful drops on safety screens.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA01",
+   "family": "Data and charts",
+   "name": "Line draw with leading dot",
+   "t": "1:41.6–1:43.6 · 0:56.5 · 2:36.8",
+   "what": "A glowing dot draws a line; sparkles trail it.",
+   "ms": "draw 1.2–2.5 s ease-in-out; head glow",
+   "variants": [
+    "dot head",
+    "no head",
+    "with trail sparkles"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Journeys and progress (route, steps); sparkles off on worship.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA02",
+   "family": "Data and charts",
+   "name": "Companion dashed line",
+   "t": "0:57.8–0:58.8",
+   "what": "A dashed line follows the main line at a set gap.",
+   "ms": "same timing as DA01",
+   "variants": [
+    "above",
+    "below"
+   ],
+   "verdict": "use",
+   "nusuk": "Planned vs actual route or time.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA03",
+   "family": "Data and charts",
+   "name": "Bars grow in stagger",
+   "t": "1:03 · 0:49 · 0:37.5",
+   "what": "Bars grow from the baseline one after another.",
+   "ms": "40–80 ms apart, 300–500 ms each",
+   "variants": [
+    "vertical",
+    "horizontal",
+    "from the centre"
+   ],
+   "verdict": "use",
+   "nusuk": "Crowd level by hour; capacity.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA04",
+   "family": "Data and charts",
+   "name": "Candles and ticks",
+   "t": "0:27 · 0:41.5",
+   "what": "Price candles draw and tick.",
+   "ms": "tick 300–500 ms",
+   "variants": [
+    "candles"
+   ],
+   "verdict": "avoid",
+   "nusuk": "Trading-specific; pins move to DA07.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA05",
+   "family": "Data and charts",
+   "name": "Tooltip pop",
+   "t": "1:03.8",
+   "what": "A tooltip card scales in and its value counts.",
+   "ms": "200 ms, 0.9 → 1",
+   "variants": [
+    "pop",
+    "pop + count"
+   ],
+   "verdict": "use",
+   "nusuk": "Explain one data point.",
+   "inapp": "100–250 ms"
+  },
+  {
+   "id": "DA06",
+   "family": "Data and charts",
+   "name": "Live data tick",
+   "t": "0:48–0:50",
+   "what": "Rows update and a value flashes.",
+   "ms": "flash 300 ms",
+   "variants": [
+    "update",
+    "flash"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Live status (gate open, crowd level) without red/green alarm flashing.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA07",
+   "family": "Data and charts",
+   "name": "Event pins pop",
+   "t": "0:41.4",
+   "what": "Pins pop onto a chart.",
+   "ms": "80 ms apart, 200 ms each",
+   "variants": [
+    "pins",
+    "avatars"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Map pins: gates, clinics, meeting points.",
+   "inapp": "video only"
+  },
+  {
+   "id": "DA08",
+   "family": "Data and charts",
+   "name": "Staircase bars wipe",
+   "t": "2:43.2–2:44.2",
+   "what": "Bars rise in a diagonal stair and wipe the frame.",
+   "ms": "40 ms apart, 300 ms each",
+   "variants": [
+    "stair up",
+    "stair down"
+   ],
+   "verdict": "use",
+   "nusuk": "Transition that reads as steps of the journey.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA01",
+   "family": "Camera and device",
+   "name": "Device swoop-in",
+   "t": "0:26.8",
+   "what": "A tilted phone enters with motion blur and keeps drifting.",
+   "ms": "enter 500–700 ms ease-out, then slow drift",
+   "variants": [
+    "from corner",
+    "with tilt",
+    "with blur"
+   ],
+   "verdict": "use",
+   "nusuk": "Introduce the app screen.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA02",
+   "family": "Camera and device",
+   "name": "Device rise",
+   "t": "1:52.9 · 2:39.2",
+   "what": "A phone rises from the bottom edge into frame.",
+   "ms": "500–700 ms ease-out",
+   "variants": [
+    "rise",
+    "rise + tilt"
+   ],
+   "verdict": "use",
+   "nusuk": "Feature intros in 9:16.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA03",
+   "family": "Camera and device",
+   "name": "Push in / pull out",
+   "t": "0:35.1 · 1:04 · 2:30",
+   "what": "The camera scales into a part of the interface and back out.",
+   "ms": "scale 1 → 1.3–2 over 0.8–2 s ease-in-out; titles push ≈ 30–45 %/s (measured)",
+   "variants": [
+    "push",
+    "pull",
+    "push then pull"
+   ],
+   "verdict": "use",
+   "nusuk": "Bring a control to reading size.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA04",
+   "family": "Camera and device",
+   "name": "Pan across the interface",
+   "t": "0:48–0:50",
+   "what": "The camera pans across a wide interface.",
+   "ms": "1–2 s ease-in-out",
+   "variants": [
+    "horizontal",
+    "vertical"
+   ],
+   "verdict": "use",
+   "nusuk": "Long lists, maps.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA05",
+   "family": "Camera and device",
+   "name": "Whip pan",
+   "t": "0:28.8",
+   "what": "A fast motion-blurred pan to the next scene.",
+   "ms": "150–250 ms",
+   "variants": [
+    "left",
+    "right",
+    "up"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Interface scenes only; never on sacred imagery.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA06",
+   "family": "Camera and device",
+   "name": "3D tilt fly-through",
+   "t": "1:43.9–1:46.9 · 1:47.3",
+   "what": "The camera flies along a tilted surface with a light shaft.",
+   "ms": "2–3 s",
+   "variants": [
+    "along a line",
+    "over a card"
+   ],
+   "verdict": "use",
+   "nusuk": "Hero moments; crafted, not overused.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA07",
+   "family": "Camera and device",
+   "name": "Layered parallax",
+   "t": "0:36.8 · 0:43.8 · 1:52.9",
+   "what": "Layers move at different speeds: panel over desktop, fanned cards, soft shapes.",
+   "ms": "drift 4–8 px/s per layer",
+   "variants": [
+    "two layers",
+    "fanned stack",
+    "soft shapes"
+   ],
+   "verdict": "use",
+   "nusuk": "Depth without spectacle; none under Reduce Motion (M10).",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA08",
+   "family": "Camera and device",
+   "name": "Focus pull",
+   "t": "0:46.8 · 2:23",
+   "what": "Background goes out of focus as the subject sharpens.",
+   "ms": "400–600 ms",
+   "variants": [
+    "to front",
+    "to back"
+   ],
+   "verdict": "use",
+   "nusuk": "Guide the eye.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA09",
+   "family": "Camera and device",
+   "name": "Zoom into one item",
+   "t": "2:35.2–2:36.5",
+   "what": "From a cloud of items the camera dives into one, which becomes the detail view.",
+   "ms": "800 ms ease-in-out",
+   "variants": [
+    "to row",
+    "to card"
+   ],
+   "verdict": "use",
+   "nusuk": "From many pilgrims to you; from the map to one gate.",
+   "inapp": "video only"
+  },
+  {
+   "id": "CA10",
+   "family": "Camera and device",
+   "name": "Product turntable",
+   "t": "0:13–0:18",
+   "what": "An object rotates slowly in light.",
+   "ms": "360° over 6–10 s, or a 30° rock",
+   "variants": [
+    "rotate",
+    "rock"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Nusuk card, wristband, permit card.",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB01",
+   "family": "3D objects",
+   "name": "Medallion flip-in",
+   "t": "0:29.8–0:30.8 · 1:50.3",
+   "what": "A logo coin spins in on its axis and lands, or rolls through a word.",
+   "ms": "spin 600 ms ease-out",
+   "variants": [
+    "flip in",
+    "roll through text",
+    "edge spin"
+   ],
+   "verdict": "adapt",
+   "nusuk": "A feature icon or the eight-point star on a disc, never money and never the Nusuk logo (DESIGN.md: the logo is never rotated or put in a shape).",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB02",
+   "family": "3D objects",
+   "name": "Coin burst / rain",
+   "t": "2:40.5 · 1:28–1:38",
+   "what": "Coins burst out of the phone or rain down.",
+   "ms": "600–900 ms",
+   "variants": [
+    "burst",
+    "rain"
+   ],
+   "verdict": "avoid",
+   "nusuk": "Money spectacle; clashes with M4.",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB03",
+   "family": "3D objects",
+   "name": "Slab stack drift",
+   "t": "0:00–0:12",
+   "what": "Glossy stacked slabs drift diagonally behind text.",
+   "ms": "drift 8–12 s per crossing",
+   "variants": [
+    "diagonal",
+    "vertical"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Stacked service cards behind a title.",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB04",
+   "family": "3D objects",
+   "name": "Card carousel",
+   "t": "2:41.2–2:42.5",
+   "what": "Cards cycle vertically with reflections.",
+   "ms": "400 ms per card",
+   "variants": [
+    "vertical",
+    "fan"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Permit, ticket and Nusuk cards.",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB05",
+   "family": "3D objects",
+   "name": "Extruded logo fly-by",
+   "t": "1:47.3",
+   "what": "The camera passes over a 3D logo slab.",
+   "ms": "1.5 s",
+   "variants": [
+    "fly-by"
+   ],
+   "verdict": "adapt",
+   "nusuk": "An extruded eight-point star or feature icon; the Nusuk logo is never extruded (no 3D, shadows or gradients on the mark). Crafted 3D for the flagship film.",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB06",
+   "family": "3D objects",
+   "name": "Object out of the screen",
+   "t": "1:25–1:38",
+   "what": "An object pops out of the phone screen into space.",
+   "ms": "500 ms with slight overshoot",
+   "variants": [
+    "pop out",
+    "drop in"
+   ],
+   "verdict": "adapt",
+   "nusuk": "A ticket or permit leaving the phone.",
+   "inapp": "video only"
+  },
+  {
+   "id": "OB07",
+   "family": "3D objects",
+   "name": "Pleated slats",
+   "t": "2:43.5",
+   "what": "Full-bleed vertical slats with light falling across.",
+   "ms": "light drift 2 s",
+   "variants": [
+    "vertical",
+    "horizontal"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Mashrabiya-like light in DL colours.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP01",
+   "family": "Light and particles",
+   "name": "Sparkle twinkle",
+   "t": "0:24.5 · 1:51.3",
+   "what": "Four-point stars twinkle around a subject.",
+   "ms": "each 400–600 ms",
+   "variants": [
+    "few",
+    "trail"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Sparing; never on completing a rite (M8: nothing celebratory on worship).",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP02",
+   "family": "Light and particles",
+   "name": "Light shaft and pedestal",
+   "t": "0:31.1",
+   "what": "A vertical light shaft with an ellipse shadow presents an object.",
+   "ms": "shaft fade 300 ms",
+   "variants": [
+    "shaft",
+    "pedestal"
+   ],
+   "verdict": "use",
+   "nusuk": "Spotlight on a feature.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP03",
+   "family": "Light and particles",
+   "name": "Comet streak",
+   "t": "0:31.8 · 3×3 cells",
+   "what": "A thin light streak crosses the frame.",
+   "ms": "300–500 ms",
+   "variants": [
+    "diagonal",
+    "arc"
+   ],
+   "verdict": "use",
+   "nusuk": "Transition accent.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP04",
+   "family": "Light and particles",
+   "name": "Glow orbs",
+   "t": "2:02.5 · 0:51.1",
+   "what": "Soft blurred orbs drift in the corners.",
+   "ms": "drift 6–10 s",
+   "variants": [
+    "two orbs",
+    "one orb"
+   ],
+   "verdict": "use",
+   "nusuk": "Ambient light in DL colours.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP05",
+   "family": "Light and particles",
+   "name": "Radial glow pulse",
+   "t": "1:26.6 · 1:41.6",
+   "what": "A glow swells behind text or a dot.",
+   "ms": "one pulse 800 ms",
+   "variants": [
+    "once",
+    "twice"
+   ],
+   "verdict": "adapt",
+   "nusuk": "One pulse, no loop (M8).",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP06",
+   "family": "Light and particles",
+   "name": "Concentric rings",
+   "t": "0:26.1 · 1:51.3 · 2:01.5",
+   "what": "Rings ripple out behind a word.",
+   "ms": "ring every 600 ms, 2–3 rings",
+   "variants": [
+    "ripple out",
+    "still rings"
+   ],
+   "verdict": "use",
+   "nusuk": "Water, sound, calm (Zamzam, adhan reminders).",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP07",
+   "family": "Light and particles",
+   "name": "Orbit rings with dots",
+   "t": "1:08.1",
+   "what": "Tilted ellipse orbits with small dots travelling round.",
+   "ms": "one orbit 4–6 s",
+   "variants": [
+    "flat",
+    "tilted"
+   ],
+   "verdict": "adapt",
+   "nusuk": "If it evokes tawaf it runs counter-clockwise (NU01).",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP08",
+   "family": "Light and particles",
+   "name": "Brush swoosh into an icon",
+   "t": "2:14.8–2:17.2",
+   "what": "A brush stroke sweeps round a word, then draws an icon ring.",
+   "ms": "sweep 500 ms; ring 500 ms",
+   "variants": [
+    "sweep",
+    "sweep + ring"
+   ],
+   "verdict": "use",
+   "nusuk": "The Nusuk AI mark.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP09",
+   "family": "Light and particles",
+   "name": "Bubble cloud",
+   "t": "2:35.2",
+   "what": "Avatar bubbles float in a loose cloud.",
+   "ms": "float 3–6 s cycles",
+   "variants": [
+    "dense",
+    "sparse"
+   ],
+   "verdict": "use",
+   "nusuk": "Community and companions; no real faces.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP10",
+   "family": "Light and particles",
+   "name": "Bar skyline",
+   "t": "0:23.4–0:25.2",
+   "what": "Translucent bars rise like a skyline; the camera pushes through.",
+   "ms": "rise 400 ms each, 60 ms apart",
+   "variants": [
+    "rise",
+    "push through"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Abstract only; no imitation of the Haram skyline.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP11",
+   "family": "Light and particles",
+   "name": "Ball choreography",
+   "t": "0:13–0:22",
+   "what": "Balls bounce, collide, ride slider rails, merge, a half-sun rises.",
+   "ms": "300–600 ms per move",
+   "variants": [
+    "bounce",
+    "merge",
+    "rails",
+    "half-sun"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Abstract explainers: a group as dots coming together.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP12",
+   "family": "Light and particles",
+   "name": "Dot-matrix rhythm",
+   "t": "0:13–0:16",
+   "what": "A grid of blocks with dots that light in a rhythm.",
+   "ms": "150 ms per step",
+   "variants": [
+    "rows",
+    "random"
+   ],
+   "verdict": "use",
+   "nusuk": "Time slots filling.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP13",
+   "family": "Light and particles",
+   "name": "Pixel dissolve",
+   "t": "1:29.1",
+   "what": "A stepped pixel mask dissolves the subject.",
+   "ms": "300 ms",
+   "variants": [
+    "dissolve"
+   ],
+   "verdict": "avoid",
+   "nusuk": "Game tone.",
+   "inapp": "video only"
+  },
+  {
+   "id": "LP14",
+   "family": "Light and particles",
+   "name": "Sunburst with cash",
+   "t": "1:26.6–1:37",
+   "what": "Rays burst behind a jackpot number with flying cash.",
+   "ms": "burst 600 ms",
+   "variants": [
+    "burst"
+   ],
+   "verdict": "avoid",
+   "nusuk": "Gambling cues; a trust red line.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR01",
+   "family": "Transitions",
+   "name": "Cut on the beat",
+   "t": "throughout",
+   "what": "Hard cuts timed to music beats.",
+   "ms": "median shot 1.2 s (Based), 2.0 s (Fomo), 0.6 s (Apple cells)",
+   "variants": [
+    "cut"
+   ],
+   "verdict": "adapt",
+   "nusuk": "No melodic music in Nusuk (sound brand): cut where a motion or a phrase ends; shots 1.5–3 s.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR02",
+   "family": "Transitions",
+   "name": "Orb flood",
+   "t": "2:02.5–2:03.5",
+   "what": "Orbs grow until their colour floods the frame.",
+   "ms": "600–900 ms",
+   "variants": [
+    "one orb",
+    "two orbs"
+   ],
+   "verdict": "use",
+   "nusuk": "Opener into the first feature.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR03",
+   "family": "Transitions",
+   "name": "Element becomes an orb",
+   "t": "2:13.5–2:14.2",
+   "what": "A button blurs into an orb that carries into the next scene.",
+   "ms": "400 ms",
+   "variants": [
+    "button → orb",
+    "icon → orb"
+   ],
+   "verdict": "use",
+   "nusuk": "Carry the AI mark between scenes.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR04",
+   "family": "Transitions",
+   "name": "Icon morph",
+   "t": "1:41.3–1:41.6",
+   "what": "A play glyph becomes a dot that starts the next scene.",
+   "ms": "300 ms",
+   "variants": [
+    "glyph → dot",
+    "dot → glyph"
+   ],
+   "verdict": "use",
+   "nusuk": "Ties two scenes with one shape.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR05",
+   "family": "Transitions",
+   "name": "Match cut on an object",
+   "t": "0:30–0:32 · 2:27.8",
+   "what": "An object or button carries across the cut into the next scene.",
+   "ms": "on the cut",
+   "variants": [
+    "object",
+    "colour"
+   ],
+   "verdict": "use",
+   "nusuk": "Continuity between features.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR06",
+   "family": "Transitions",
+   "name": "Blur crossfade",
+   "t": "2:18.2",
+   "what": "One scene blurs out as the next blurs in.",
+   "ms": "300–500 ms",
+   "variants": [
+    "blur",
+    "blur + scale"
+   ],
+   "verdict": "use",
+   "nusuk": "Soft change of topic.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR07",
+   "family": "Transitions",
+   "name": "Crosshair converge",
+   "t": "2:33.5",
+   "what": "Lines with end dots converge on the subject.",
+   "ms": "400 ms",
+   "variants": [
+    "two lines",
+    "four lines"
+   ],
+   "verdict": "use",
+   "nusuk": "Focus on one item.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR08",
+   "family": "Transitions",
+   "name": "Staircase wipe",
+   "t": "2:43.2",
+   "what": "See DA08.",
+   "ms": "see DA08",
+   "variants": [
+    "see DA08"
+   ],
+   "verdict": "use",
+   "nusuk": "See DA08.",
+   "inapp": "video only"
+  },
+  {
+   "id": "TR09",
+   "family": "Transitions",
+   "name": "Shrink away",
+   "t": "1:08.8",
+   "what": "The scene scales down into the distance.",
+   "ms": "500 ms ease-in",
+   "variants": [
+    "to centre",
+    "to a point"
+   ],
+   "verdict": "use",
+   "nusuk": "End of a chapter.",
+   "inapp": "video only"
+  },
+  {
+   "id": "GR01",
+   "family": "Grids and formats",
+   "name": "2×2 grid reel",
+   "t": "0:00–0:22 · 1:11–1:24",
+   "what": "Four gutterless cells, each its own clip, cutting independently.",
+   "ms": "cells cut every 0.4–1.4 s, never all at once",
+   "variants": [
+    "gutterless",
+    "hairline gutters"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Four features at once; slower cells (2–3 s).",
+   "inapp": "video only"
+  },
+  {
+   "id": "GR02",
+   "family": "Grids and formats",
+   "name": "3×3 grid reel",
+   "t": "1:25–1:38",
+   "what": "Nine cells at once (the reel goes to nine, not six).",
+   "ms": "cells cut every 0.5–2 s, staggered",
+   "variants": [
+    "gutterless"
+   ],
+   "verdict": "adapt",
+   "nusuk": "The app overview: nine services at a glance.",
+   "inapp": "video only"
+  },
+  {
+   "id": "GR03",
+   "family": "Grids and formats",
+   "name": "2×3 and 3×2 grid reel",
+   "t": "added",
+   "what": "Six cells at once, for the six-up the brief asked for.",
+   "ms": "as GR01",
+   "variants": [
+    "2×3 landscape",
+    "3×2 portrait"
+   ],
+   "verdict": "use",
+   "nusuk": "Six services or six steps.",
+   "inapp": "video only"
+  },
+  {
+   "id": "GR04",
+   "family": "Grids and formats",
+   "name": "Full-frame film",
+   "t": "0:23–1:10 · 1:39–2:00 · 2:02–2:46",
+   "what": "One scene at a time, 20–45 s.",
+   "ms": "shots 1.2–2 s median",
+   "variants": [
+    "16:9",
+    "9:16",
+    "1:1",
+    "4:5"
+   ],
+   "verdict": "use",
+   "nusuk": "Feature intros and the overview film.",
+   "inapp": "video only"
+  },
+  {
+   "id": "BR01",
+   "family": "Brand moments",
+   "name": "\"Introducing\" opener",
+   "t": "2:01.5",
+   "what": "One quiet word with rings or orbs before the reveal.",
+   "ms": "1–1.5 s",
+   "variants": [
+    "rings",
+    "orbs"
+   ],
+   "verdict": "use",
+   "nusuk": "«نقدّم لكم» then the feature name.",
+   "inapp": "video only"
+  },
+  {
+   "id": "BR02",
+   "family": "Brand moments",
+   "name": "Logo end card",
+   "t": "1:09–1:10 · 2:44.2–2:46",
+   "what": "The wordmark holds, or the mark assembles from its parts.",
+   "ms": "hold 1–1.5 s; assemble 600 ms",
+   "variants": [
+    "hold",
+    "reveal from the right",
+    "pattern frame"
+   ],
+   "verdict": "adapt",
+   "nusuk": "The Nusuk logo from the brand files only: it fades in or a mask reveals it, and a pattern may assemble around it outside its clear space. Never assemble the mark from parts. With the M12 sound logo when it exists.",
+   "inapp": "video only"
+  },
+  {
+   "id": "BR03",
+   "family": "Brand moments",
+   "name": "HUD frame",
+   "t": "2:47.7–2:49",
+   "what": "Corner brackets and small crosshair marks frame a word.",
+   "ms": "brackets 300 ms",
+   "variants": [
+    "brackets",
+    "brackets + marks"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Frame one control or one number.",
+   "inapp": "video only"
+  },
+  {
+   "id": "BR04",
+   "family": "Brand moments",
+   "name": "Live-action inserts",
+   "t": "2:46.5–2:47.5",
+   "what": "Filmed macro shots: keys, a watch, a face.",
+   "ms": "cuts 250–300 ms",
+   "variants": [
+    "macro"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Filmed for the flagship (route b). In code: fast macro crops of the real interface. No faces of pilgrims without consent.",
+   "inapp": "video only"
+  },
+  {
+   "id": "BR05",
+   "family": "Brand moments",
+   "name": "OS glass tiles",
+   "t": "2:49–2:50",
+   "what": "System control tiles.",
+   "ms": "—",
+   "variants": [
+    "Nusuk widgets"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Never imitate OS controls; show Nusuk's own widgets (prayer, Qibla, booking) on a home screen. Native controls stay native (M10).",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU01",
+   "family": "Nusuk additions",
+   "name": "Tawaf circuit ring",
+   "t": "new",
+   "what": "Seven arcs fill counter-clockwise round a centre mark; the count reads 1–7.",
+   "ms": "one arc per lap, 600 ms ease-in-out; final ring closes softly",
+   "variants": [
+    "counter only",
+    "with lap labels"
+   ],
+   "verdict": "use",
+   "nusuk": "Counter-clockwise always; no confetti; pairs with the M10 bead tap.",
+   "inapp": "400 ms per change"
+  },
+  {
+   "id": "NU02",
+   "family": "Nusuk additions",
+   "name": "Sa'ee path",
+   "t": "new",
+   "what": "A dot travels between Safa and Marwa seven times; the path thickens each lap.",
+   "ms": "1.2 s per pass",
+   "variants": [
+    "seven passes",
+    "single pass"
+   ],
+   "verdict": "use",
+   "nusuk": "Ritual guidance.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU03",
+   "family": "Nusuk additions",
+   "name": "Prayer arc",
+   "t": "new",
+   "what": "The day as an arc with five prayer points; the now dot eases to the current time.",
+   "ms": "900 ms ease-in-out",
+   "variants": [
+    "arc",
+    "line"
+   ],
+   "verdict": "use",
+   "nusuk": "Prayer times, Ramadan.",
+   "inapp": "400 ms"
+  },
+  {
+   "id": "NU04",
+   "family": "Nusuk additions",
+   "name": "Qibla settle",
+   "t": "new",
+   "what": "A needle turns to direction and settles with at most one small overshoot.",
+   "ms": "600–800 ms",
+   "variants": [
+    "needle",
+    "arrow"
+   ],
+   "verdict": "use",
+   "nusuk": "Qibla; then it holds still.",
+   "inapp": "400 ms"
+  },
+  {
+   "id": "NU05",
+   "family": "Nusuk additions",
+   "name": "Permit issued seal",
+   "t": "new",
+   "what": "A seal presses (1.08 → 1) and its colour spreads; the QR resolves.",
+   "ms": "press 300 ms; spread 400 ms",
+   "variants": [
+    "seal",
+    "seal + QR"
+   ],
+   "verdict": "use",
+   "nusuk": "Permit and booking confirmed; dignified, not celebratory.",
+   "inapp": "250 ms"
+  },
+  {
+   "id": "NU06",
+   "family": "Nusuk additions",
+   "name": "Ticket rise",
+   "t": "new",
+   "what": "A ticket rises from a wallet slot; its perforation draws.",
+   "ms": "500 ms",
+   "variants": [
+    "rise",
+    "rise + perforation"
+   ],
+   "verdict": "use",
+   "nusuk": "Bookings, Golf Carts ticket.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU07",
+   "family": "Nusuk additions",
+   "name": "Watercolour bloom",
+   "t": "new",
+   "what": "A paint wash spreads from a point to reveal a Nusuk illustration.",
+   "ms": "1.2–1.8 s",
+   "variants": [
+    "from centre",
+    "from a corner"
+   ],
+   "verdict": "use",
+   "nusuk": "Ties films to the Nusuk visual system.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU08",
+   "family": "Nusuk additions",
+   "name": "Calligraphy stroke",
+   "t": "new",
+   "what": "An Arabic word draws its strokes, then fills.",
+   "ms": "stroke 1.2–2 s; fill 300 ms",
+   "variants": [
+    "stroke + fill",
+    "stroke only"
+   ],
+   "verdict": "use",
+   "nusuk": "«لبيك» and other short words; MSA; checked by the writing guide.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU09",
+   "family": "Nusuk additions",
+   "name": "Arabic word cascade",
+   "t": "new",
+   "what": "Arabic words enter from the right one by one, whole words only.",
+   "ms": "words 80–120 ms apart, 220 ms each",
+   "variants": [
+    "from the right",
+    "rise"
+   ],
+   "verdict": "use",
+   "nusuk": "The RTL version of TY01.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU10",
+   "family": "Nusuk additions",
+   "name": "Bilingual swap",
+   "t": "new",
+   "what": "The Arabic line rolls up and the English line rolls in on the same baseline.",
+   "ms": "400 ms ease-in-out",
+   "variants": [
+    "ar → en",
+    "en → ar"
+   ],
+   "verdict": "use",
+   "nusuk": "Global films.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU11",
+   "family": "Nusuk additions",
+   "name": "Arch reveal",
+   "t": "new",
+   "what": "An arch-shaped mask opens onto the scene.",
+   "ms": "700 ms ease-out",
+   "variants": [
+    "open",
+    "close"
+   ],
+   "verdict": "use",
+   "nusuk": "Openers and Madinah features.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU12",
+   "family": "Nusuk additions",
+   "name": "Geometric assemble",
+   "t": "new",
+   "what": "Eight-point star tiles assemble from the centre outward.",
+   "ms": "60 ms apart, 400 ms each",
+   "variants": [
+    "assemble",
+    "dissolve"
+   ],
+   "verdict": "use",
+   "nusuk": "Background texture for openers.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU13",
+   "family": "Nusuk additions",
+   "name": "Route draw on a map",
+   "t": "new",
+   "what": "A walking path draws with a moving dot; distance and time count beside it.",
+   "ms": "1.5–2.5 s",
+   "variants": [
+    "walk",
+    "cart"
+   ],
+   "verdict": "use",
+   "nusuk": "Haram gates, Golf Carts zones.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU14",
+   "family": "Nusuk additions",
+   "name": "Group gather",
+   "t": "new",
+   "what": "Scattered member dots ease to one point.",
+   "ms": "900 ms ease-in-out, 60 ms apart",
+   "variants": [
+    "gather",
+    "scatter"
+   ],
+   "verdict": "use",
+   "nusuk": "\"Your group is together\"; reunited (sound M8 light).",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU15",
+   "family": "Nusuk additions",
+   "name": "Crowd level breathe",
+   "t": "new",
+   "what": "Density cells ease between levels in DL status colours.",
+   "ms": "600 ms per change",
+   "variants": [
+    "grid",
+    "map"
+   ],
+   "verdict": "use",
+   "nusuk": "Crowd advisories; no red flashing.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU16",
+   "family": "Nusuk additions",
+   "name": "Journey step rail",
+   "t": "new",
+   "what": "Steps light in order along a rail: Miqat → Ihram → Tawaf → Sa'ee → Tahallul.",
+   "ms": "300 ms per step, 150 ms apart",
+   "variants": [
+    "horizontal",
+    "vertical"
+   ],
+   "verdict": "use",
+   "nusuk": "Umrah guide overview.",
+   "inapp": "250 ms"
+  },
+  {
+   "id": "NU17",
+   "family": "Nusuk additions",
+   "name": "Dawn gradient",
+   "t": "new",
+   "what": "The background warms from night ink to dawn gold.",
+   "ms": "3–5 s",
+   "variants": [
+    "dawn",
+    "dusk"
+   ],
+   "verdict": "use",
+   "nusuk": "Fajr and openers.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU18",
+   "family": "Nusuk additions",
+   "name": "Thikr bead ripple",
+   "t": "new",
+   "what": "Each count sends one soft ripple from the counter.",
+   "ms": "400 ms per ripple",
+   "variants": [
+    "ripple"
+   ],
+   "verdict": "use",
+   "nusuk": "No streaks or scores.",
+   "inapp": "100 ms"
+  },
+  {
+   "id": "NU19",
+   "family": "Nusuk additions",
+   "name": "Genuine hold timer",
+   "t": "new",
+   "what": "A calm ring drains for a real booking hold.",
+   "ms": "real time",
+   "variants": [
+    "ring",
+    "bar"
+   ],
+   "verdict": "use",
+   "nusuk": "Only when the hold is real (Scarcity rule); no red pulse.",
+   "inapp": "real time"
+  },
+  {
+   "id": "NU20",
+   "family": "Nusuk additions",
+   "name": "Heat advisory gauge",
+   "t": "new",
+   "what": "A gauge fills to the current level beside the advisory.",
+   "ms": "600 ms",
+   "variants": [
+    "gauge",
+    "bar"
+   ],
+   "verdict": "use",
+   "nusuk": "Safety; sound M11.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU21",
+   "family": "Nusuk additions",
+   "name": "Gate status flip",
+   "t": "new",
+   "what": "A gate card flips from closed to open with its status colour.",
+   "ms": "400 ms",
+   "variants": [
+    "flip",
+    "fade"
+   ],
+   "verdict": "use",
+   "nusuk": "Live and genuine only.",
+   "inapp": "250 ms"
+  },
+  {
+   "id": "NU22",
+   "family": "Nusuk additions",
+   "name": "Nusuk card turntable",
+   "t": "new",
+   "what": "The Nusuk card rotates in light with a sheen sweep.",
+   "ms": "6–10 s",
+   "variants": [
+    "rotate",
+    "rock"
+   ],
+   "verdict": "use",
+   "nusuk": "Card features and the overview film.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU23",
+   "family": "Nusuk additions",
+   "name": "Converging rings",
+   "t": "new",
+   "what": "Rings move inward toward one centre: people arriving from everywhere.",
+   "ms": "2–3 s",
+   "variants": [
+    "inward",
+    "outward"
+   ],
+   "verdict": "adapt",
+   "nusuk": "Sacred imagery goes through the visual-system rules and Shariah review first.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU24",
+   "family": "Nusuk additions",
+   "name": "Water ripple",
+   "t": "new",
+   "what": "Soft ripple rings on a water surface.",
+   "ms": "1.2 s per ring",
+   "variants": [
+    "ripple"
+   ],
+   "verdict": "use",
+   "nusuk": "Zamzam and hydration features.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU25",
+   "family": "Nusuk additions",
+   "name": "Hilal",
+   "t": "new",
+   "what": "The crescent waxes, or is sighted just above the horizon.",
+   "ms": "1.2–1.8 s ease-in-out",
+   "variants": [
+    "wax",
+    "sighting"
+   ],
+   "verdict": "use",
+   "nusuk": "Hijri dates, the start of a month, Ramadan and Hajj season notices. Informational, not celebratory.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU26",
+   "family": "Nusuk additions",
+   "name": "Queue advance",
+   "t": "new",
+   "what": "People ahead are served one by one and your place moves up.",
+   "ms": "500 ms per step",
+   "variants": [
+    "advance",
+    "your turn"
+   ],
+   "verdict": "use",
+   "nusuk": "Virtual queues (Rawdah, service centres). Calm: no countdown pressure, only true positions.",
+   "inapp": "video only"
+  },
+  {
+   "id": "NU27",
+   "family": "Nusuk additions",
+   "name": "Miqat boundary",
+   "t": "new",
+   "what": "A route reaches the miqat ring and a quiet note appears.",
+   "ms": "route 1.5–2.5 s; note 300 ms",
+   "variants": [
+    "approach",
+    "cross"
+   ],
+   "verdict": "use",
+   "nusuk": "Flights and the Umrah journey: the ihram reminder before the miqat. Wording through nusuk-content-writer; no fatwa language.",
+   "inapp": "video only"
+  }
+ ]
+}

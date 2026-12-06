@@ -2,6 +2,8 @@
 
 All 32 DL files in the ELM - HUIC Figma organisation. Add the library from Assets → Libraries and insert from there; open a file to read its components and guidance. Links open for people with access to the DL folder. Set and variant counts include the private masters (names starting with `_`) and were read on 14 November 2026. None of these files is deprecated; changes are announced on the DL Teams channel. Counts show component sets and variants as of 2 November 2026 (🧭 Navigation and 🃏 Cards: 8 November 2026).
 
+**What counts as a DL file (5 December 2026, the DL Advisor):** only the files listed on this page. A Figma file outside the Design System folder is not part of the DL, and nothing from it is read, mapped or coded, until it is listed here; for example, *Nusuk Masar - Design system DGA* is not a DL file. A file that is listed but deprecated stays in the list, marked, until it is removed.
+
 ## Foundations and assets
 
 | File | What it holds |
@@ -32,7 +34,7 @@ All 32 DL files in the ELM - HUIC Figma organisation. Add the library from Asset
 | [🃏 Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl) | Member, Request (11), Option (10), Media (21), Add to Cart CTA, Price Options, Faces, Playlist, Hints, Guide · re-read 10 Nov 2026 |
 | [🛍️ Market](https://www.figma.com/design/5X9RDeo33hZFEhtjVUYr5c) | New 10 Nov 2026 · 15 public sets and 5 private (17 Nov 2026): product page, cart items, categories, gifting, eSIM, order and shipment tracking, Udhiya details |
 | [👩🏻‍💻 Avatar](https://www.figma.com/design/doe7J5GzfjwD9ysWHZuVIG) | 4 sets · 53 variants |
-| [📅 Date & Time](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU) | 26 sets · 55 variants |
+| [📅 Date & Time (Backup)](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU) | **Deprecated 5 Dec 2026**, kept as a backup. Every set has its replacement, under the same name, on [🪁 Booking Experience › 📅 Date & Time](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11314); insert from there, not from this file |
 | [⭐️ Rating & CSAT](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl) | 12 sets · 49 variants |
 | [🎫 Widgets](https://www.figma.com/design/VMlLoRqMJLSCKW2Fl2THrS) | 6 sets · 17 variants |
 | [🔦 Tracker](https://www.figma.com/design/nj7L8ks27djv1LmxZYFTM8) | 6 sets · 26 variants |
@@ -46,7 +48,7 @@ All 32 DL files in the ELM - HUIC Figma organisation. Add the library from Asset
 | [🎥 Media](https://www.figma.com/design/H7XuGETBwnvlKavVamZXWt) | 19 sets · 28 variants |
 | [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR) | 10 sets · 57 variants |
 | [🗺️ Map](https://www.figma.com/design/b2qV49cswRJHHiXMzJhaxz) | Map screens and pins |
-| [🏖️ Travel](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU) | 25 sets · 49 variants |
+| [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU) | Was 🏖️ Travel (same file). 33 sets · 98 variants on two pages, read 5 Dec 2026: [🏖️ Tickets and Reservation](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (17 sets · 50: flights, hotels, from–to, tickets, QR codes, booking slots) and [📅 Date & Time](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11314) (16 sets · 48: day tabs, list of dates, date and time pickers, time slots, Pray Card, Information; replaces the 📅 Date & Time file). The [🪁 E2E Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627) page shows the parts in a flow (Hateem) |
 | [Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ) | Companion details · 3 sets |
 
 ## How the libraries depend on each other
@@ -55,8 +57,8 @@ Most DL files use components from other DL files, so one publish can leave sever
 
 1. ⚙️ Foundation, 🎨 Icons, 👩🏻‍💻 Avatar, 📻 Switches, 🎹 Tabs, 🍟 Chips
 2. 🕹️ Buttons, ⚡️ Animation
-3. ‼️ Status Handlers, ⌨️ Inputs, 🧭 Navigation, 🃏 Cards, 🛎️ Notifications, 🔌 Misc, 🎫 Widgets, ⭐️ Rating, ⬇️ Dropdown, ⬆️ Modals, 💬 Chat UI, 🗺️ Map, 🏖️ Travel, 🖼️ Visual Assets. These use each other, so go round them until nothing changes; it took four rounds on 15 November.
-4. 💸 Payment, 🎥 Media, 🔦 Tracker, 🛍️ Market, 📅 Date & Time
+3. ‼️ Status Handlers, ⌨️ Inputs, 🧭 Navigation, 🃏 Cards, 🛎️ Notifications, 🔌 Misc, 🎫 Widgets, ⭐️ Rating, ⬇️ Dropdown, ⬆️ Modals, 💬 Chat UI, 🗺️ Map, 🪁 Booking Experience, 🖼️ Visual Assets. These use each other, so go round them until nothing changes; it took four rounds on 15 November.
+4. 💸 Payment, 🎥 Media, 🔦 Tracker, 🛍️ Market (📅 Date & Time is deprecated: do not publish it)
 5. Files that only consume: Templates & Patterns, 🕋 Hajj Theme, 📱 App Assets, Nusuk Companion. Accept their updates; they are not published as libraries.
 
 Loops to expect: Foundation and Visual Assets / Animation (Foundation's documentation pages); Buttons and Animation (Loading Icon); Inputs and Navigation (File Uploader Sheet and Direction Sheet); Cards, Misc, Chat UI and Widgets.
@@ -64,6 +66,7 @@ Loops to expect: Foundation and Visual Assets / Animation (Foundation's document
 ## Which file for which job
 
 - **Tokens, text styles, effects, motion:** ⚙️ Foundation. Every other file consumes it; never copy its variables into another file.
-- **A screen for a journey:** Navigation (toolbar, tab bar, sheets) + Cards + Status Handlers, then the feature file (Travel, Payment, Media, Chat UI, Map).
+- **A screen for a journey:** Navigation (toolbar, tab bar, sheets) + Cards + Status Handlers, then the feature file (Booking Experience, Payment, Media, Chat UI, Map).
+- **Dates, days and time slots:** 🪁 Booking Experience › 📅 Date & Time (not the deprecated 📅 Date & Time file).
 - **Brand moments and decks:** Nusuk Brand, Nusuk Brand (slides), Visual Assets, Hajj Theme.
 - **Live activities, Dynamic Island, widgets:** Notifications and Widgets; animations in Animation.

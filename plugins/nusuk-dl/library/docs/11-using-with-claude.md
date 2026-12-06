@@ -61,5 +61,6 @@ The plugin installs these with the DL skill. They cover what the DL does not; th
 | General microcopy method | `ux-writing` | Patterns and checklists for interface copy; Nusuk wording comes from the Nusuk skills and M6 |
 | Rephrasing so text reads as written by a person | `humanizer` | Detects and rewrites AI-sounding prose; never for Quran, hadith or approved faith text |
 | A feature from brief to developer handoff | `nusuk-feature-handoff` | Project Canvas, a clickable DL prototype, the gaps questionnaire and the iOS and Android handoff page |
+| Feature intro films, grid reels, the app overview film, motion studies, which motion may ship in the app | `nusuk-motion` (Proposed, 6 December 2026, DL-48) | A frame-exact engine with 104 presets for the 114 usable motions of its catalogue (kinetic Arabic type, UI choreography, data, camera, light, transitions, brand moments, Nusuk rituals), real DL components in a `Device`, an MP4 renderer, templates, the rulebook (no melodic music, nothing celebratory on worship, the logo never animated in parts) and the in-app subset on M8's tokens |
 
 *Mirrors the skill’s SKILL.md › §9.*

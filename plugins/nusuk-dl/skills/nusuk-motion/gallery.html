@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nusuk motion library · gallery</title>
+<link rel="stylesheet" href="engine/fonts.css" data-nm-fonts>
+<style>
+  :root { --ink:#070808; --slate:#303336; --ash:#636669; --smoke:#97999b; --mist:#cbcccd; --pearl:#e5e5e6; --ivory:#f5f5f5; --screen:#f1f3f4; --gold:#d99726; --green:#47874a; --rose:#c97b84; --font:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--screen); color: var(--ink); font: 14px/1.45 var(--font); }
+  header { position: sticky; top: 0; z-index: 20; background: rgba(241,243,244,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--pearl); padding: 14px 20px 10px; }
+  .top { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  h1 { font-size: 20px; font-weight: 500; margin: 0; }
+  .meta { color: var(--ash); font-size: 13px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 99px; background: #fff; border: 1px solid var(--mist); color: var(--slate); }
+  .bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+  .chip { font: inherit; font-size: 13px; border: 1px solid var(--mist); background: #fff; color: var(--ink); border-radius: 99px; padding: 4px 12px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .chip:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .sep { width: 1px; height: 22px; background: var(--mist); margin: 0 4px; }
+  input[type=search] { font: inherit; border: 1px solid var(--mist); border-radius: 99px; padding: 5px 12px; min-width: 200px; background: #fff; }
+  .btn { font: inherit; border: 1px solid var(--ink); background: var(--ink); color: #fff; border-radius: 99px; padding: 5px 14px; cursor: pointer; }
+  .btn.ghost { background: #fff; color: var(--ink); border-color: var(--mist); }
+  main { padding: 18px 20px 60px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+  .grid.reel { gap: 0; background: var(--ink); }
+  .grid.reel.hair { gap: 2px; }
+  .reel .cell { aspect-ratio: auto; height: calc((100vh - 250px) / var(--rows, 2)); min-height: 150px; }
+  .card { background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 2px 10px rgba(7,8,8,0.05); display: flex; flex-direction: column; }
+  .reel .card { border-radius: 0; box-shadow: none; }
+  .cell { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; }
+  .info { padding: 10px 14px 12px; display: flex; flex-direction: column; gap: 6px; }
+  .reel .info { display: none; }
+  .row1 { display: flex; gap: 8px; align-items: baseline; }
+  .id { font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: var(--ash); }
+  .name { font-weight: 500; }
+  .v { margin-inline-start: auto; font-size: 11px; padding: 1px 8px; border-radius: 99px; text-transform: uppercase; letter-spacing: .04em; }
+  .v.use { background: #e7f1e7; color: #2f5d31; } .v.adapt { background: #fbf0dc; color: #7a5310; } .v.avoid { background: #f6e4e6; color: #8a3b45; }
+  .what { color: var(--slate); font-size: 13px; }
+  .nus { color: var(--ash); font-size: 12.5px; }
+  .vars { display: flex; gap: 6px; flex-wrap: wrap; }
+  .vars .chip { font-size: 12px; padding: 2px 10px; }
+  .preset { font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: var(--ash); }
+  .avoid-cell { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 20px; text-align: center; background: repeating-linear-gradient(135deg, #faf7f7 0 12px, #f4eeee 12px 24px); color: #8a3b45; }
+  .avoid-cell b { font-size: 15px; }
+  .empty { color: var(--ash); padding: 40px; text-align: center; }
+  .pager { display: flex; gap: 10px; align-items: center; justify-content: center; margin-top: 14px; color: var(--ash); }
+  footer { color: var(--ash); font-size: 12px; padding: 0 20px 30px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Nusuk motion library</h1>
+    <span class="tag">Proposed · DESIGN.md 3.10.0</span>
+    <span class="meta" id="counts"></span>
+  </div>
+  <div class="bar" role="toolbar" aria-label="Filters">
+    <span id="fams"></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span id="verds"></span>
+  </div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search ID or name (TY01, tawaf…)" aria-label="Search">
+    <span class="sep" aria-hidden="true"></span>
+    <span id="views"></span>
+    <span class="sep" aria-hidden="true"></span>
+    <button class="btn" id="play">Pause</button>
+    <button class="btn ghost" id="replay">Replay</button>
+    <span class="meta" id="rm"></span>
+  </div>
+</header>
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="pager" id="pager" hidden><button class="btn ghost" id="prev">Previous</button><span id="page"></span><button class="btn ghost" id="next">Next</button></div>
+</main>
+<footer>Each demo runs on the same engine the films use (engine/nm.js): every frame is a pure function of time. Demos draw token-styled stand-ins; films mount the real DL components. Avoid entries show why and what to use instead. Credit: reel and article analysis in references/sources.md.</footer>
+<script src="engine/nm.js"></script>
+<script src="engine/catalogue.js"></script>
+<script>
+(function () {
+  'use strict';
+  const NM = window.NM, CAT = NM.catalogue;
+  // entries that share a preset show the variants that belong to them
+  const ONLY = { TY01: ['rise', 'drop', 'scale-in', 'blur'], TY02: ['settle'], NU09: ['cascade'], TY16: ['arrow'], TR07: ['crosshair'], UI16: ['label', 'control'], CA08: ['to-back', 'control'], CA01: ['swoop', 'tilt', 'blur'], CA02: ['rise', 'rise-tilt'], NU22: ['rock', 'rotate'], GR01: ['2x2', '2x2-hairline'], GR02: ['3x3'], GR03: ['2x3', '3x2'] };
+  const FAM = ['All'].concat(Array.from(new Set(CAT.map(c => c.family))));
+  const VIEWS = [['Catalogue', 0], ['2×2', 4], ['3×2', 6], ['3×3', 9]];
+  const S = { fam: 'All', verd: 'all', q: '', view: 0, page: 0, playing: true, t0: performance.now(), base: 0, chosen: {} };
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { S.playing = false; document.getElementById('rm').textContent = 'Reduce Motion is on: demos show their end state. Press Play to run them.'; }
+  const $ = id => document.getElementById(id);
+  const presetCount = Object.keys(NM.presets).length, varCount = Object.values(NM.presets).reduce((n, p) => n + (p.variants || []).length, 0);
+  $('counts').textContent = CAT.length + ' motions · ' + presetCount + ' presets · ' + varCount + ' variants';
+
+  function chips(host, list, key, label) {
+    host.innerHTML = '';
+    list.forEach(v => { const b = NM.el('button', { class: 'chip', text: label ? label(v) : v, 'aria-pressed': String(S[key] === (Array.isArray(v) ? v[1] : v)) }, host); b.onclick = () => { S[key] = Array.isArray(v) ? v[1] : v; S.page = 0; render(); }; });
+  }
+  function filtered() {
+    const q = S.q.trim().toLowerCase();
+    return CAT.filter(c => (S.fam === 'All' || c.family === S.fam) && (S.verd === 'all' || c.verdict === S.verd) && (!q || (c.id + ' ' + c.name + ' ' + c.nusuk).toLowerCase().indexOf(q) >= 0));
+  }
+  // live cells
+  let live = [];
+  const io = new IntersectionObserver(es => es.forEach(e => { const c = e.target._cell; if (c) c.visible = e.isIntersecting; if (e.isIntersecting && c && !c.built) build(c); }), { rootMargin: '200px' });
+  function build(c) {
+    c.built = true; c.box.innerHTML = '';
+    const e = c.entry, p = NM.byEntry(e.id);
+    if (e.verdict === 'avoid' || !p) { const a = NM.el('div', { class: 'avoid-cell' }, c.box); NM.el('b', { text: 'Avoid in Nusuk' }, a); NM.el('div', { text: e.nusuk }, a); return; }
+    const stage = NM.box(c.box), tl = NM.timeline();
+    try { c.dur = p.demo(stage, c.variant, tl) || tl.duration; c.tl = tl; } catch (err) { NM.el('div', { class: 'avoid-cell', text: 'Demo error: ' + err.message }, c.box); console.error(e.id, err); }
+    c.seek(reduce && !S.playing ? c.dur : 0);
+  }
+  function card(e) {
+    const p = NM.byEntry(e.id), vars = p ? (ONLY[e.id] || p.variants || ['default']) : [];
+    const el = NM.el('article', { class: 'card', 'aria-label': e.id + ' ' + e.name }), box = NM.el('div', { class: 'cell' }, el);
+    const c = { entry: e, box, variant: S.chosen[e.id] || vars[0], dur: 0, tl: null, built: false, visible: false, seek(t) { if (this.tl) try { this.tl.seek(Math.min(t, this.dur)); } catch (err) { } } };
+    box._cell = c; io.observe(box); live.push(c);
+    const info = NM.el('div', { class: 'info' }, el), r1 = NM.el('div', { class: 'row1' }, info);
+    NM.el('span', { class: 'id', text: e.id }, r1); NM.el('span', { class: 'name', text: e.name }, r1); NM.el('span', { class: 'v ' + e.verdict, text: e.verdict }, r1);
+    NM.el('div', { class: 'what', text: e.what + ' · ' + e.ms }, info);
+    NM.el('div', { class: 'nus', text: e.nusuk + (e.inapp && e.inapp !== 'video only' ? ' · In app: ' + e.inapp : '') }, info);
+    if (p) {
+      const vh = NM.el('div', { class: 'vars', role: 'group', 'aria-label': 'Variants' }, info);
+      vars.forEach(v => { const b = NM.el('button', { class: 'chip', text: v, 'aria-pressed': String(v === c.variant) }, vh); b.onclick = () => { S.chosen[e.id] = v; c.variant = v; vh.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b))); build(c); }; });
+      NM.el('div', { class: 'preset', text: "NM.run('" + p.name + "', target, { mode: '" + c.variant + "' }, tl, at)" }, info);
+    }
+    return el;
+  }
+  function render() {
+    chips($('fams'), FAM, 'fam'); chips($('verds'), ['all', 'use', 'adapt', 'avoid'], 'verd');
+    chips($('views'), VIEWS, 'view', v => v[0]);
+    live.forEach(c => io.unobserve(c.box)); live = [];
+    const g = $('grid'); g.innerHTML = ''; const list = filtered();
+    g.className = 'grid' + (S.view ? ' reel' : '');
+    if (S.view) {
+      const n = S.view, cols = n === 4 ? 2 : 3, pages = Math.max(1, Math.ceil(list.length / n)); S.page = Math.min(S.page, pages - 1);
+      g.style.gridTemplateColumns = 'repeat(' + cols + ',1fr)'; g.style.setProperty('--rows', n === 4 ? 2 : (n === 6 ? 2 : 3));
+      list.slice(S.page * n, S.page * n + n).forEach(e => g.appendChild(card(e)));
+      $('pager').hidden = false; $('page').textContent = 'Page ' + (S.page + 1) + ' of ' + pages + ' · cells cut on their own clocks, as in the reel';
+    } else { g.style.gridTemplateColumns = ''; $('pager').hidden = true; list.forEach(e => g.appendChild(card(e))); }
+    if (!list.length) NM.el('div', { class: 'empty', text: 'Nothing matches.' }, g);
+  }
+  $('q').oninput = e => { S.q = e.target.value; S.page = 0; render(); };
+  $('prev').onclick = () => { S.page = Math.max(0, S.page - 1); render(); window.scrollTo(0, 0); };
+  $('next').onclick = () => { S.page++; render(); window.scrollTo(0, 0); };
+  $('play').onclick = () => { S.playing = !S.playing; $('play').textContent = S.playing ? 'Pause' : 'Play'; S.t0 = performance.now(); };
+  $('replay').onclick = () => { S.base = 0; S.t0 = performance.now(); if (!S.playing) { S.playing = true; $('play').textContent = 'Pause'; } };
+  $('play').textContent = S.playing ? 'Pause' : 'Play';
+  let rs; window.addEventListener('resize', () => { clearTimeout(rs); rs = setTimeout(() => live.forEach(c => { if (c.built) build(c); }), 200); });
+  (function loop(now) {
+    if (S.playing) {
+      const t = S.base + (now - S.t0) / 1000;
+      live.forEach((c, i) => { if (!c.visible || !c.tl) return; const off = S.view ? (i * 0.37) % 1.3 : 0, span = c.dur + 0.9; c.seek(((t + off) % span)); });
+    }
+    requestAnimationFrame(loop);
+  })(performance.now());
+  NM.fontsReady().then(render);
+})();
+</script>
+</body>
+</html>

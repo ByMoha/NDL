@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="gold-light">
+<head>
+<meta charset="utf-8">
+<title>Nusuk · four services at once (2×2 grid reel, 16:9)</title>
+<link rel="stylesheet" href="/library/tokens.css">
+<link rel="stylesheet" href="/library/components/bundle.css">
+<script src="/library/vendor/react.production.min.js"></script>
+<script src="/library/vendor/react-dom.production.min.js"></script>
+<script src="/library/components/bundle.js"></script>
+<script src="/nm/engine/nm.js"></script>
+<style>html, body { margin: 0; background: #e5e5e6; } #nm { margin: 16px auto; }</style>
+</head>
+<body>
+<div id="nm"></div>
+<script>
+/* Brief: four services at a glance for social and event screens (GR01, adapted: cells hold 2–3 s and cut on their
+   own clocks, never all at once). Cells: الروضة الشريفة · عربات العمرة · مواقيت الصلاة والقبلة · المساعد الذكي.
+   Each cell shows one idea per scene. Real DL components where a service has them; preset demos elsewhere. */
+const T = NM.tok, K = NM.kit, P = NM.presets;
+const demo = (name, variant) => K.demo(name, variant);   // a preset's gallery demo as a scene, scaled from its 480 px design box
+const title = (text, bg, color, kicker) => ({ dur: 2.2, bg, build(layer, tl) {
+  layer = K.fit(layer);
+  const t = K.title(layer, text, { size: 0.13, color: color || T.ink, weight: 400, y: kicker ? 0.46 : 0.5 });
+  NM.run('words', t, { mode: 'rise', gap: 0.09, dur: 0.32 }, tl, 0.15);
+  if (kicker) { const k = K.title(layer, kicker, { size: 0.06, color: NM.rgba(color || T.ink, 0.6), y: 0.62 }); NM.run('blur', k, { dur: 0.5 }, tl, 0.6); }
+} });
+// DL components centred in the cell's design box (480 wide), at a scale inside it
+const ui = (layer, scale, fn) => { const c = NM.center(K.fit(layer)), box = NM.el('div', { style: { transform: 'scale(' + scale + ')' } }, c); return K.ui(box, fn); };
+
+NM.grid({
+  format: '16x9', fps: 30, layout: '2x2', gutter: 0, duration: 12,
+  cells: [
+    { bg: T.white, scenes: [
+      title('الروضة الشريفة', T.white, T.ink, 'احجز موعد زيارتك'),
+      { dur: 2.8, bg: T.ivory, build(layer, tl) {
+        const days = [['13', 'الأحد'], ['14', 'الاثنين'], ['15', 'الثلاثاء']];
+        const r = ui(layer, 1.05, (h, D) => h('div', { dir: 'rtl', style: { width: '400px', display: 'flex', flexDirection: 'column', gap: '12px' } },
+          h('div', { style: { display: 'flex', gap: '8px' } }, days.map((d, i) => i === 1 ? K.two('day', D.DayTab, { date: d[0], weekday: d[1], status: 'available' }, { date: d[0], weekday: d[1], status: 'selected' }, { flex: 1 }) : h('div', { key: d[0], style: { flex: 1 } }, h(D.DayTab, { date: d[0], weekday: d[1], status: 'available' })))),
+          h('div', { style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' } }, ['2:00', '3:30'].map((t, i) => i === 0 ? K.two('slot', D.TimeSlot, { time: t + ' ص', status: 'default' }, { time: t + ' ص', status: 'selected' }) : h(D.TimeSlot, { key: t, time: t + ' ص', status: 'default' })))));
+        K.toB(r.q('day'), tl, 0.6, 0.15); K.toB(r.q('slot'), tl, 1.4, 0.15);
+      } },
+      { dur: 2.8, bg: T.white, build: demo('seal', 'seal-qr') },
+    ] },
+    { bg: T.ivory, scenes: [
+      title('عربات العمرة', T.ink, '#fff', 'للطواف والسعي'),
+      { dur: 2.6, bg: T.ivory, build(layer, tl) {
+        const r = ui(layer, 1.25, (h, D) => h('div', { dir: 'rtl', style: { width: '320px', display: 'flex', flexDirection: 'column', gap: '18px', alignItems: 'stretch' } },
+          h('div', { style: { display: 'flex', gap: '10px', justifyContent: 'center' } }, [1, 2, 3, 4].map(n => n === 2 ? K.two('two', D.Chip, { size: 'lr', background: true, children: String(n) }, { size: 'lr', background: true, state: 'gold', solid: true, children: String(n) }) : h(D.Chip, { key: n, size: 'lr', background: true }, String(n)))),
+          K.two('cta', D.Button, { kind: 'primary', size: 'lr', full: true, state: 'disabled', children: 'متابعة' }, { kind: 'primary', size: 'lr', full: true, children: 'متابعة' })));
+        K.toB(r.q('two'), tl, 0.5, 0.15); K.toB(r.q('cta'), tl, 0.95, 0.25); NM.run('press', r.q('cta'), { mode: 'press' }, tl, 1.7);
+      } },
+      { dur: 2.6, bg: T.screen, build: demo('ticket', 'rise-perforation') },
+    ] },
+    { bg: T.white, offset: 0.9, scenes: [
+      { dur: 2.6, bg: T.white, build: demo('prayerArc', 'arc') },
+      { dur: 2.6, bg: T.white, build: demo('qibla', 'needle') },
+      { dur: 2.8, bg: T.ink, build: demo('dawn', 'dawn') },
+    ] },
+    { bg: T.screen, offset: 0.45, scenes: [
+      { dur: 3.2, bg: T.screen, build: demo('prompt', 'type-send') },
+      { dur: 3.4, bg: T.screen, build: demo('thinking', 'stream') },
+      { dur: 2.2, bg: T.white, build: demo('swoosh', 'sweep-ring') },
+    ] },
+  ],
+  outro: { dur: 2.4, bg: T.white, build(layer, tl) { NM.run('endcard', NM.box(layer), { mode: 'hold', tone: 'ink', width: 420, line: 'خدماتك في نسك' }, tl, 0.1); } },
+});
+</script>
+</body>
+</html>

@@ -28,15 +28,14 @@
    "Modals",
    "Chat UI",
    "Map",
-   "Travel",
+   "Booking Experience",
    "Visual Assets"
   ],
   [
    "Payment",
    "Media",
    "Tracker",
-   "Market",
-   "Date & Time"
+   "Market"
   ],
   [
    "Templates-Patterns",
@@ -64,11 +63,11 @@
    "url": "https://www.figma.com/design/LbeMBujAsmfjZ4NCezrY1b",
    "uses": [
     "Avatar",
+    "Booking Experience",
     "Buttons",
     "Foundation",
     "Icons",
-    "Misc",
-    "Travel"
+    "Misc"
    ],
    "usedBy": [
     "App Assets",
@@ -82,11 +81,11 @@
    "url": "https://www.figma.com/design/ZLn4yMbCy0tKYEiYut8ePG",
    "uses": [
     "Animation",
+    "Booking Experience",
     "Foundation",
     "Media",
     "Misc",
-    "Payment",
-    "Travel"
+    "Payment"
    ],
    "usedBy": [],
    "publishedLibrary": false
@@ -100,6 +99,7 @@
    ],
    "usedBy": [
     "Animation",
+    "Booking Experience",
     "Cards",
     "Chat UI",
     "Dropdown",
@@ -109,10 +109,48 @@
     "Navigation",
     "Notifications",
     "Rating",
-    "Templates-Patterns",
-    "Travel"
+    "Templates-Patterns"
    ],
    "publishedLibrary": true
+  },
+  "Booking Experience": {
+   "key": "ozi4A2gUbVXbzbUJ3MF4uU",
+   "url": "https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU",
+   "uses": [
+    "Animation",
+    "Avatar",
+    "Buttons",
+    "Cards",
+    "Chips",
+    "Foundation",
+    "Icons",
+    "Inputs",
+    "Map",
+    "Misc",
+    "Modals",
+    "Navigation",
+    "Notifications",
+    "Rating",
+    "Status Handlers",
+    "Switches",
+    "Tabs",
+    "Visual Assets"
+   ],
+   "usedBy": [
+    "Animation",
+    "App Assets",
+    "Chat UI",
+    "Templates-Patterns"
+   ],
+   "publishedLibrary": true,
+   "name": "🪁 Booking Experience",
+   "formerly": "🏖️ Travel",
+   "pages": {
+    "Tickets and Reservation": "70393:17066",
+    "Date & Time": "72212:11314",
+    "E2E Experience": "72212:16916"
+   },
+   "note": "5 Dec 2026: 📅 Date & Time (Backup) removed from this file's libraries by the DL Advisor (F139 resolved)."
   },
   "Buttons": {
    "key": "AXEkdklBHSQDssRmOFMTve",
@@ -124,6 +162,7 @@
    ],
    "usedBy": [
     "Animation",
+    "Booking Experience",
     "Cards",
     "Chat UI",
     "Date & Time",
@@ -141,7 +180,6 @@
     "Status Handlers",
     "Templates-Patterns",
     "Tracker",
-    "Travel",
     "Visual Assets",
     "Widgets"
    ],
@@ -163,6 +201,7 @@
     "Switches"
    ],
    "usedBy": [
+    "Booking Experience",
     "Chat UI",
     "Market",
     "Media",
@@ -171,7 +210,6 @@
     "Payment",
     "Status Handlers",
     "Templates-Patterns",
-    "Travel",
     "Visual Assets",
     "Widgets"
    ],
@@ -182,6 +220,7 @@
    "url": "https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR",
    "uses": [
     "Avatar",
+    "Booking Experience",
     "Buttons",
     "Cards",
     "Chips",
@@ -190,8 +229,7 @@
     "Inputs",
     "Navigation",
     "Nusuk Companion",
-    "Status Handlers",
-    "Travel"
+    "Status Handlers"
    ],
    "usedBy": [
     "Misc",
@@ -207,6 +245,7 @@
     "Icons"
    ],
    "usedBy": [
+    "Booking Experience",
     "Cards",
     "Chat UI",
     "Date & Time",
@@ -220,7 +259,6 @@
     "Status Handlers",
     "Templates-Patterns",
     "Tracker",
-    "Travel",
     "Widgets"
    ],
    "publishedLibrary": true
@@ -240,7 +278,10 @@
    "usedBy": [
     "Templates-Patterns"
    ],
-   "publishedLibrary": true
+   "publishedLibrary": true,
+   "deprecated": "2026-12-05",
+   "replacedBy": "Booking Experience › 📅 Date & Time (same set names)",
+   "name": "📅 Date & Time (Backup)"
   },
   "Dropdown": {
    "key": "wLDgE56pPpJnaZ3eZOjHco",
@@ -274,6 +315,7 @@
     "Animation",
     "App Assets",
     "Avatar",
+    "Booking Experience",
     "Buttons",
     "Cards",
     "Chat UI",
@@ -297,7 +339,6 @@
     "Tabs",
     "Templates-Patterns",
     "Tracker",
-    "Travel",
     "Visual Assets",
     "Widgets"
    ],
@@ -321,6 +362,7 @@
    "usedBy": [
     "Animation",
     "Avatar",
+    "Booking Experience",
     "Buttons",
     "Cards",
     "Chat UI",
@@ -342,7 +384,6 @@
     "Tabs",
     "Templates-Patterns",
     "Tracker",
-    "Travel",
     "Visual Assets",
     "Widgets"
    ],
@@ -380,8 +421,8 @@
     "Navigation"
    ],
    "usedBy": [
-    "Templates-Patterns",
-    "Travel"
+    "Booking Experience",
+    "Templates-Patterns"
    ],
    "publishedLibrary": true
   },
@@ -443,13 +484,13 @@
    "usedBy": [
     "Animation",
     "App Assets",
+    "Booking Experience",
     "Cards",
     "Date & Time",
     "Media",
     "Payment",
     "Rating",
     "Templates-Patterns",
-    "Travel",
     "Visual Assets",
     "Widgets"
    ],
@@ -465,9 +506,9 @@
     "Navigation"
    ],
    "usedBy": [
+    "Booking Experience",
     "Status Handlers",
-    "Templates-Patterns",
-    "Travel"
+    "Templates-Patterns"
    ],
    "publishedLibrary": true
   },
@@ -489,6 +530,7 @@
     "Widgets"
    ],
    "usedBy": [
+    "Booking Experience",
     "Cards",
     "Chat UI",
     "Dropdown",
@@ -500,8 +542,7 @@
     "Payment",
     "Rating",
     "Status Handlers",
-    "Templates-Patterns",
-    "Travel"
+    "Templates-Patterns"
    ],
    "publishedLibrary": true
   },
@@ -516,11 +557,11 @@
     "Icons"
    ],
    "usedBy": [
+    "Booking Experience",
     "Cards",
     "Misc",
     "Rating",
     "Templates-Patterns",
-    "Travel",
     "Visual Assets",
     "Widgets"
    ],
@@ -576,7 +617,7 @@
     "Status Handlers"
    ],
    "usedBy": [
-    "Travel"
+    "Booking Experience"
    ],
    "publishedLibrary": true
   },
@@ -632,12 +673,12 @@
     "Icons"
    ],
    "usedBy": [
+    "Booking Experience",
     "Date & Time",
     "Market",
     "Misc",
     "Navigation",
-    "Payment",
-    "Travel"
+    "Payment"
    ],
    "publishedLibrary": true
   },
@@ -646,6 +687,7 @@
    "url": "https://www.figma.com/design/fIjmiUpwy5UE9KJ9aXfhrn",
    "uses": [
     "Avatar",
+    "Booking Experience",
     "Buttons",
     "Cards",
     "Chips",
@@ -663,7 +705,6 @@
     "Notifications",
     "Payment",
     "Status Handlers",
-    "Travel",
     "Widgets"
    ],
    "usedBy": [],
@@ -684,33 +725,6 @@
    ],
    "publishedLibrary": true
   },
-  "Travel": {
-   "key": "ozi4A2gUbVXbzbUJ3MF4uU",
-   "url": "https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU",
-   "uses": [
-    "Avatar",
-    "Buttons",
-    "Cards",
-    "Chips",
-    "Foundation",
-    "Icons",
-    "Map",
-    "Misc",
-    "Modals",
-    "Navigation",
-    "Notifications",
-    "Rating",
-    "Tabs",
-    "Visual Assets"
-   ],
-   "usedBy": [
-    "Animation",
-    "App Assets",
-    "Chat UI",
-    "Templates-Patterns"
-   ],
-   "publishedLibrary": true
-  },
   "Visual Assets": {
    "key": "6YBEtoYMDXV7PQ2cWjfgbN",
    "url": "https://www.figma.com/design/6YBEtoYMDXV7PQ2cWjfgbN",
@@ -723,9 +737,9 @@
     "Notifications"
    ],
    "usedBy": [
+    "Booking Experience",
     "Foundation",
-    "Media",
-    "Travel"
+    "Media"
    ],
    "publishedLibrary": true
   },
@@ -749,5 +763,7 @@
    ],
    "publishedLibrary": true
   }
- }
+ },
+ "updated": "2026-12-05",
+ "inclusionRule": "Only the files listed here are DL files. A Figma file outside the Design System folder is not part of the DL until it is listed (DL Advisor, 5 Dec 2026)."
 }

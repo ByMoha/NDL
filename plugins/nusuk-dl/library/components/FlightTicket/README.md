@@ -2,7 +2,9 @@
 
 A flight option as a two-part ticket: route and times, a notched dashed tear line, then airline and price.
 
-**Figma source:** 🏖️ Travel › _Master_Flight Ticket and Flight Ticket (Selected Off / On / Skeleton × Version Full / Mini), Ribbon/On. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › _Master_Flight Ticket and Flight Ticket (Selected Off / On / Skeleton × Version Full / Mini), Ribbon/On. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (re-read from [🪁 Booking Experience › 🏖️ Tickets and Reservation › Flight Ticket](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-18670); the file was 🏖️ Travel):** Selected is flat shade 6 on the top, the tear line and the bottom, with the Longing line (was a shade 4 gradient). Nothing else changed.
 
 **17 November 2026, rebuilt from the Travel file:** 386 wide. Top: padding 26/20/4, radius 18 18 0 0, white rising from `rgba(255,255,255,.3)`, Glass/Top. Departure country (Notes 1), time (20 Light) and code (Notes 1 Light) on the start side, arrival on the end side; between them a 94 column with the duration, a dashed arc with the airplane-02 pill (Ivory, 3 white ring) and «رحلة مباشرة»; under it Default XS chips. Then a 28 tear line: transparent semicircle notches at both edges and a 6/6 dashed Pearl rule. Bottom: airline logos (28 circles overlapping 7.6), airline and «تدار بواسطة» on the start side; seats (warning), riyal 20 + price (20) and «لكل مسافر» on the end side; Glass/Bottom. Selected: Shade 4 gradient, Longing line that follows the notches. Skeleton: Ivory bars in the same layout. Mini: the top part alone, bottom corners 22. Ribbon: «الارخص» on the start corner, 7 above the card.
 

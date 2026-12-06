@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="gold-light">
+<head>
+<meta charset="utf-8">
+<title>Golf Carts v2 · feature intro (9:16)</title>
+<!-- The DL library (served at /library/ by render.mjs) and the engine (served at /nm/) -->
+<link rel="stylesheet" href="/library/tokens.css">
+<link rel="stylesheet" href="/library/components/bundle.css">
+<script src="/library/vendor/react.production.min.js"></script>
+<script src="/library/vendor/react-dom.production.min.js"></script>
+<script src="/library/components/bundle.js"></script>
+<script src="/nm/engine/nm.js"></script>
+<style>html, body { margin: 0; background: #e5e5e6; } #nm { margin: 16px auto; }</style>
+</head>
+<body>
+<div id="nm"></div>
+<script>
+/* Brief (references/brief-template.md)
+   Who: pilgrims who need help to get round the tawaf and the sa'ee, and the family members who book for them.
+   Worry: "Will there be a cart, at a time that suits us, and how do we find it on the day?"
+   Answer: pick a day and a time, say how many, and the ticket is in the app.
+   One idea per scene · one font (IBM Plex Sans Arabic, Light and Regular) · two colours plus ink and ivory · real DL components.
+   Copy follows the writing guide: MSA, Western digits, no «تم». Service name as in Figma: عربات العمرة (Services Library: عربات القولف, A4). */
+const T = NM.tok, K = NM.kit;
+const DAYS = [['13', 'الأحد'], ['14', 'الاثنين'], ['15', 'الثلاثاء'], ['16', 'الأربعاء']];
+const SLOTS = ['9:00', '9:30', '10:00', '10:30'];
+
+// the booking screen at a given state: { day, slot, people, cta } (the same tree in S3 and S4 so the cut matches)
+function bookingScreen(h, D, st) {
+  return h('div', { style: { display: 'flex', flexDirection: 'column', gap: '14px', paddingBottom: '24px' } },
+    h(D.Toolbar, { type: 'inner', title: 'عربات العمرة', actions: [] }),
+    h('div', { style: { padding: '0 16px', display: 'flex', flexDirection: 'column', gap: '14px' } },
+      h(D.SectionTitle, { title: 'اختر اليوم', action: false }),
+      h('div', { style: { display: 'flex', gap: '8px' } }, DAYS.map((d, i) => i === 1
+        ? K.two('day', D.DayTab, { date: d[0], weekday: d[1], status: st.day ? 'selected' : 'available' }, { date: d[0], weekday: d[1], status: 'selected' }, { flex: 1 })
+        : h('div', { key: d[0], style: { flex: 1 } }, h(D.DayTab, { date: d[0], weekday: d[1], status: 'available' })))),
+      h(D.SectionTitle, { title: 'اختر الوقت', action: false }),
+      K.tag('slots', h('div', { style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' } }, SLOTS.map((t, i) => i === 1
+        ? K.two('slot', D.TimeSlot, { time: t + ' ص', status: st.slot ? 'selected' : 'default' }, { time: t + ' ص', status: 'selected' })
+        : h(D.TimeSlot, { key: t, time: t + ' ص', status: 'default' })))),
+      h(D.SectionTitle, { title: 'عدد الأشخاص', action: false }),
+      h('div', { style: { display: 'flex', gap: '8px' } }, [1, 2, 3, 4].map(n => n === 2
+        ? K.two('two', D.Chip, { size: 'lr', background: true, children: String(n) }, { size: 'lr', background: true, state: 'gold', solid: true, children: String(n) })
+        : h(D.Chip, { key: n, size: 'lr', background: true }, String(n)))),
+      K.two('cta', D.Button, { kind: 'primary', size: 'lr', full: true, state: 'disabled', children: 'متابعة' }, { kind: 'primary', size: 'lr', full: true, children: 'متابعة' }, { marginTop: '6px' })
+    ));
+}
+
+NM.film({
+  format: '9x16', fps: 30, bg: T.ivory,
+  scenes: [
+    // S1 opener (BR01): one quiet phrase, then the feature name
+    { name: 'opener', dur: 2.6, bg: T.ink, transition: { type: 'blurScale', dur: 0.4 },
+      build(layer, tl) { NM.run('opener', NM.box(layer), { mode: 'rings', kicker: 'نقدّم لكم', name: 'عربات العمرة', nameSize: 0.13, kickerSize: 0.06 }, tl, 0.15); } },
+    // S2 who it is for (empathy first): words enter from the right (NU09), the second line resolves (TY06)
+    { name: 'who', dur: 3.0, bg: T.ivory, transition: { type: 'blur', dur: 0.4 },
+      build(layer, tl) {
+        const a = K.title(layer, 'لمن يحتاج عونًا', { size: 0.1, y: 0.45 }), b = K.title(layer, 'في الطواف والسعي', { size: 0.1, y: 0.55, weight: 400 });
+        NM.run('words', a, { mode: 'cascade', gap: 0.1, dur: 0.36 }, tl, 0.25);
+        NM.run('blur', b, {}, tl, 0.85);
+      } },
+    // S3 pick a day and a time: the device rises (CA02), the day fills (UI02), the camera pushes in (CA03) and a slot is chosen
+    { name: 'day-and-time', dur: 4.8, bg: T.ivory, transition: { type: 'cut', dur: 0 },
+      build(layer, tl) {
+        const cam = K.cam(layer), dev = K.device(cam, { scale: 1.62, y: 150, content: (h, D) => bookingScreen(h, D, {}) });
+        const t = K.title(cam, 'اختر اليوم والوقت', { size: 0.07, y: 0.075 });   // in the camera box: it leaves the frame with the push, never overlaps the device
+        NM.run('words', t, { mode: 'rise', gap: 0.08, dur: 0.3 }, tl, 0.1);
+        NM.run('device', dev, { mode: 'rise', dur: 0.7 }, tl, 0.15);
+        K.toB(dev.q('day'), tl, 1.25, 0.15);
+        const f = K.focus(dev.q('slots'), layer);
+        NM.run('push', cam, { mode: 'push-pull', fx: f.fx, fy: f.fy, scale: 1.32, dur: 0.9, hold: 1.1 }, tl, 1.6);
+        K.toB(dev.q('slot'), tl, 2.7, 0.15);
+      } },
+    // S4 how many, then continue: the same screen (match cut), a chip fills, the button enables and is pressed (UI02, UI03, UI04)
+    { name: 'people', dur: 3.2, bg: T.ivory, transition: { type: 'blurScale', dur: 0.45 },
+      build(layer, tl) {
+        const cam = K.cam(layer), dev = K.device(cam, { scale: 1.62, y: 150, content: (h, D) => bookingScreen(h, D, { day: 1, slot: 1 }) });
+        const t = K.title(cam, 'وحدّد عدد الأشخاص', { size: 0.07, y: 0.075 });
+        NM.run('blur', t, { dur: 0.4 }, tl, 0.05);
+        const f = K.focus(dev.q('cta'), layer);
+        NM.run('push', cam, { mode: 'push', fx: f.fx, fy: f.fy - 0.06, scale: 1.22, dur: 0.9 }, tl, 0.55);
+        K.toB(dev.q('two'), tl, 1.25, 0.15);
+        K.toB(dev.q('cta'), tl, 1.65, 0.25);
+        NM.run('press', dev.q('cta'), { mode: 'press' }, tl, 2.35);
+      } },
+    // S5 the ticket: it rises (NU06) and its code resolves (NU05, dignified, no confetti)
+    { name: 'ticket', dur: 3.4, bg: T.ivory, transition: { type: 'fade', dur: 0.4 },
+      build(layer, tl) {
+        const t = K.title(layer, 'تذكرتك في تطبيقك', { size: 0.085, y: 0.17, weight: 300 });
+        const holder = NM.el('div', { style: { position: 'absolute', left: '50%', top: '27%', width: '760px', marginLeft: '-380px', height: '1060px', overflow: 'hidden' } }, layer);
+        const card = NM.el('div', { style: { position: 'absolute', left: '30px', right: '30px', top: '30px', borderRadius: '40px', background: '#fff', boxShadow: '0 30px 70px rgba(7,8,8,0.14)', padding: '56px 56px 64px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '28px', fontFamily: T.font } }, holder);
+        NM.el('div', { text: 'عربات العمرة', style: { fontSize: '56px', fontWeight: 400, color: T.ink } }, card);
+        NM.el('div', { text: 'الاثنين 14 ديسمبر · 9:30 ص', style: { fontSize: '36px', fontWeight: 300, color: T.ash } }, card);
+        NM.el('div', { text: 'شخصان', style: { fontSize: '36px', fontWeight: 300, color: T.ash } }, card);
+        NM.el('div', { style: { alignSelf: 'stretch', borderTop: '3px dashed ' + T.mist, margin: '8px 0' } }, card);
+        const qr = NM.el('div', { style: { position: 'relative', width: '400px', height: '400px' } }, card);
+        // ltr, absolute and sized: an RTL page would otherwise right-align the 200 px component before it is scaled
+        const qa = NM.el('div', { dir: 'ltr', style: { position: 'absolute', left: 0, top: 0, width: '200px', height: '200px', transform: 'scale(2)', transformOrigin: '0 0' } }, qr), qb = NM.el('div', { dir: 'ltr', style: { position: 'absolute', left: 0, top: 0, width: '200px', height: '200px', transform: 'scale(2)', transformOrigin: '0 0', opacity: 0 } }, qr);
+        NM.mount(qa, 'QRCodeStatus', { status: 'blurred' }); NM.mount(qb, 'QRCodeStatus', { status: 'default' });
+        tl.add(0.2, 0.6, p => { card.style.transform = 'translateY(' + ((1 - p) * 1000).toFixed(1) + 'px)'; }, { ease: 'out' });
+        tl.add(1.05, 0.6, p => { qb.style.opacity = p; }, { ease: 'inOut' });
+        NM.run('words', t, { mode: 'rise', gap: 0.1, dur: 0.32 }, tl, 1.2);
+      } },
+    // S6 end card (BR02): the logo from the brand files, faded in, with its clear space
+    { name: 'end', dur: 2.6, bg: T.white,
+      build(layer, tl) { NM.run('endcard', NM.box(layer), { mode: 'hold', tone: 'ink', width: 460, line: 'احجزها من تطبيق نسك' }, tl, 0.2); } },
+  ],
+});
+</script>
+</body>
+</html>

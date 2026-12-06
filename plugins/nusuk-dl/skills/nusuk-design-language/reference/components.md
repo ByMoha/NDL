@@ -2,7 +2,7 @@
 
 Every coded component card in one file; search `# <Name>` (for example `# StatusSheet`). Each card is its own folder, with a preview page, in the GitHub repo (components/<Name>/) and the packages.
 
-Contents: AddToCartCTA · Alert · AppNotification · Avatar · AvatarGroup · BentoGrid · BottomNav · BottomSheet · Button · CardsList · CardsSlider · Categories · CategoryChips · CategoryTile · ChatMessage · Checkbox · Chip · CircularProgress · CollapsedSection · CountBadge · CustomerFeedback · DateRange · DayPicker · DayTab · DetailsListItem · Device · DirectionSheet · DropdownItem · EmptyState · FaceTile · FeatureBox · FeaturedAirport · FeaturedHeader · FeedbackEmojis · FileUploader · FlightTicket · FromTo · Glass · GlassBG · Guide · HeaderTabs · Hint · HintWidget · HotelCard · Icon · InfoTile · Leaderboard · ListSideBySide · LoginForm · MapPin · MediaCard · MemberCard · NoticeBar · NpsScale · Nudge · NusukCard · OptionCard · Page · Pagination · PaymentDetails · PlaylistCard · PlaylistRow · PrayCard · PrayerLiveActivity · PriceOptions · ProductTile · ProgressRing · QRCodeStatus · QuoteWidget · Radio · RatingBar · ReasonSelection · RequestCard · ReviewCard · ReviewSummary · Ribbon · SectionError · SectionHeader · SectionTitle · SelectCard · ServicesBox · SoundPlayer · StartJourney · StatusChip · StatusSheet · StepCard · Steps · SupportSheet · Switch · TabBar · TextField · TimeSlot · Toolbar · UpcomingRequests · VerticalStepper · VisaUserBlock
+Contents: AddToCartCTA · Alert · AppNotification · Avatar · AvatarGroup · BentoGrid · BottomNav · BottomSheet · Button · CardsList · CardsSlider · Categories · CategoryChips · CategoryTile · ChatMessage · Checkbox · Chip · CircularProgress · CollapsedSection · CountBadge · CustomerFeedback · DateRange · DayList · DayPicker · DayTab · DetailsListItem · Device · DirectionSheet · DropdownItem · EmptyState · FaceTile · FeatureBox · FeaturedAirport · FeaturedHeader · FeedbackEmojis · FileUploader · FlightTicket · FromTo · FullscreenSheet · Glass · GlassBG · Guide · HeaderTabs · Hint · HintWidget · HotelCard · Icon · InfoTile · Leaderboard · ListSideBySide · LoginForm · MapPin · MediaCard · MemberCard · NoticeBar · NpsScale · Nudge · NusukCard · OptionCard · Page · Pagination · PaymentDetails · PlaylistCard · PlaylistRow · PrayCard · PrayerLiveActivity · PriceOptions · ProductTile · ProgressRing · QRCodeStatus · QuoteWidget · Radio · RatingBar · ReasonSelection · RequestCard · ReviewCard · ReviewSummary · Ribbon · SectionError · SectionHeader · SectionTitle · SelectCard · ServicesBox · SoundPlayer · StartJourney · StatusChip · StatusSheet · StepCard · Steps · SupportSheet · Switch · TabBar · TextField · TimeSlot · Toolbar · UpcomingRequests · VerticalStepper · VisaUserBlock
 
 
 ---
@@ -202,7 +202,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 Overlapping avatars for groups and companions.
 
-**Figma source:** 🧭 Navigation › Group Users · 🛎️ Notifications › Group Users · 🏖️ Travel › User Group (read 14 November 2026). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🧭 Navigation › Group Users · 🛎️ Notifications › Group Users · 🪁 Booking Experience › 🏖️ Tickets and Reservation › User Group (read 14 November 2026). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **19 November 2026 (the DL Advisor's comments on the design system page):** the last avatar is on top of the stack, as Figma draws it. Avatars without a picture take the Quran colours in turn (mint, sky, sand, rose, peach, orchid, citrine, fog, lavender); `colors={false}` keeps them white.
 
@@ -679,6 +681,8 @@ Select any number of options, or confirm one statement.
 
 **Figma source:** 📻 Switches, Checkbox and Radio › Checkbox (Status × Size). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
+**5 December 2026 ([📻 Switches › Checkbox](https://www.figma.com/design/zhcTb4a0XbF3YeYF9XI6zw/?node-id=70408-108114), Checkbox Icon Master):** the box is now a **circle** (radius 44 on 18, 24 at LR), with a 1.5 line: Longing by default, Alerts/Icons/Error for an error; Selected is Illumination with a white `tick-02`; Disabled is Pearl (with a black tick when it was selected). ⬇️ Dropdown list still shows the square box until its library accepts the update (F141).
+
 **19 November 2026 (the DL Advisor's comments on the design system page):** 8 between the box and its label at every size; the box aligns with the top of the label's first line, so a two-line label keeps it at the top; LR is 24. The preview is a Status × Size matrix, right to left by default.
 
 **14 November 2026 (read from Figma):** 18 / 18 / 24 (`control-checkbox-*`), radius 4. Empty: no fill and a 1 px `surface-longing` line. Ticked: `surface-illumination` (gold) with a white `tick-02` 12 / 12 / 18 (was Ink). Disabled: `surface-03-pearl`, and when ticked an Ink tick at 50%. Error: a 2 px `alerts-icons-error` line, no fill. Label 14 / 16 / 18, gap 8 / 12 / 12. New `size` prop: `sm` (default), `md`, `lr`.
@@ -858,6 +862,8 @@ The rating sheet: service header, CSAT faces, optional NPS row, reasons after a 
 
 **Figma source:** [⭐️ Rating & CSAT › Customer Feedback](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl?node-id=76392-4735) (unpublished, 16 November 2026), with the flow in [Customer Feedback_Mobile](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl?node-id=76392-4868) (Default, Unsatisfied, Satisfied, Very Satisfied) and the reasons in [NPS Survey](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl?node-id=76591-3962) / [NPS Survey Master](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl?node-id=76591-3748). Put it in a BottomSheet.
 
+**5 December 2026 ([⭐️ Rating & CSAT › Customer Feedback Bottom Sheet](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl/?node-id=76404-3106)):** the sheet changed: the comment comes first («كيف كانت تجربتك في %s؟» over a Text Area with the 0/500 counter), then «ما مدى رضاك على %s؟» with the **five faces** (no stars), Primary MD «شارك تقييمك» and Ghost «ذكرني لاحقًا». Coded as `scale="sheet"`; `scale="stars"` is the earlier sheet and is kept for screens already built.
+
 **Read 16 November 2026:** padding 26 / 8 / 48, gap 20. Header: 72 circle on `alerts-surface-gold` with the service icon (Rawdah by default), optional emoji (👍🏻, 37), title `headline-1-light`, subtitle `body-2-light` `text-content`. CSAT block: radius 14, padding 18, gap 12, the step chip («1 من 3»), the question `headline-2-light`, FeedbackEmojis. NPS block: NpsScale. After Very dissatisfied or Dissatisfied: «ما سبب عدم رضاك؟» with reason cards (white, radius 18, 1 px Pearl line, soft shadow, `body-2-regular`, MD checkbox at the end) and the comments text area. Actions: Primary MD, disabled until a level is picked («قيّم الخدمة»), then «التالي», or «شارك تقييمك» after Very satisfied; Ghost MD «ذكرني لاحقًا».
 
 **17 November 2026 · `scale="stars"`:** [Customer Feedback Bottom Sheet](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl?node-id=76404-3106): the gold circle with the service glyph (`package-open` for an order), «شارك تجربتك» `headline-1-light`, the question «ما مدى رضاك عن …؟» `headline-2-light` over the 24 star input (each star a 48 target), the comments box, Primary MD «شارك تقييمك» (disabled until a star) and Ghost MD. Figma puts the comments box above the question and asks «رضاك على»; code asks first, with «رضاك عن» (Q-D35, F83).
@@ -866,7 +872,7 @@ The rating sheet: service header, CSAT faces, optional NPS row, reasons after a 
 
 | Prop | Type | Notes |
 |---|---|---|
-| `scale` | `'emoji' \| 'stars'` | stars = Customer Feedback Bottom Sheet: a 1–5 star input; `onChange` gets 1–5 |
+| `scale` | `'emoji' \| 'sheet' \| 'stars'` | sheet = the Customer Feedback Bottom Sheet as of 2 Dec 2026 (comment, then the faces).  stars = Customer Feedback Bottom Sheet: a 1–5 star input; `onChange` gets 1–5 |
 | `service` | `string` | Name in the title «قيّم تجربتك مع …» |
 | `title` | `string` | Overrides the title |
 | `subtitle` | `string` | Default «يساعدنا تقييمك على تحسين خدماتنا.» |
@@ -891,6 +897,7 @@ The rating sheet: service header, CSAT faces, optional NPS row, reasons after a 
 | `textArea` | `boolean` | Figma Text Area. Default: shown after a low score only |
 | `textLabel` | `string` | Default «ملاحظاتك» |
 | `textPlaceholder` | `string` | Default «اكتب هنا…» |
+| `counter` | `string` | The text area's counter. Default «0/500» |
 | `text` | `string` | |
 | `rateLabel` | `string` | Primary before a pick. Default «قيّم الخدمة» |
 | `nextLabel` | `string` | Default «التالي» |
@@ -922,7 +929,9 @@ The service name and icon, the questions, the reasons and the handlers. Colour, 
 
 A from–to date pair in one card.
 
-**Figma source:** 🏖️ Travel › From To / Duration (Status Default / Dissabled / Active) on _Master Date From To. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › From To / Duration (Status Default / Dissabled / Active) on _Master Date From To. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **18 November 2026 (review comments of 17 Nov):** «من / 23 Jun / 2025» line up on the start side next to the calendar icon and «إلى / 22 Jun / 2025» on the end side, in the Default, Disabled and Active states (the FromTo fix).
 
@@ -952,11 +961,48 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 ---
 
+# DayList
+
+A scrolling row of days: DayTabs with a month label where the month changes, and an optional calendar tile.
+
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › List of Dates. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (new, from [🪁 Booking Experience › 📅 Date & Time › List of Dates](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11345)):** 402 wide, padding 0 / 18, gap 8. Day Tab Selection instances in a horizontal scroll; where the month changes, a 22 wide label (Notes 1 Regular, `text-note`) between two 9 high Ivory rules; at the start, a 64 «التاريخ» tile (Ivory, Pearl line, radius 14, `calendar-04` 18 over Notes 2 Light) that opens the full calendar. Figma fades the far end with a white gradient and a layer blur; the code scrolls instead.
+
+## Props
+
+| Prop | Type | Notes |
+|---|---|---|
+| `days` | `(DayTabProps \| { monthLabel: string })[]` | Days in order; an item with `monthLabel` draws the month label |
+| `onSelect` | `(index) => void` | Called with the tapped day's index |
+| `onCalendar` | `fn` | Shows the «التاريخ» tile; it opens the full calendar sheet |
+| `calendarLabel` | `string` | Default «التاريخ» |
+| `ariaLabel` | `string` | Names the group |
+| `label` | `string` | Older name for `ariaLabel` |
+
+## Use
+
+- Today first, at the start side; mark today and tomorrow with the chip.
+- Use the calendar tile when the bookable window is longer than the row.
+
+## Don't
+
+- Do not hide days that cannot be booked; show them as `unavailable`.
+
+## You provide
+
+The content (labels, values, images from Visual Assets) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
 # DayPicker
 
 A calendar day cell with availability dot.
 
-**Figma source:** 📅 Date & Time › Day Picker (State × Indicator × Moon), Date Picker (Calendar, Year, Month), Availability Status. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Day Picker (State × Indicator × Moon), Date Picker (Calendar, Year, Month), Availability Status. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the source is now [🪁 Booking Experience › 📅 Date & Time › Day Picker](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11417); 📅 Date & Time is a deprecated backup. Compared with the backup set by set: Day Picker and Availability Status are unchanged, so the cell is unchanged.
 
 **19 November 2026 (rebuilt from [📅 Date & Time › Day Picker](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU/?node-id=74392-1944)):** 40 × 40, radius 14. The moon mark sits at the top (`icon`, `iconName`, default `moon-02`), the day in Body 2 under it and the availability dot under the day: available (green), filling (orange), almost full and full (red), not available (grey). Today is Ivory, the selected day Ink with white text. Figma draws the cell 40 × 48 (known issue).
 
@@ -990,7 +1036,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A horizontal day selector tile.
 
-**Figma source:** 📅 Date & Time › Day Tab Selection (Available, Unavailable, Selected), List of Dates. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Day Tab Selection (Selected, Available, Unavailable) on _Day Master, List of Dates (coded as `DayList`). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (rebuilt from [🪁 Booking Experience › 📅 Date & Time › Day Tab Selection](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11368); 📅 Date & Time is a deprecated backup):** 80 wide, padding 12 / 26 / 8, gap 4, radius 14. The availability bar is gone. Weekday Notes 2 Light over the date Headline 1 Light (Regular when selected), and an optional month line in Notes 1 Light (`month`, the master's third row). Available is Ivory with no line (was white); Selected is shade 6 with a 1 Longing line (was 1.5) and `text-link`, with the Gold solid XS today chip; Unavailable is white with a 1 Ivory line (was Ivory with a Pearl line), 70 high, its text at 60% in `text-note`. A today chip on a day that is not selected is White XS with a soft shadow. Figma draws Unavailable with corners 16 / 14 / 16 / 16; the code copies them (known issue).
 
 **15 November 2026, evening (read from 📅 Date & Time, published):** weekday (12, `text-subtle`) over the date (24), a 14 corner icon (moon-01; `unavailable` when unavailable) and an 8 × 4 availability bar (`availability`: available green, filling-up orange, almost-full red, not-available grey). Available is white with no line; Selected is shade 6 with a 1.5 Longing line and `text-link`; Unavailable Ivory with a Pearl line and `text-note`. Radius 14. The today chip (Gold solid XS) sits on the top edge.
 
@@ -1001,10 +1049,13 @@ A horizontal day selector tile.
 | `status` | `'available' \| 'unavailable' \| 'selected'` |  |
 | `date` | `string` |  |
 | `weekday` | `string` |  |
-| `today` | `string` | Chip label |
-| `availability` | `'available' \| 'filling-up' \| 'almost-full' \| 'not-available'` | The bar; give `availabilityLabel` for screen readers |
+| `today` | `string` | Chip label: Gold solid when selected, White otherwise |
+| `availability` | `'available' \| 'filling-up' \| 'almost-full' \| 'not-available'` | No longer drawn (5 Dec 2026: Figma removed the bar); say it with `availabilityLabel` |
+| `month` | `string` | The month line under the date (the master's third row) |
+| `icon` | `boolean` | `false` hides the corner icon (List of Dates draws days without it) |
 | `iconName` | `string` | Corner icon |
 | `availabilityLabel` | `string` | Spoken availability |
+| `onClick` | `() => void` | Called when the day is tapped; DayList passes its own |
 
 ## Use
 
@@ -1025,7 +1076,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A label–value row for booking details, zebra-striped.
 
-**Figma source:** 🏖️ Travel › Details List Item (Icon × Availability × Value × Odd/Even), Description Master. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Details List Item (Icon × Availability × Value × Odd/Even), Description Master. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 ## Props
 
@@ -1151,6 +1204,8 @@ One row in a selection list or sheet: icon, flag, avatar or text, with radio, to
 
 **Figma source:** ⬇️ Dropdown list › Dropdown item (Type × Selector), List Screen. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
+**5 December 2026 ([⬇️ Dropdown list › Dropdown item](https://www.figma.com/design/wLDgE56pPpJnaZ3eZOjHco/?node-id=76393-75643), 16 variants):** Selector Download now shows `play` next to `download-04` (24 each, 18 apart). The 26 November List Screen (Default, Language, Nationality, Empty State) is a screen built from these rows; compose it with a Toolbar (Modal / Search), DropdownItem rows and TabBar Actions.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -1163,6 +1218,7 @@ One row in a selection list or sheet: icon, flag, avatar or text, with radio, to
 | `iconName` | `string` | Type `icon`, 20 px; default `location-01` |
 | `src`, `initials` | `string` | Type `avatar`: Avatar SM (42) |
 | `downloadLabel` | `string` | Selector `download`: the button's name |
+| `onPlay, playLabel` | `fn, string` | Selector `download`: the play button (5 Dec 2026) |
 | `ariaLabel` | `string` | The selector is named by `title`; override it here |
 | `onChange` | `(checked) => void` | Radio: `true`; Checkbox and Toggle: the new value; Download: on press |
 | `flag` | `string` |  |
@@ -1283,7 +1339,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 One amenity as a round icon with a label.
 
-**Figma source:** 🏖️ Travel › Feature Box. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Feature Box. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **18 November 2026:** the default label is Arabic («تكييف»).
 
@@ -1315,7 +1373,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A quick-pick airport tile for the holy cities.
 
-**Figma source:** 🏖️ Travel › featured airport (Selected Off / On). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › featured airport (Selected Off / On). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **18 November 2026:** the default city is Arabic («مكة المكرمة»), so an unconfigured instance reads right to left.
 
@@ -1486,7 +1546,9 @@ The content (labels, values, file names) and the container. Colour, type, radius
 
 A flight option as a two-part ticket: route and times, a notched dashed tear line, then airline and price.
 
-**Figma source:** 🏖️ Travel › _Master_Flight Ticket and Flight Ticket (Selected Off / On / Skeleton × Version Full / Mini), Ribbon/On. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › _Master_Flight Ticket and Flight Ticket (Selected Off / On / Skeleton × Version Full / Mini), Ribbon/On. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (re-read from [🪁 Booking Experience › 🏖️ Tickets and Reservation › Flight Ticket](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-18670); the file was 🏖️ Travel):** Selected is flat shade 6 on the top, the tear line and the bottom, with the Longing line (was a shade 4 gradient). Nothing else changed.
 
 **17 November 2026, rebuilt from the Travel file:** 386 wide. Top: padding 26/20/4, radius 18 18 0 0, white rising from `rgba(255,255,255,.3)`, Glass/Top. Departure country (Notes 1), time (20 Light) and code (Notes 1 Light) on the start side, arrival on the end side; between them a 94 column with the duration, a dashed arc with the airplane-02 pill (Ivory, 3 white ring) and «رحلة مباشرة»; under it Default XS chips. Then a 28 tear line: transparent semicircle notches at both edges and a 6/6 dashed Pearl rule. Bottom: airline logos (28 circles overlapping 7.6), airline and «تدار بواسطة» on the start side; seats (warning), riyal 20 + price (20) and «لكل مسافر» on the end side; Glass/Bottom. Selected: Shade 4 gradient, Longing line that follows the notches. Skeleton: Ivory bars in the same layout. Mini: the top part alone, bottom corners 22. Ribbon: «الارخص» on the start corner, 7 above the card.
 
@@ -1530,7 +1592,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 Departure and arrival pickers with the trip-type tabs and a swap button.
 
-**Figma source:** 🏖️ Travel › From To / Destination (Status Default / Active) on _Master From To. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › From To / Destination (Status Default / Active) on _Master From To. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **18 November 2026 (review comments of 17 Nov):** every line in a field lines up on that field's own edge: the start side for the departure field, the end side for the arrival field. Latin values («LCY», «23 Jun», «2025») sit under their Arabic label instead of drifting to the far side.
 
@@ -1554,6 +1618,43 @@ Departure and arrival pickers with the trip-type tabs and a swap button.
 ## Don't
 
 - Do not hide the swap button; dim it.
+
+## You provide
+
+The content (labels, values, images from Visual Assets) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# FullscreenSheet
+
+A sheet that takes the whole screen: a toolbar to close or go back, the content, and the action bar.
+
+**Figma source:** ⬆️ Modals & Sheets › Fullscreen Sheet With (X) and Fullscreen Sheet With (<). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (new, from [⬆️ Modals & Sheets](https://www.figma.com/design/amc1XbBjs5YtztnLxoKvh6/?node-id=68640-6552)):** 402 × 874 on Surface/Screen BK. With (X): Toolbar Modal / Default (the title at the start, `cancel-01` at the end). With (<): Toolbar Secondary Pages / No Actions (back, then the title). The content slot, then Tab Bar › Actions (title, Primary LR, Ghost) at the bottom.
+
+## Props
+
+| Prop | Type | Notes |
+|---|---|---|
+| `close` | `'x' \| 'back'` | Default `x` |
+| `title` | `string` | Toolbar title |
+| `children` | `node` | The content |
+| `barTitle, primary, secondary` | `string` | Tab Bar › Actions |
+| `actions` | `boolean` | `false` hides the action bar |
+| `barProps` | `TabBarProps` | Anything else for the bar |
+| `statusBar` | `boolean` | Draws the status bar (default true) |
+| `className` | `string` | Added to the sheet's class list |
+| `type` | `'x' \| 'back'` | Older name for `close` |
+
+## Use
+
+- For a task that needs the full screen: a long form, a list to choose from, terms to read.
+
+## Don't
+
+- Do not stack a fullscreen sheet on another; close one first.
 
 ## You provide
 
@@ -1730,7 +1831,7 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 
 **Figma source:** [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2883) (Size SM, LR × Background On, Off), on `_Header Tabs` (Darkmode, Show Item 3–8) and `_Tab_Master_Status` (Status × Icon Off, On, Icon Only × Show Number × White × Updates), with Number Notification. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
-**24 November 2026 (Figma re-read):** Header Tabs now fills its container by default and every tab takes an equal share (`_Tab_Master_Status` is Fill in all four variants); `fill={false}` hugs the labels, as the Login Form does. The track is padded 4 all round (was 4 / 8). Tab, label, icon (20, Figma log: "updated icon size"), count and updates are unchanged.
+**5 December 2026 ([🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880), Size SM / LR × Background On / Off):** the set now runs on `_Header Tabs`: a Glass BG track (Glass Off, padding 4), tabs from `_Tab_Master_Status` (Text, with Icon, with Counter × Default, Gray, Ghost) 8 apart. Figma's sample hugs eight tabs; the code keeps your rule that the tabs fill the width in equal shares (`fill={false}` hugs, as Figma draws), now with the 8 gap. Background Off is `background={false}`.
 
 **18 November 2026 (Golf Carts review, GC-R11):** on a page the tabs span the full width and share it equally (two tabs 50/50), grey track and white pill: pass `fill`. Keep the track on white cards; `background={false}` is for tabs over the page background only.
 
@@ -1740,7 +1841,7 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 
 | Part | SM | LR | Token |
 |---|---|---|---|
-| Track | 38 high, padding 4, tabs 8 apart; fills its container | 48 high | `space-xxs`, `space-xs` |
+| Track | 38 high, padding 4 / 8, tabs 8 apart | 48 high | `space-xxs`, `space-xs` |
 | Track fill (2 outside the track) | Ivory; Darkmode Smoke | same | `surface-02-ivory`, `surface-05-smoke` |
 | Tab | 30 high, padding 8 / 20, 18 on the icon side | 40 high | `space-xs`, `space-md`, `radius-full` |
 | Label | Notes 1 Regular, 2 above the bottom | same | `text-heading` (Darkmode `text-inverse`) |
@@ -1759,7 +1860,7 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 | `background` | `boolean` | `false` = Background Off: no track |
 | `darkmode` | `boolean` | `_Header Tabs` Darkmode On, for imagery |
 | `light` | `boolean` | The glass toolbar tabs (GlassBG `field`, Dark On), not this set |
-| `fill` | `boolean` | Default `true` (24 Nov 2026): span the container, every tab an equal share. `false` hugs the labels |
+| `fill` | `boolean` | Span the container, every tab an equal share (two tabs 50/50). Use on a page (18 Nov 2026) |
 | `onChange` | `(index) => void` | Called when the person picks a tab |
 | `ariaLabel` | `string` | Names the tab list |
 | `dark` | `boolean` | Older name for `darkmode` |
@@ -1868,7 +1969,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A hotel result: photo, name, distance, rating, room features and price.
 
-**Figma source:** 🏖️ Travel › Hotel. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Hotel. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **17 November 2026:** 373 wide, radius 18, white with Glass/Full. Photo 280 high inside an 8 inset, radius 14, Shadow/SM, a dark fade at the bottom, featured chips top start (Gold «إختيارات نسك» with the Nusuk mark, White «إلغاء حجز مجاني»), favourite top end, pagination dots. Name Body 1, distance Notes 2 Light with the Haramain mark, rating (star, warning) and reviews on the end side; room features in Notes 2 Light with 16 icons and 2-dot separators. A dashed rule, then nights (Notes 1 Light), the bookings note (gold, fire-03), price 28 with riyal, the old price struck in error red and the discount chip. The preview photo is the one in the Figma Hotel component.
 
@@ -1940,7 +2043,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A compact metric tile: temperature, crowding, humidity.
 
-**Figma source:** 📅 Date & Time › Information (Default, Good, Alert, Danger). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Information (Default, Good, Alert, Danger). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the source is now [🪁 Booking Experience › 📅 Date & Time › Information](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11953); 📅 Date & Time is a deprecated backup. The set is identical to the backup's, so the tile is unchanged.
 
 **15 November 2026, evening:** 125 wide, radius 18, padding 12 / 26 / 8; the title (12) has a 16 icon (sun-03) after it and the value (32) a 12 unit (℃); each status colours text and icon (Success, Warning, Error alert colours).
 
@@ -2240,6 +2345,8 @@ A person in a booking: the main pilgrim or a companion. Full width with an actio
 
 **Figma source:** 🃏 Cards › Member Card / Default (Horizontal [Full, Horizontal] × Disabled), / Actionable (Swaped), / Selection (Selected); `_Card Avatar`, `_Badge Type` (Absher, Contact). Read 8 November 2026.
 
+**5 December 2026 ([🃏 Cards › Member Card](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68400-9755)):** Member Card / Default gains **Gray BG** (`gray`): Ivory with no shadow, Full and Horizontal. Member Card / Selection now draws Selected=On as a **Primary XS Green** tick and Off as a Secondary XS tick, so the old swap (K1) is fixed in Figma and the code follows it.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -2254,6 +2361,8 @@ A person in a booking: the main pilgrim or a companion. Full width with an actio
 | `selectLabel, moreLabel, deleteLabel, starLabel` | `string` | Names for the icon buttons (Arabic by default) |
 | `selectable, selected` | `boolean` | Secondary XS tick |
 | `disabled` | `boolean` | Pearl, 70% |
+| `gray` | `boolean` | Figma Gray BG: Ivory, no shadow (5 Dec 2026) |
+| `grayBg` | `boolean` | Older name for `gray` |
 | `src, initials, people` | `…` | Avatar 42px with the `_Card Avatar` shadow (−6, 6, blur 30, spread −12, Ink 5%); `people: 2` shows two |
 | `horizontal` | `'Horizontal' \| 'Vertical'` | Figma's property name; `'Horizontal'` = `layout: 'compact'` |
 
@@ -2267,7 +2376,7 @@ A person in a booking: the main pilgrim or a companion. Full width with an actio
 
 ## Known issues
 
-- Selection: Figma `Selected=On` shows an empty pill and `Off` shows the tick (K1). Code shows the tick when selected.
+- Selection (K1) is fixed in Figma on 2 December 2026: On is the Green tick.
 - The meta line is 10px (8px until 9 November 2026), below the 12px minimum for body text (K2).
 
 ## You provide
@@ -2450,6 +2559,8 @@ A choice or setting in a list: with an action, a counter, an icon on top, or a r
 
 **Figma source:** 🃏 Cards › Option Cards (13 types) on `_Master Card` (Mode Default / Transparent / Gray).
 
+**5 December 2026 ([🃏 Cards › Option Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68435-974), 14 types):** new type **Select**: a 16 ring (Checkbox Icon Master, Longing 1.5; filled Illumination with a tick when chosen) at the start, the description in Body 2 with two MD chips without a background under it (Default with `student-card` for an ID, Success with `arrow-left-02` for a link), and at the end two XS icon buttons: approve (`tick-02`, Green, solid) and reject (`cancel-01`, Fate). Product's sample now shows a photo; the code was already an Avatar.
+
 **18 November 2026 (Golf Carts review, F115, GC-R15):** rows are 18 all round: 60 high on one line, 66 with a small action, 78 with title and description. An empty `title` or `description` renders nothing, and the card spans its container (no 359 cap). Option Cards are list rows, not content cards: STD-07's 26/18 does not apply.
 
 **17 November 2026, revised cards:** the preview now follows the Figma order and names. Figma's names are accepted as `type`: `default` (title + description, no icon, no action), `with-icon` (lead icon, no action), `simple-list`, `with-action` (no icon), `icon-with-action`, `2-actions`, `2-actions-on`, `counter`, `lr-icon-with-action`, `lr-icon`, `top-icon` / `icon-top`, `requirement-item`, `product`. 2 Actions, 2 Actions On and Counter no longer draw a lead icon (Figma has none; pass `iconName` to add one). The LR flag tile is Ivory, as in Figma (was Shade 5).
@@ -2462,7 +2573,10 @@ A choice or setting in a list: with an action, a counter, an icon on top, or a r
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'default' \| 'with-icon' \| 'simple-list' \| 'with-action' \| 'icon-with-action' \| '2-actions' \| '2-actions-on' \| 'counter' \| 'lr-icon-with-action' \| 'lr-icon' \| 'icon-top' \| 'requirement-item' \| 'product'` | Figma Type; older names (`action-only`, `without-action`, `text-only`) still work |
+| `type` | `'select' \| 'default' \| 'with-icon' \| 'simple-list' \| 'with-action' \| 'icon-with-action' \| '2-actions' \| '2-actions-on' \| 'counter' \| 'lr-icon-with-action' \| 'lr-icon' \| 'icon-top' \| 'requirement-item' \| 'product'` | Figma Type; older names (`action-only`, `without-action`, `text-only`) still work |
+| `selected, onSelect, selectLabel` | `boolean, fn, string` | Select: the ring |
+| `idValue, idIcon, link` | `string \| false` | Select: the ID chip (default `student-card`) and the link chip (default the title) |
+| `onApprove, onReject, approveLabel, rejectLabel` | `fn, string` | Select: the two buttons (Arabic names by default) |
 | `open, actions, onMore` | `boolean, {icon,label,fate,onClick}[], fn` | `2-actions`: reveal the swipe actions |
 | `title, description` | `string` | `notes-1-light` over `body-2-regular` (Counter swaps them) |
 | `status` | `string` | Error chip under the text |
@@ -2580,13 +2694,15 @@ The order summary and the refund summary: a card that opens to a list of priced 
 
 **Figma source:** 💸 Payment › Payment Details (Collapse Off / On × Type Price / Refund) on `_Payment Details Master` and `_Price` (Type Default / Total). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
+**5 December 2026 ([💸 Payment › Tickets Payment Details Master](https://www.figma.com/design/dDCL4mpAsg5Juht7XBAHEF/?node-id=72392-2124), Status × Discount):** new `type="tickets"`. Off: a centred Ivory pill «التفاصيل» with `arrow-down-01`. On: an Ivory card (radius 18, padding 12) with «التفاصيل» and `arrow-up-01` centred on top, the rows below (odd rows white capsules), the discount value in success green and «الإجمالي» in Body 1.
+
 **17 November 2026, evening — rebuilt from Figma:** white card, radius 18, padding 26 / 18, 32 between the header and the rows. Header: the title (Body 1, 18); Price shows the total (riyal 20 + 20 Regular), Refund a 24 `file-block` icon and the status chip («جارٍ الاسترداد», Pending MD with hourglass); a Secondary XS icon-only button at the end opens and closes the card. Rows are `_Price`: 44 high, padding 12, radius full, label and value Body 2. **Odd rows (1st, 3rd, 5th…) are Ivory and even rows are clear**; the Total row (Body 1, 47 high) continues the pattern. A value can be an amount (riyal), text (with a copy button) or a chip. Refund ends with the warning hint and the policy link. The old ruled list (a separator line and a bold total) is gone.
 
 ## Props
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'price' \| 'refund'` | Default price |
+| `type` | `'price' \| 'refund' \| 'tickets'` | Default price |
 | `title` | `string` | Default «ملخص الطلب» / «طلب الإلغاء» |
 | `total` | `string` | Price: the header total, and the Total row unless `totalAmount` |
 | `totalLabel, totalAmount` | `string` | The Total row; default «المجموع» |
@@ -2595,8 +2711,9 @@ The order summary and the refund summary: a card that opens to a list of priced 
 | `iconName` | `string` | Refund: the header icon |
 | `open, onToggle, toggleLabel` | `boolean, fn, string` | Collapse On / Off; default open |
 | `note, policyLabel, policyHref` | `string` | Refund: the warning hint |
+| `discount, label` | `boolean, string` | Tickets: adds the sample discount row; the toggle's label |
 | `actionIcon` | `string` | The toggle's DL icon, default `arrow-left-02` |
-| `headerTotal` | `string` | The amount in the header, when it differs from `total` |
+| `headerTotal` | `string` | Price: the amount in the header when it differs from `total` |
 
 ## Use
 
@@ -2697,7 +2814,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A selectable day card for Rawdah and prayer bookings, with gender availability.
 
-**Figma source:** 📅 Date & Time › Pray Card (Selected On / Off). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Pray Card (Status Selected / Active / Disabled). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (rebuilt from [🪁 Booking Experience › 📅 Date & Time › Pray Card](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11936); 📅 Date & Time is a deprecated backup):** the card is now a 40 pill (radius 54, padding 8 / 12 / 8 / 8, gap 8): `sunrise` 20 and the day in Body 2 Light at the start, the men's and women's icons (`man`, `woman` 16, were `muslim` / `hijab`) in a 40 × 24 capsule at the end. Three states: Active (Ivory, white capsule), Selected (shade 6, 1 Illumination line, `text-link`, an Illumination capsule with white icons and a 1.5 shade 6 ring) and **Disabled** (new: white, 1 Ivory line, the day alone in `text-note` at 60%).
 
 **17 November 2026:** as Figma, the card holds one icon (sunrise, 24), the day in Body 1 Light and the men's and women's icons (16) — nothing else. The extra «رجال / نساء» text line is gone: it repeated what the icons say. `note` is now spoken only (added to the label). Off: Ivory, padding 26, title `text-subtle`; On: Shade 6, 1.5 Illumination line, padding 18, title `text-link`.
 
@@ -2705,12 +2824,15 @@ A selectable day card for Rawdah and prayer bookings, with gender availability.
 
 | Prop | Type | Notes |
 |---|---|---|
-| `selected` | `boolean` |  |
+| `status` | `'active' \| 'selected' \| 'disabled'` | Figma's Status; default `active` |
+| `selected` | `boolean` | Same as `status="selected"` |
 | `title` | `string` | The day |
 | `note` | `string` | Spoken only |
-| `iconName` | `string` | Default sunrise |
+| `iconName` | `string` | Default sunrise (20) |
+| `icon` | `boolean` | `false` hides it |
 | `gender` | `'both' \| 'male' \| 'female' \| 'none'` | Men's and women's icons |
 | `genderLabel` | `string` | Spoken gender note |
+| `onClick` | `() => void` | Called when the card is tapped |
 
 ## Use
 
@@ -2889,7 +3011,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A QR code with default, used, expired, blurred, cancelled and error states.
 
-**Figma source:** 🏖️ Travel › QR Code Status, QR Code (Normal, Priority, Child, Premium). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › QR Code Status, QR Code (Normal, Priority, Child, Premium). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **15 November 2026, evening:** follows QR Code Status (200 × 200, radius 14; unpublished edits in 🏖️ Travel). Default shows the Nusuk logo in the centre. Every other state blurs the whole code (layer blur 22): Blurred nothing else; Used a Success MD chip «مستخدمة» with tick-double-02; Expired a Default MD chip «انتهت» with calendar-remove-02; Cancelled an Error MD chip «مُلغاة»; Error a Primary SM button «تحديث» with exchange-01 (`onRetry`). The old overlay text and alert icon are gone.
 
@@ -3075,7 +3199,7 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 
 **Figma source:** 🃏 Cards › Request Cards (12 types) on `_Request Card Master` (Active, Empty State), with Request Card Status (46). Read 8 November 2026, re-read 17:20.
 
-**24 November 2026 (Figma re-read):** Request Cards has 12 types. New preset `message` (alias `wellness`): «موعد استجمامك», tag «الاستجمام» with the new `wellness` icon. Figma note: the type is named `Message` but draws a wellness booking.
+**5 December 2026 ([🃏 Cards › Request Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281), 13 types, re-read):** every card now opens with one header row: the service as a **Default MD chip without a background** (its icon, then its name: «العمرة», «الروضة», «عربات العمرة», «التحلل», «القطار», «الطيران», «الفنادق», «متحف %s», «سوق نٌسك», «باقات العمرة الاقتصادية» with `ticket-star`, «حجز باقة الحج 1448 هـ») at the start and the status chip at the end. The «upcoming» line (`upcoming`) and the separate service line are gone. New type **Hateem** («الصلاة في حجر إسماعيل», `sujood`). Umrah Package reads «من أبها إلى المدينة ومكة» with take-off and landing days; Hajj's company sample is «شركة نسك الحج»; Ticket's footer «%s تذكرة».
 
 **10 November 2026:** 11 types. `sim` left Figma and is deprecated.
 
@@ -3083,9 +3207,9 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'hajj' \| 'umrah' \| 'umrah-package' \| 'rawdah' \| 'electric-cart' \| 'hair-cut' \| 'hhr' \| 'flight' \| 'hotel' \| 'ticket' \| 'sim' \| 'marketplace'` | Loads the Figma content for that type |
-| `upcoming, tag, tagIcon` | `string` | Upcoming header with a gold or default chip |
-| `status, service` | `string` | Past header with StatusChip |
+| `type` | `'hajj' \| 'umrah' \| 'umrah-package' \| 'rawdah' \| 'hateem' \| 'electric-cart' \| 'hair-cut' \| 'hhr' \| 'flight' \| 'hotel' \| 'ticket' \| 'sim' \| 'marketplace'` | Loads the Figma content for that type |
+| `tag, tagIcon` | `string` | The service chip at the start of the header (Default MD, no background). `upcoming` is no longer drawn (5 Dec 2026) |
+| `status, service` | `string` | The status chip at the end of the header; `service` is used as the chip label when `tag` is not given |
 | `title, category, city` | `string` | Package title block (Hajj) |
 | `route` | `{ label, text, icons?, flag? }[]` | Umrah Package route pills |
 | `date, time` | `[label, value, icon?]` | Two slots, `headline-2-regular`; `range` swaps the divider for a chevron (Hotel) |
@@ -3095,7 +3219,8 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 | `empty` | `{ icon, label, action }` | Empty State variant |
 | `openLabel` | `string` |  |
 | `range` | `boolean` |  |
-| `tagState` | `'gold' \| 'default'` |  |
+| `tagState` | `string` | Chip state, default `default` |
+| `upcoming` | `string` | No longer drawn (5 Dec 2026); still accepted so older calls keep working |
 
 ## Use
 
@@ -3160,6 +3285,8 @@ The overall rating with the faces of a few reviewers.
 
 **Figma source:** [⭐️ Rating & CSAT › Total Review Card](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl?node-id=76427-1177) (published). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
+**5 December 2026 ([⭐️ Rating & CSAT › Total Review Card](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl/?node-id=76427-1177)):** the avatars are plain: Ivory circles with a white ring, the «+N» bubble the same (no Ink line, no Quran colours); `colors` brings the colours back.
+
 ## Figma
 
 A white card, radius 18, padding 18, Shadow/XS as drawn: Group Users (38 avatars overlapping by 15, the remaining count first) at the start, Ratings Standard (value and bar) at the end.
@@ -3173,6 +3300,7 @@ A white card, radius 18, padding 18, Shadow/XS as drawn: Group Users (38 avatars
 | `people` | `AvatarGroup people` | Initials or `{ src }` |
 | `max` | `number` | Default 4 |
 | `more` | `string` | For example «+2» |
+| `colors` | `boolean` | Default `false` (Figma's plain avatars) |
 
 ## Use
 
@@ -3193,7 +3321,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 The corner ribbon that marks one result, such as the cheapest flight.
 
-**Figma source:** 🏖️ Travel › Ribbon/On. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Ribbon/On. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **17 November 2026:** 65 × 25, radius 22, padding 4/18, Notes 2 white on the solid success green.
 
@@ -3646,7 +3776,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A journey step card with status, tag and the next action.
 
-**Figma source:** 🏖️ Travel › Step Card (17 statuses: Current, Completed, Disabled, Action, Track, Tag, Requirement, In progress, Exception request, Cancellation, Failure…). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Step Card (17 statuses: Current, Completed, Disabled, Action, Track, Tag, Requirement, In progress, Exception request, Cancellation, Failure…). Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 ## Props
 
@@ -3812,6 +3944,8 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 
 **Figma source:** 🧭 Navigation › Tab Bar (18 variants: Active × RTL), Home Item, Marketplace Cart and `_Shop CTA`, read 8 November 2026.
 
+**5 December 2026 ([🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), 22 Active values):** new **Book Now** (`book-now`): the title over an Ink capsule (52, padding 4) with «ابتداء من» and the price at the start and a white CTA MD «حجز موعد» with `arrow-left-02` at the end. New **Selection** (`selection`, _BottomTab master Mode=Multiple Actions): a `check-list` glass circle at the start and a glass group of four SM icon buttons at the end (back, back, approve Green, reject Fate solid). Payment's label is «متابعة الدفع». Figma dropped Landing (Landing Today stays); `landing` still renders the home bar.
+
 **19 November 2026 (the DL Advisor's comments on the design system page):** no solid background, only the two-layer progressive blur; the bar's children draw no background of their own (only the container is glass); a white-fill button takes black text and icon; buttons follow the bar's dark mode.
 
 **24 November 2026 (Figma re-read):** Tab Bar now has 20 Active values. New: **Player** (`type="player"`: a glass group of `play` / `pause`, `go-backward-5-sec` and `1x-faster` at the end, two 40 glass circles `arrow-right-02` and `arrow-left-02` at the start; `onPlay`, `onBack`, `onSpeed`, `onNext`, `onPrev`, `playing`), **AI** (`type="ai"`: the Chat UI AI Tab Bar in its Text state, a 56 glass field «اسأل نُسك AI..» with `mic-01` at the end) and **Keyboard** (the iOS system keyboard: nothing is drawn above the home indicator). `Landing Today` renders the home bar. Figma notes: `Active19` is an unnamed copy of Landing Today, and the set has a new `Slot` property with no content yet ([Figma](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296)).
@@ -3830,7 +3964,7 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'landing' \| 'travel' \| 'content' \| 'market' \| 'inner-pages' \| 'actions' \| 'action-input' \| 'loading' \| 'filters' \| 'content-share' \| 'floating-cart-empty' \| 'with-price' \| 'cart-with-count' \| 'payment' \| 'floating-profile' \| 'empty'` | Figma Active. The first five render BottomNav (`journey` = `travel`); `habits` is deprecated |
+| `type` | `'book-now' \| 'selection' \| 'landing' \| 'travel' \| 'content' \| 'market' \| 'inner-pages' \| 'actions' \| 'action-input' \| 'loading' \| 'filters' \| 'content-share' \| 'floating-cart-empty' \| 'with-price' \| 'cart-with-count' \| 'payment' \| 'floating-profile' \| 'empty'` | Figma Active. The first five render BottomNav (`journey` = `travel`); `habits` is deprecated |
 | `items` | `{ icon, label }[]` | Home tabs. Default: اليوم, رحلتي, المحتوى, المتجر with the Nusuk icons |
 | `active` | `number` | Current home tab |
 | `title` | `string` | Line above the actions, `notes-1-regular` |
@@ -3844,6 +3978,7 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 | `primary, secondary` | `string` | CTA labels |
 | `total, people, more, action` | `…` | Cart and floating bars |
 | `price, fromLabel, quantity, progress` | `…` | with Price, Cart and Habits |
+| `actions, onList, listLabel` | `{icon,label,tone?,fate?,onClick}[], fn, string` | Selection (5 Dec 2026): the end group and the check-list button |
 | `ai` | `boolean` |  |
 | `aiLabel` | `string` |  |
 | `decreaseLabel` | `string` |  |
@@ -3975,7 +4110,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A selectable time slot cut as a ticket, with markers and an optional crowd chip.
 
-**Figma source:** 📅 Date & Time › Time slot card (Selected Default / Selected / Disabled) on _Time slot card Master, Time & Slots section. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 📅 Date & Time › Time slot card (Selected Default / Selected / Disabled × Large On / Off) on _Time slot card Master, Time & Slots section. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026 (from [🪁 Booking Experience › 📅 Date & Time › Time slot card](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11701); 📅 Date & Time is a deprecated backup):** a new **Large** size, 72 high: the 24 icon at the start (`ramadhan-01` in Figma), the text block on the start side — an optional label in Notes 1 Regular over a range «06:00 ص ← 06:00 ص» (times Body 1 Regular, periods Body 2 Light `text-note`, `arrow-left-02` 12 in Icons/Gray) — and at the end the markers in a row with the crowd chip, now **Chips Gold MD** (was Pending). Large Off is the 54 slot as before, its markers on the top end corner at −2 / −3. In Figma's 312 sample the range runs under the chip (known issue); the code lets the slot grow instead.
 
 **18 November 2026 (Golf Carts review, GC-R13):** a disabled slot shows the disabled state only: no «مكتمل» or any other added text.
 
@@ -3990,9 +4127,13 @@ A selectable time slot cut as a ticket, with markers and an optional crowd chip.
 | `period` | `string` | ص / م when `time` has none |
 | `markers` | `('soon' \| 'instant' \| 'prayer')[]` | Corner markers, each with a spoken label |
 | `crowd` | `string` | Crowd chip; `note` is still read as the same chip |
-| `crowdState` | `string` | Chip state, default pending |
+| `crowdState` | `string` | Chip state, default gold (5 Dec 2026; was pending) |
+| `large` | `boolean` | Figma's Large: 72 high with the label, range, icon and tags in one row. On by default when `to`, `label`, `iconName` or `crowd` is given |
+| `label` | `string` | Large: the line above the range (Notes 1 Regular) |
+| `to, toPeriod` | `string` | Large: the end of the range, «06:00 ص» |
 | `note` | `string` | Older name for `crowd`; read as the same chip |
-| `iconName` | `string` | The master's Show Icon: 24, at the start (Figma uses `ramadhan-01`) |
+| `iconName` | `string` | Large: the master's icon, 24, at the start (Figma uses `ramadhan-01`) |
+| `onClick` | `() => void` | Called when the slot is tapped |
 
 ## Use
 
@@ -4016,6 +4157,8 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 The top app bar. It is transparent and floats over the screen; controls sit on glass. Every Figma type is available, in the standard and the Light (on media) version.
 
 **Figma source:** 🧭 Navigation › Toolbar (40 variants: Type [16] × Status × Light), read 8 November 2026. Built from `_Icon Block`, `_Search-bar`, `_DatePicker`, `_Profile`, `_Nusuk AI` and `Glass BG` (Foundation).
+
+**5 December 2026 ([🧭 Navigation › Toolbar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-24950), 24 types):** Landings / LoggedIn shows the account status under the greeting, a Default XS chip «حساب غير موثق» (`accountStatus`, `false` hides it). Landings / Search cycles suggestions after «ابحث عن» (Figma's Cycling-Text: «التمور»، «مياه زمزم»، «إحرام»… one at a time, moving up; held still with Reduce Motion; `suggestions`). Modal / Default draws no chip. Connected Shorts still has two forward arrows in Figma (F142).
 
 **24 November 2026 (Figma re-read):** new type **Connected Shorts** (`type="Connected Shorts"`, also `connected-shorts`): the stepper widget at the start, «4 من 8» in Headline 2 over the `_Progress Bar` (`step`, `steps`), and a glass group at the end with `cancel-01` and two `arrow-right-01`, as Figma draws them (`icons`, `labels` to override). Toolbar is now 24 types. Figma note: the two arrows are the same glyph; the DL Manager should say which is previous and which is next ([Figma](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70356-11383)).
 
@@ -4080,6 +4223,8 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 | `icons`, `labels` | `string[]` | Connected Shorts: the end glass group's icons and names |
 | `cartIcon` | `string` | Market types: the cart icon, default `shopping-basket-01` |
 | `edit` / `editLabel` | `boolean` / `string` | Companion: `false` hides the user-edit avatar; its name, default «تعديل» |
+| `accountStatus` | `string \| false` | Landings / LoggedIn: the chip under the greeting, default «حساب غير موثق» |
+| `suggestions` | `string[] \| false` | Landings / Search: the words that cycle after the placeholder |
 
 ### Parts you can use on their own
 
@@ -4199,7 +4344,9 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A traveller tile for visa and booking lists.
 
-**Figma source:** 🏖️ Travel › Visa User Block. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Visa User Block. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+
+**5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
 
 **19 November 2026 (the DL Advisor's comments on the design system page):** right to left with Arabic names by default, as Figma draws it.
 

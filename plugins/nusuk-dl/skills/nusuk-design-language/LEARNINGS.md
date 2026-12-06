@@ -318,3 +318,25 @@ From this account only (RELEASE.md › 1.7): Moha's Hateem chat, where the `nusu
 - **What happened.** The painting came from Figma's `generate_image`, which takes text only, so the model never saw the library; the skill's own QA still called it a family match. Moha rejected it as not following the references. Beside the library it missed the fundamentals: an elevated, model-like view instead of a close, monumental crop whose base dissolves into mist; flat, evenly lit mid-blue instead of one warm light (gold planes against near-silhouette ultramarine); a crowd of heads instead of mist.
 - **Rule.** Paint only with a tool that takes the reference images: Imagegen with the references attached, or Weave through Figma once it is linked (app.weavy.ai › Settings › Profile). When none is available, say so and ask; never fall back to a text-only generator. QA puts the output beside its named references and fails it when the viewpoint, the light or the crowd differs, whatever the blue match says. The skill's Creation and refinement section and design system › Brand carry the rule.
 - **Tool facts.** Figma's `generate_image` cannot take references. With "transparent" in the prompt, one model returned semi-transparent PNGs: flatten onto white before any colour step.
+
+## Library scope and Booking Experience (5 December 2026)
+
+From this account only (RELEASE.md › 1.7): the DL sync chat, folded in at 3.10.0.
+
+- **Rule.** A Figma file is part of the DL only when it is listed in *Library files* (`02-library.md`, `library-dependencies.json`). A file outside the Design System folder (for example *Nusuk Masar - Design system DGA*) is not read, mapped or coded until the DL Advisor lists it.
+- **Rule.** 📅 Date & Time is a deprecated backup; dates, days and time slots come from 🪁 Booking Experience › 📅 Date & Time, under the same set names.
+
+## Booking flows (6 December 2026, 3.10.0)
+
+From this account only (RELEASE.md › 1.7): the DL Advisor's Patterns chat, folded in at 3.10.0.
+
+- **Rule (Proposed).** Every ticket and permit booking follows Hateem Flow (⠏ Patterns, from 🪁 Booking Experience › Hateem Flow): slot and party size, review and confirm (also when free), then a protected pass. Point to `patterns/index.json › proposed › hateem-flow`; never treat it as approved, and say so when a screen relies on it.
+- **Gap.** No template contract draws the review-and-confirm step with a price breakdown that can read zero (Q-D44). Until the DL Manager decides, build it from booking-details' parts, show the price on the Primary and in the breakdown, and label it Proposed.
+
+## Motion (6 December 2026, 3.10.0)
+
+- **Brand rules beat reference reels.** The reel's logo coins, extrusions and assembling marks would rotate, extrude or rebuild the Nusuk logo, which DESIGN.md forbids; they became an icon or the eight-point star, and the logo only fades in or is revealed by a mask. Check every borrowed motion against M7 and M8 before building it.
+- **The DL's weights are Light and Regular (DL-38).** A motion engine that bundled Medium for emphasis drifted from the DL; the fonts and every preset now use 300 and 400 only.
+- **"No music" means no melodic music.** The sound brand allows its own mnemonic, stings and vocal or textural beds once produced; films stay silent until then.
+- **RTL traps in scaled components.** A DL component scaled inside an RTL page is right-aligned by the browser before the scale applies (the Device drifted 200 px, the QR left its card): wrap it in an absolute, `dir="ltr"`, sized box.
+- **The design system page is an artifact type now.** It is published as files (`publish_files`, patch mode, `shared_live` public, its title), after `list_files`; the old whole-artifact publish no longer applies.

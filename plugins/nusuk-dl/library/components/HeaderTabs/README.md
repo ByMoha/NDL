@@ -4,7 +4,7 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 
 **Figma source:** [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2883) (Size SM, LR × Background On, Off), on `_Header Tabs` (Darkmode, Show Item 3–8) and `_Tab_Master_Status` (Status × Icon Off, On, Icon Only × Show Number × White × Updates), with Number Notification. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
-**24 November 2026 (Figma re-read):** Header Tabs now fills its container by default and every tab takes an equal share (`_Tab_Master_Status` is Fill in all four variants); `fill={false}` hugs the labels, as the Login Form does. The track is padded 4 all round (was 4 / 8). Tab, label, icon (20, Figma log: "updated icon size"), count and updates are unchanged.
+**5 December 2026 ([🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880), Size SM / LR × Background On / Off):** the set now runs on `_Header Tabs`: a Glass BG track (Glass Off, padding 4), tabs from `_Tab_Master_Status` (Text, with Icon, with Counter × Default, Gray, Ghost) 8 apart. Figma's sample hugs eight tabs; the code keeps your rule that the tabs fill the width in equal shares (`fill={false}` hugs, as Figma draws), now with the 8 gap. Background Off is `background={false}`.
 
 **18 November 2026 (Golf Carts review, GC-R11):** on a page the tabs span the full width and share it equally (two tabs 50/50), grey track and white pill: pass `fill`. Keep the track on white cards; `background={false}` is for tabs over the page background only.
 
@@ -14,7 +14,7 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 
 | Part | SM | LR | Token |
 |---|---|---|---|
-| Track | 38 high, padding 4, tabs 8 apart; fills its container | 48 high | `space-xxs`, `space-xs` |
+| Track | 38 high, padding 4 / 8, tabs 8 apart | 48 high | `space-xxs`, `space-xs` |
 | Track fill (2 outside the track) | Ivory; Darkmode Smoke | same | `surface-02-ivory`, `surface-05-smoke` |
 | Tab | 30 high, padding 8 / 20, 18 on the icon side | 40 high | `space-xs`, `space-md`, `radius-full` |
 | Label | Notes 1 Regular, 2 above the bottom | same | `text-heading` (Darkmode `text-inverse`) |
@@ -33,7 +33,7 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 | `background` | `boolean` | `false` = Background Off: no track |
 | `darkmode` | `boolean` | `_Header Tabs` Darkmode On, for imagery |
 | `light` | `boolean` | The glass toolbar tabs (GlassBG `field`, Dark On), not this set |
-| `fill` | `boolean` | Default `true` (24 Nov 2026): span the container, every tab an equal share. `false` hugs the labels |
+| `fill` | `boolean` | Span the container, every tab an equal share (two tabs 50/50). Use on a page (18 Nov 2026) |
 | `onChange` | `(index) => void` | Called when the person picks a tab |
 | `ariaLabel` | `string` | Names the tab list |
 | `dark` | `boolean` | Older name for `darkmode` |

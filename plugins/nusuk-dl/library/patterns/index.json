@@ -1,6 +1,6 @@
 {
  "$schema": "Nusuk DL pattern index v1",
- "updated": "2026-11-17",
+ "updated": "2026-12-06",
  "note": "A pattern is a CMS section (header + layout + items) and is what fills a space of a template contract. Full specs: the component card and DESIGN.md › M9P. `proposed` and `proposedTemplates` list what Figma proposes and the DL Manager has not approved: point to them, never treat them as approved.",
  "composition": [
   "Bands top-down, never inverted",
@@ -446,6 +446,21 @@
    "reuses": "CardsList / CardsSlider rows",
    "open": "No ordering rule for mixed types",
    "added": "2026-11-17"
+  },
+  {
+   "key": "hateem-flow",
+   "name": "Hateem Flow",
+   "status": "Proposed",
+   "figma": "https://www.figma.com/design/fIjmiUpwy5UE9KJ9aXfhrn/?node-id=70582-17312",
+   "source": "https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627",
+   "what": "The flow every ticket and permit booking follows (the DL Advisor, 6 December 2026): slot and party size, review and confirm (also when free), then a protected pass. Generalised from 🪁 Booking Experience's Hateem (Hijr Ismail) permit flow.",
+   "spaces": [
+    "flow sequence: 5 steps, required",
+    "overlays 0–2: the screenshot block on the pass, the priority-card explainer"
+   ],
+   "reuses": "Visit Details Master (DayList, TimeSlot), MemberCard, the pass and QR pattern; General Bottom Sheet for the overlays",
+   "open": "Q-D44: the review-and-confirm step (a price breakdown that can read zero) has no contract; TC23 (Golf Carts' package picker before the date) stays outside it",
+   "added": "2026-12-06"
   }
  ],
  "proposedTemplates": [

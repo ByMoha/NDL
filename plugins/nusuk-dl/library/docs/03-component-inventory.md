@@ -141,7 +141,9 @@ Not coded yet (MK8). Sizes and rules: DESIGN.md › M9 › Market.
 
 Section model, composition rules and metrics: *DESIGN.md › M9P Patterns and templates*.
 
-## Data display — 👩🏻‍💻 Avatar, ⭐️ Rating & CSAT, 📅 Date & Time
+## Data display — 👩🏻‍💻 Avatar, ⭐️ Rating & CSAT, 🪁 Booking Experience › 📅 Date & Time
+
+The date and time sets below are read from 🪁 Booking Experience › 📅 Date & Time (5 Dec 2026). The 📅 Date & Time file is a deprecated backup with the same set names; compared set by set on 5 Dec 2026, Day Picker, Availability Status, Year Picker, Month Picker Master, Information and the time-picker parts are unchanged, and Day Tab Selection, List of Dates, Time slot card, Time & Slots section, Pray Card and the date-picker sheets changed.
 
 | Set | Variants | Properties | Card |
 |---|---|---|---|
@@ -155,20 +157,21 @@ Section model, composition rules and metrics: *DESIGN.md › M9P Patterns and te
 | NPS Survey | 7 | Status [00–06] on NPS Survey Master: CSAT with the reasons list and comments (no 0–10 scale, F62) | CustomerFeedback `reasons` |
 | Product Review Card, Total Review Card | 2 | — (published) | ReviewCard, ReviewSummary (new 17 Nov 2026; F82) |
 | Customer Feedback Bottom Sheet | 1 | — (unpublished changes, F85) | CustomerFeedback `scale="stars"` (17 Nov 2026; F83) |
-| Day Tab Selection | 3 | Status [Available, Unavailable, Selected] | DayTab |
+| Day Tab Selection | 3 | Status [Available, Unavailable, Selected] on `_Day Master` (weekday, date, month line); no availability bar (5 Dec 2026) | DayTab |
+| List of Dates | 1 | Day tabs, month labels and the «التاريخ» tile (5 Dec 2026) | DayList |
 | Availability Status | 4 | Status [Almost Full, Available, Filling Up, Not Available] | DayPicker |
 | Date Picker | 3 | View [Calendar, Year, Month] | DayPicker in BottomSheet |
 | Months_Interaction | 3 | Months [Yesterday, Today, Tomorrow] | Figma only |
 | Month Picker Master | 3 | Status [Default, Selected, Disabled] | Figma only |
 | Day Picker | 4 | State [Unselected, Current Date, Selected Date, Disabled] · Indicator? · Moon? · 40 × 40, radius 14 (rebuilt in code 19 Nov 2026; checked 27 Nov) | DayPicker |
 | Year Picker | 2 | Selected | Figma only |
-| Time slot card | 3 | Selected [Default, Selected, Disabled] | TimeSlot |
+| Time slot card | 6 | Selected [Default, Selected, Disabled] · Large [On, Off] (Large new 5 Dec 2026) | TimeSlot `large` |
 | Time & Slots section | 4 | Active · Type [Normal, Skeleton, Gender Unavailable] | TimeSlot |
 | Time Picker | 2 | Type [Hours, Minutes] | Figma only |
-| Pray Card | 2 | Selected | PrayCard |
+| Pray Card | 3 | Status [Selected, Active, Disabled] (5 Dec 2026; was Selected On / Off) | PrayCard `status` |
 | Information | 4 | Status [Default, Good, Alert, Danger] | InfoTile |
 
-## Features — 💸 Payment, 🎥 Media, 💬 Chat UI, 🗺️ Map, 🏖️ Travel, 🎫 Widgets, Nusuk Companion
+## Features — 💸 Payment, 🎥 Media, 💬 Chat UI, 🗺️ Map, 🪁 Booking Experience (was 🏖️ Travel), 🎫 Widgets, Nusuk Companion
 
 | Set | Variants | Properties | Card |
 |---|---|---|---|
@@ -190,7 +193,7 @@ Section model, composition rules and metrics: *DESIGN.md › M9P Patterns and te
 | Pin Event | 2 | Type [Icon, Logo] | MapPin |
 | Select Location (screen, widget), Full Map | 3 | — | Figma only |
 | From To / Destination, From To / Duration | 5 | Status [Default, Active, Disabled] | FromTo, DateRange (17 Nov 2026) |
-| Flight Ticket | 4 | Selected [On, Off, Skeleton] · Version [Full, Mini] | FlightTicket (Full and Mini, rebuilt 17 Nov 2026); the chat lane's FlightTicketFull should move to it (AI9) |
+| Flight Ticket | 4 | Selected [On, Off, Skeleton] · Version [Full, Mini]; Selected is flat shade 6 (5 Dec 2026) | FlightTicket (Full and Mini, rebuilt 17 Nov 2026); the chat lane's FlightTicketFull should move to it (AI9) |
 | Hotel (was Hotel Offer) | 1 | — renamed 14 Nov 2026, night; not published, so libraries and the chat lane still say Hotel Offer (F43) | HotelCard (17 Nov 2026); the chat lane's HotelCard should move to it (AI9) |
 | Ribbon/On, Feature Box, Visa User Block, Place Details, Ticket Master Empty State, Seperator | 7 | Ribbon, FeatureBox and VisaUserBlock coded 17 Nov 2026 · New in 🏖️ Travel, 11 Nov 2026. Seperator has 2 variants since 12 Nov 2026 (`Selected` = Off, On: the selected ticket notch, `Surface/shade 4` with a `Surface/Longing` stroke) | Figma only |
 | Hotel Ticket | 3 | Selected [Off, Skeleton] · Version [Full, Mini] · removed from 🏖️ Travel by 11 Nov 2026 | FlightTicket pattern |
@@ -198,6 +201,7 @@ Section model, composition rules and metrics: *DESIGN.md › M9P Patterns and te
 | Step Card | 17 | Status [Current, Completed, Disabled, Action, Track, Tag, Req. Completed, Req. Progress, Expanded, Companions, List Users, In Progress, Exception Request, Cancellation, Failure, Cancelled] · image · removed from 🏖️ Travel by 11 Nov 2026 (FR7) | StepCard |
 | featured airport | 2 | Selected | FeaturedAirport (17 Nov 2026) |
 | Places & Events | 4 | Type [Package, Ticket, Simplify Hotels, Events] · removed from 🏖️ Travel by 11 Nov 2026 | MediaCard pattern |
+| Booking Slot, _Master Booking Slot, _Ticket Type, List of bookings, Ticket Master (and _Ticket Master), Ticket Info, Ticket Icon, Tickets, Tickets Summary, Payment Summary, Day and Time, Experience Intro, How to Reach, Location Embade, Description Master, User Group, QR Code, _Refresh CTA, Member Card | — | On 🪁 Booking Experience › 🏖️ Tickets and Reservation (read 5 Dec 2026; most new since 11 Nov, Ticket Master and its parts edited 1 Dec) | Figma only (not coded yet), except User Group (AvatarGroup), QR Code (QRCodeStatus) and Description Master (DetailsListItem) |
 | Description Master | 4 | Status · RTL | CollapsedSection |
 | Details List Item | 2 | Odd/Even · Show Icon? · Availability? · Show Value? | DetailsListItem |
 | QR Code Status | 6 | Status [Default, Used, Expired, Blurred, Cancelled, Error] | QRCodeStatus |
@@ -218,3 +222,34 @@ Section model, composition rules and metrics: *DESIGN.md › M9P Patterns and te
 | 🖼️ Visual Assets | 46 sets of images and illustrations |
 | ⚡️ Animation | 31 sets, 112 variants: loading, like, notification, Face ID, scan card and photo, Kaaba, prayer time, wallet, sun and sunset, timer, header effects, onboarding controller |
 | 📱 App Assets, 🕋 Hajj Theme, 🕋 Nusuk Brand, Nusuk Brand (slides) | App icon and mockups, the seasonal Hajj theme, brand basics and the brand deck |
+
+## Figma round (5 December 2026)
+
+Read from the library files changed since the 27 November release. Coded today unless the last column says Figma only.
+
+| File › set | Change | Card |
+|---|---|---|
+| 🃏 Cards › Option Cards | 14 types: new **Select** (ring, ID and link chips, approve and reject) | OptionCard `type="select"` |
+| 🃏 Cards › Request Cards | 13 types: one header row (service chip without background + status); new **Hateem** | RequestCard |
+| 🃏 Cards › Member Card / Default · / Selection | **Gray BG** (Ivory, no shadow); Selected=On is the Green tick | MemberCard `gray` |
+| 🃏 Cards › Manasek (3), Try Nusuk AI (6), Start Journey Animated (3) | Illustrated promo cards | Figma only |
+| 🃏 Cards › Cards List, Cards Slider, Quote Widget, Media Cards, Nusuk Cards, Hints Widget (1 Dec), Start Journey (2 Dec) | Republished together with the library; not re-read in this pass | — |
+| 📻 Switches › Checkbox, Checkbox Icon Master | The box is a circle (F141) | Checkbox |
+| 🧭 Navigation › Tab Bar | 22 Active values: new **Book Now** and **Selection**; Landing removed; Payment «متابعة الدفع» | TabBar |
+| 🧭 Navigation › Toolbar | LoggedIn account chip; Search cycles suggestions; Modal / Default without a chip | Toolbar |
+| 🧭 Navigation › Support Bottom Sheet | Re-read: the open FAQ row shows the chevron up; the code's CollapsedSection did not turn it (fixed for every CollapsedSection) | SupportSheet, CollapsedSection |
+| 🎹 Tabs › Header Tabs | Size × Background on `_Header Tabs`, tabs 8 apart (F143) | HeaderTabs |
+| ⭐️ Rating & CSAT › Customer Feedback Bottom Sheet | Comment first, then the five faces | CustomerFeedback `scale="sheet"` |
+| ⭐️ Rating & CSAT › Total Review Card | Plain Ivory avatars | ReviewSummary |
+| ⭐️ Rating & CSAT › NPS Survey (7) | Republished; not re-read in detail in this pass | CustomerFeedback |
+| 💸 Payment › Tickets Payment Details Master | Status × Discount | PaymentDetails `type="tickets"` |
+| ⬇️ Dropdown list › Dropdown item | Download selector adds play | DropdownItem |
+| ⬇️ Dropdown list › List Screen (4) | Default, Language, Nationality, Empty State screens | Figma only (compose: Toolbar + DropdownItem + TabBar) |
+| ⬆️ Modals & Sheets › Fullscreen Sheet With (X) / (<) | Toolbar + content + Tab Bar › Actions | FullscreenSheet (new) |
+| ⌨️ Inputs › File Uploader (8) | Re-read: matches the coded states | FileUploader |
+| ⌨️ Inputs › Multiple File Uploader (2), File Uploader Sheet | Attachments list with «إضافة مرفقات»; the photo source sheet | Figma only (compose) |
+| ‼️ Status Handlers › General Bottom Sheet (19) | Re-read: the copy and buttons match the coded templates; the deviations F76–F78 stand | StatusSheet |
+| 📻 Switches › Select Card | Re-read: no change | SelectCard |
+| 🔦 Tracker › Timeline Tracker | A day timeline of prayers with task cards | Figma only (new) |
+| 🎨 Icons | `credit-card` redrawn (22 × 18); `check-list` and `ticket-star` added | Icon |
+

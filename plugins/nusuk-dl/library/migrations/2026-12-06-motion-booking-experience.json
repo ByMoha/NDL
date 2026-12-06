@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-06-motion-booking-experience",
+ "date": "2026-12-06",
+ "designMd": "3.10.0",
+ "tokens": "3.12",
+ "figma": [
+  "https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627",
+  "https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/",
+  "https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/",
+  "https://www.figma.com/design/zhcTb4a0XbF3YeYF9XI6zw/?node-id=70408-108114",
+  "https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880",
+  "https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl/?node-id=76404-3106",
+  "https://www.figma.com/design/dDCL4mpAsg5Juht7XBAHEF/?node-id=72392-2124",
+  "https://www.figma.com/design/wLDgE56pPpJnaZ3eZOjHco/?node-id=76393-75643",
+  "https://www.figma.com/design/amc1XbBjs5YtztnLxoKvh6/?node-id=68640-6552"
+ ],
+ "breaking": true,
+ "breakingNotes": [
+  "RequestCard no longer draws `upcoming`",
+  "PrayCard gender icons are `man` and `woman` (were `muslim` and `hijab`)",
+  "DayTab no longer draws the availability bar (`availability` is kept; say it with `availabilityLabel`)"
+ ],
+ "added": {
+  "skills": {
+   "nusuk-motion": "Proposed (DL-48): catalogue of 119 motions, engine with 104 presets and 242 variants, 13 scene transitions, gallery, MP4 renderer, templates, examples, motion.css and references"
+  },
+  "components": [
+   "DayList",
+   "FullscreenSheet"
+  ],
+  "icons": [
+   "man",
+   "woman",
+   "ramadhan-01",
+   "check-list",
+   "ticket-star"
+  ]
+ },
+ "changed": {
+  "DayTab": "no availability bar; Available Ivory; Selected 1 Longing line; Unavailable white with an Ivory line, text 60%; month and icon props; today chip White XS unless selected",
+  "TimeSlot": "large (72) with label, range (to, toPeriod), icon and inline markers; crowd chip Gold MD",
+  "PrayCard": "40 pill with status active | selected | disabled; man and woman icons",
+  "FlightTicket": "Selected flat shade 6",
+  "OptionCard": "type select",
+  "RequestCard": "one header row; hateem; no upcoming",
+  "MemberCard": "gray; Selection On Primary Green tick",
+  "Checkbox": "a circle with a 1.5 line",
+  "TabBar": "book-now and selection; Payment «متابعة الدفع»",
+  "Toolbar": "account status chip; search suggestions cycle (held with Reduce Motion)",
+  "HeaderTabs": "8 between tabs",
+  "CustomerFeedback": "scale sheet",
+  "ReviewSummary": "plain Ivory avatars",
+  "PaymentDetails": "type tickets",
+  "DropdownItem": "Download selector adds play",
+  "CollapsedSection": "the chevron turns up when open",
+  "credit-card icon": "redrawn 22 x 18"
+ },
+ "library": {
+  "📅 Date & Time": "deprecated backup",
+  "🏖️ Travel": "renamed 🪁 Booking Experience (same file)"
+ },
+ "modules": {
+  "M8": "Motion points to nusuk-motion",
+  "M9": "the cards of both rounds",
+  "M12": "DL-48",
+  "10-known-issues": "F137–F147"
+ },
+ "process": {
+  "workspace": "moved to a new scratch folder (RELEASE.md names it)",
+  "design system page": "an artifact made from the Design System type: publish files in patch mode"
+ },
+ "skillsCount": 18,
+ "repository": "https://github.com/ByMoha/NDL"
+}

@@ -1,8 +1,8 @@
 # Nusuk Design Language · getting started
 
-The Nusuk DL reaches Claude as one plugin, `nusuk-dl` (DL-42, 17 November 2026). It carries seventeen skills and the whole DL library:
+The Nusuk DL reaches Claude as one plugin, `nusuk-dl` (DL-42, 17 November 2026). It carries eighteen skills and the whole DL library:
 
-- **Nusuk skills:** `nusuk-design-language` (this skill: `SKILL.md`, the full `DESIGN.md`, tokens, every component card, the 20 template contracts, the patterns, the Nusuk AI chat, the native token files and the coded components), `nusuk-dx`, `nusuk-ux`, `nusuk-content-writer`, `nusuk-voice-rules`, `nusuk-visual-system` (with its 18 reference paintings) and `nusuk-feature-handoff`.
+- **Nusuk skills:** `nusuk-design-language` (this skill: `SKILL.md`, the full `DESIGN.md`, tokens, every component card, the 20 template contracts, the patterns, the Nusuk AI chat, the native token files and the coded components), `nusuk-dx`, `nusuk-ux`, `nusuk-content-writer`, `nusuk-voice-rules`, `nusuk-visual-system` (with its 18 reference paintings), `nusuk-feature-handoff` and, since 6 December 2026, `nusuk-motion` (Proposed: feature intro films, grid reels, the app overview film's storyboard, the motion catalogue and in-app motion, rendered to MP4; DL-48).
 - **General method skills (MIT, credited in each folder):** `accessibility-audit`, `design-critique`, `ux-writing` and `humanizer`; and from Emil Kowalski `apple-design`, `mobile-native`, `break-ui` and `review-animations` (18 November 2026), `gestures` and `learn-taste` (27 November 2026). Where they and a Nusuk rule disagree, the Nusuk rule wins.
 - **Skills outside the plugin that set their own look** (frontend-design, impeccable, the taste-skill family, brand-guidelines) never set Nusuk tokens, type, colour or motion: `nusuk-design-language` §10 › Who wins.
 - **`library/`:** the full DL tree: one folder per component with its preview page, the coded package, patterns and templates, the chat lane, every migration, the iOS and Android files and the developer handoff.

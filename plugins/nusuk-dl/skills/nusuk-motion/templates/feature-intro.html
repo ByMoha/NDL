@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="gold-light">
+<head>
+<meta charset="utf-8">
+<title>EDIT: feature name · feature intro</title>
+<!-- Render: node <skill>/render/render.mjs this-file.html --format 9x16 (or 16x9, 1x1, 4x5) --poster 6 --sheet 16
+     Preview: node <skill>/render/render.mjs this-file.html --serve  → open the printed URL -->
+<link rel="stylesheet" href="/library/tokens.css">
+<link rel="stylesheet" href="/library/components/bundle.css">
+<script src="/library/vendor/react.production.min.js"></script>
+<script src="/library/vendor/react-dom.production.min.js"></script>
+<script src="/library/components/bundle.js"></script>
+<script src="/nm/engine/nm.js"></script>
+<style>html, body { margin: 0; background: #e5e5e6; } #nm { margin: 16px auto; }</style>
+</head>
+<body>
+<div id="nm"></div>
+<script>
+/* ── 1 · Brief (fill references/brief-template.md first; one line each here) ─────────────────────────────
+   Who:     EDIT the person, in their situation
+   Worry:   EDIT what they are afraid of or tired of
+   Answer:  EDIT what the feature does about it, in one sentence
+   Proof:   EDIT the one screen moment that shows it (a real DL component state)
+   Rules:   one idea per scene · IBM Plex Sans Arabic Light/Regular only · two accent colours at most · real DL components ·
+            MSA, Western digits, no «تم» · nothing celebratory on worship · no melodic music (sound brand) · cut where a phrase ends */
+const T = NM.tok, K = NM.kit;
+const COPY = {
+  kicker: 'نقدّم لكم',                 // BR01 · keep
+  name: 'اسم الخدمة',                  // EDIT the service name exactly as in Figma
+  who: ['لمن يحتاج', 'إلى هذه الخدمة'],  // EDIT two short lines: the person first (Leo: empathy)
+  step: 'اختر ما يناسبك',             // EDIT the action the device scene shows
+  proof: 'كل شيء في تطبيقك',          // EDIT the result line
+  end: 'من تطبيق نسك',                // EDIT the end-card line (optional)
+};
+// EDIT the screen: real DL components; tag the parts you animate with K.tag / K.two keys
+function screen(h, D) {
+  return h('div', { style: { display: 'flex', flexDirection: 'column', gap: '14px' } },
+    h(D.Toolbar, { type: 'inner', title: COPY.name, actions: [] }),
+    h('div', { style: { padding: '0 16px', display: 'flex', flexDirection: 'column', gap: '12px' } },
+      h(D.SectionTitle, { title: 'اختر', action: false }),
+      K.two('pick', D.SelectCard, { title: 'الخيار الأول', description: 'وصف قصير', status: 'active' }, { title: 'الخيار الأول', description: 'وصف قصير', status: 'selected' }),
+      h(D.SelectCard, { title: 'الخيار الثاني', description: 'وصف قصير', status: 'active' }),
+      K.two('cta', D.Button, { kind: 'primary', size: 'lr', full: true, state: 'disabled', children: 'متابعة' }, { kind: 'primary', size: 'lr', full: true, children: 'متابعة' })));
+}
+
+NM.film({
+  format: '9x16', fps: 30, bg: T.ivory,
+  scenes: [
+    // S1 · opener (BR01): one quiet phrase, then the name. 2–3 s.
+    { name: 'opener', dur: 2.6, bg: T.ink, transition: { type: 'blurScale', dur: 0.4 },
+      build(layer, tl) { NM.run('opener', NM.box(layer), { mode: 'rings', kicker: COPY.kicker, name: COPY.name, nameSize: 0.13, kickerSize: 0.06 }, tl, 0.15); } },
+    // S2 · who it is for (empathy before product): words from the right (NU09), then the second line resolves (TY06). 2.5–3 s.
+    { name: 'who', dur: 3.0, bg: T.ivory, transition: { type: 'blur', dur: 0.4 },
+      build(layer, tl) {
+        const a = K.title(layer, COPY.who[0], { size: 0.1, y: 0.45 }), b = K.title(layer, COPY.who[1], { size: 0.1, y: 0.55, weight: 400 });
+        NM.run('words', a, { mode: 'cascade', gap: 0.1, dur: 0.36 }, tl, 0.25); NM.run('blur', b, {}, tl, 0.85);
+      } },
+    // S3 · the action on the real screen: device rise (CA02), a state change (UI02), push in (CA03). 4–5 s.
+    { name: 'action', dur: 4.6, bg: T.ivory, transition: { type: 'cut', dur: 0 },
+      build(layer, tl) {
+        const cam = K.cam(layer), dev = K.device(cam, { scale: 1.62, y: 150, content: screen });
+        const t = K.title(cam, COPY.step, { size: 0.07, y: 0.075 });      // titles live in the camera box
+        NM.run('words', t, { mode: 'rise', gap: 0.08, dur: 0.3 }, tl, 0.1);
+        NM.run('device', dev, { mode: 'rise', dur: 0.7 }, tl, 0.15);
+        const f = K.focus(dev.q('pick'), layer);
+        NM.run('push', cam, { mode: 'push-pull', fx: f.fx, fy: f.fy, scale: 1.3, dur: 0.9, hold: 1.0 }, tl, 1.3);
+        K.toB(dev.q('pick'), tl, 2.2, 0.15);
+        K.toB(dev.q('cta'), tl, 3.6, 0.25);
+      } },
+    // S4 · the proof: what the person gets (a ticket NU06, a seal NU05, a status NU21…). 3–3.5 s.
+    { name: 'proof', dur: 3.2, bg: T.ivory, transition: { type: 'fade', dur: 0.4 },
+      build(layer, tl) {
+        const t = K.title(layer, COPY.proof, { size: 0.085, y: 0.2 });
+        NM.run('words', t, { mode: 'rise', gap: 0.1, dur: 0.32 }, tl, 0.2);
+        const box = NM.el('div', { style: { position: 'absolute', left: '8%', right: '8%', top: '33%', height: '30%' } }, layer);   // demos are landscape: keep the box wider than tall
+        K.demo('seal', 'seal-qr', 300)(box, tl.shift(0.4));            // EDIT: or a DL component in its final state
+      } },
+    // S5 · end card (BR02): the logo from the brand files, faded in, clear space kept. 2–2.6 s.
+    { name: 'end', dur: 2.6, bg: T.white,
+      build(layer, tl) { NM.run('endcard', NM.box(layer), { mode: 'hold', tone: 'ink', width: 460, line: COPY.end }, tl, 0.2); } },
+  ],
+});
+</script>
+</body>
+</html>

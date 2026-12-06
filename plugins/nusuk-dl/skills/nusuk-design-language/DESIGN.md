@@ -1,6 +1,6 @@
 # DESIGN.md — Nusuk Design Language
 
-Version 3.9.0 · 1 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.10.0 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -404,6 +404,8 @@ Dark=On is the Darkmode toolbar (over imagery) and, in code, dark themes. Highli
 
 Prototypes simulate native iOS transitions and keep these values for component interactions (M13 › Prototypes, DL-44).
 
+**Films and the motion catalogue (Proposed, 6 December 2026, DL-48).** Feature intro films, grid reels and the app overview film are made with the `nusuk-motion` skill: 119 catalogued motions (91 from a reference reel, 28 for Nusuk) with a verdict each, 104 presets, real DL components, an MP4 renderer. Films run 1.5–2× these tokens with shots of 1.5–3 s; no melodic music (the sound brand); nothing celebratory on worship; the logo only fades in or is revealed by a mask. Its in-app column lists the 21 motions that may ship, each at one of the tokens above; it adds no token.
+
 ### Icons
 
 Hugeicons (stroke, 24 grid) and Nusuk icons, by Figma name (94 in code). `icons-black` default, `icons-gray` inactive, `icons-illumination` accent. Mirror directional icons in RTL. No emoji as decoration.
@@ -418,12 +420,12 @@ Load when: choosing or configuring a component. Each component card in the desig
 
 - **Actions:** Button (CTA: Kind Primary/Secondary/Ghost × Size LR/MD/SM/XS × State × Icon × Fate; `onDark`; `tone="green"`). One Primary per screen.
 - **Inputs:** TextField (13 Figma types × Status × Filled since 24 Nov, with logo added; 14 in code with calendar; the label sits inside the field; radius 18, `Shadow/XS`; search and counter are capsules), Hint (5 types: Hint, Info, Warning, Error, Success), FileUploader, Chip, StatusChip (48), Switch, Checkbox, Radio, SelectCard, DropdownItem, LoginForm (Email, Mobile, OTP, Password × Default, Filled, Error, Setup; 24 Nov) with ResendTimer, and `ERROR_MESSAGES` (the 27 Figma error texts).
-- **Navigation:** Toolbar (24 types × Darkmode; Connected Shorts since 24 Nov), BottomNav (6 screens, `inner-pages` since 15 Nov), NavTab, Nudge, TabBar (12 action bars, plus Player, AI and Keyboard since 24 Nov; its home types render BottomNav since 17 Nov), HeaderTabs, CountBadge, Pagination, ProgressRing, CircularProgress (new 17 Nov), VerticalStepper, Steps, SectionHeader, SectionTitle, IconBlock, SearchBar, HomeItem, Glass (`kind`: control, field, bar, flat, card), GlassBG (the 12 Glass BG variants with layer switches, 17 Nov).
-- **Overlays:** BottomSheet (Top Action Grabber, Arrow, Static), DirectionSheet, SupportSheet (Default and SOS, 24 Nov), StatusSheet (Bottom Sheet's 7 statuses; 15 of the 19 General Bottom Sheet types as `template`, 17 Nov), ReasonSelection, CollapsedSection.
+- **Navigation:** Toolbar (24 types × Darkmode; Connected Shorts since 24 Nov), BottomNav (6 screens, `inner-pages` since 15 Nov), NavTab, Nudge, TabBar (12 action bars, plus Player, AI and Keyboard since 24 Nov and Book Now and Selection since 6 Dec; its home types render BottomNav since 17 Nov), HeaderTabs, CountBadge, Pagination, ProgressRing, CircularProgress (new 17 Nov), VerticalStepper, Steps, SectionHeader, SectionTitle, IconBlock, SearchBar, HomeItem, Glass (`kind`: control, field, bar, flat, card), GlassBG (the 12 Glass BG variants with layer switches, 17 Nov).
+- **Overlays:** BottomSheet (Top Action Grabber, Arrow, Static), DirectionSheet, SupportSheet (Default and SOS, 24 Nov), StatusSheet (Bottom Sheet's 7 statuses; 15 of the 19 General Bottom Sheet types as `template`, 17 Nov), ReasonSelection, CollapsedSection, FullscreenSheet (With (X) and With (<), 6 Dec).
 - **Feedback:** NoticeBar (CTA, Close, Description; `hug` for NoticeBar Location), Alert (`stacked` = System Update), EmptyState (Full Page, List), SectionError, AppNotification; live activities and Dynamic Island.
-- **Cards:** MemberCard, RequestCard (11 types; Figma has 12 since 11 Nov), OptionCard (13), MediaCard (Figma 24 types; coded with `layout`, `outOfStock`, `type: 'ad'` and `type: 'charity'` (Charity Card, 17 Nov); Museum not coded: F42; ADS must carry an ad label: F46), AddToCartCTA, PriceOptions, CategoryTile, ProductTile, FaceTile, PlaylistCard, HintWidget, NusukCard (Nusuk ID × 7, the small IDs, the mada card and the wallet prompt; 24 Nov), QuoteWidget (24 Nov).
-- **Data display:** Avatar, AvatarGroup, RatingBar (Rating Bar and Ratings Box, Mini, Standard; a 1–5 input), ReviewCard, ReviewSummary, FeedbackEmojis, DayPicker, DayTab, TimeSlot, PrayCard, InfoTile.
-- **Travel (17 Nov, from 🏖️ Travel › Travel):** FlightTicket (rebuilt: Full, Mini, Selected, Skeleton), Ribbon, FromTo, DateRange, FeaturedAirport, FeatureBox, VisaUserBlock, HotelCard.
+- **Cards:** MemberCard (Gray BG since 6 Dec), RequestCard (13 types in Figma since 5 Dec, one header row on every type), OptionCard (14 with Select, 6 Dec), MediaCard (Figma 24 types; coded with `layout`, `outOfStock`, `type: 'ad'` and `type: 'charity'` (Charity Card, 17 Nov); Museum not coded: F42; ADS must carry an ad label: F46), AddToCartCTA, PriceOptions, CategoryTile, ProductTile, FaceTile, PlaylistCard, HintWidget, NusukCard (Nusuk ID × 7, the small IDs, the mada card and the wallet prompt; 24 Nov), QuoteWidget (24 Nov).
+- **Data display:** Avatar, AvatarGroup, RatingBar (Rating Bar and Ratings Box, Mini, Standard; a 1–5 input), ReviewCard, ReviewSummary, FeedbackEmojis, DayPicker, DayTab, DayList (6 Dec), TimeSlot, PrayCard, InfoTile. Dates, days and time slots come from 🪁 Booking Experience › 📅 Date & Time since 6 December; the 📅 Date & Time file is a deprecated backup.
+- **Booking Experience (was 🏖️ Travel, the same file; 17 Nov and 6 Dec, 🪁 Booking Experience › 🏖️ Tickets and Reservation):** FlightTicket (rebuilt: Full, Mini, Selected, Skeleton; Selected flat shade 6 since 6 Dec), Ribbon, FromTo, DateRange, FeaturedAirport, FeatureBox, VisaUserBlock, HotelCard.
 - **Prototype chrome:** StatusBar (02:22 with the battery percentage), HomeIndicator and **Device**, the iPhone frame every coded prototype sits in (27 Nov, DL-45). Native apps draw none of them.
 - **Features:** PaymentDetails, SoundPlayer, ChatMessage, StepCard, QRCodeStatus, DetailsListItem, StartJourney, PrayerLiveActivity, MapPin.
 - **Market (🛍️ Market library, new 10 November):** 15 public sets and 5 private in Figma on 17 November (was 17 public: Breathing Effect left the file and Select Location became a set); not coded yet apart from the shared parts above (see Market below).
@@ -616,7 +618,7 @@ Figma: 🧭 Navigation › Nudges (Expand On 316 × 58, Off 279 × 58). One anno
 - Every Tab Bar floats: content scrolls under a progressive blur from the bottom up plus a light gradient, never a solid fill (GC-R9). When a screen ends with a section and no action bar, the section sits flush on the empty Tab Bar with no gap (GC-R7; Golf Carts booking 80451:41304: package box 443–836, Tab Bar 836–874). In an RTL row with a counter and a main button, the counter is on the right and the button on the left (GC-R14).
 - **Navigation bars have no solid fill (18 November 2026, Moha).** BottomNav, TabBar (bottom edge) and Toolbar (top edge) blur what scrolls under them progressively: a 4 px blur masked over most of the band and a 16 px blur on the outer half, strongest at the screen edge and fading to nothing toward the content, reaching 24 past the bar. The bar's own glass is unchanged. Native: a variable blur material behind the bar, never a tinted fill. **Reduce Transparency (27 November 2026):** with the setting on, or where the browser has no `backdrop-filter`, the blur layers become a fade to `surface-screen-bk`, so text never sits on a half-drawn blur (WCAG 1.4.3); iOS does the same for its materials when the setting is on.
 - **Payment Box (Figma 86074:14231, not coded yet, F114; GC-R17):** one piece, never two stacked cards. The code field (62 high, radius 18, a 38 glass pill «تطبيق») sits 12 above a white widget (radius 18, `Shadow/XS`): its top section has padding 26 / 18 / 48 (the 48 is safe space), gap 26 and the Header Effect turned 180° at the bottom, and overlaps the cards section by −26; the cards section has padding 26 / 18, gap 26, a header row (26 above, 18 below, a separator), Bank Cards (padding 8, gap 12, radius 18, a 1 inside line), a 30 glass pill to add a card, the terms, then the 44 pay button.
-- **Player, AI and Keyboard (24 November 2026, [🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296)):** Tab Bar has 20 Active values. `player` puts two 40 glass circles (next `arrow-right-02`, previous `arrow-left-02`) at the start and a glass group (play or pause, `go-backward-5-sec`, `1x-faster`) at the end; `ai` is the 💬 Chat UI AI Tab Bar in its Text state, a 56 glass field «اسأل نُسك AI..» with `mic-01` at the end; `keyboard` draws nothing above the home indicator, because the system keyboard is the bar. Landing Today and Figma's unnamed Active19 copy render the home bar; the set's new `Slot` property has no content yet. The chat's newer Status=Actions is not in the DL TabBar yet.
+- **Player, AI and Keyboard (24 November 2026, [🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296)):** Tab Bar has 20 Active values (22 since 6 December: **Book Now**, an Ink capsule with «ابتداء من» and the price and a white CTA «حجز موعد», and **Selection**, a `check-list` glass circle and four glass SM buttons; see the TabBar card). `player` puts two 40 glass circles (next `arrow-right-02`, previous `arrow-left-02`) at the start and a glass group (play or pause, `go-backward-5-sec`, `1x-faster`) at the end; `ai` is the 💬 Chat UI AI Tab Bar in its Text state, a 56 glass field «اسأل نُسك AI..» with `mic-01` at the end; `keyboard` draws nothing above the home indicator, because the system keyboard is the bar. Landing Today and Figma's unnamed Active19 copy render the home bar; the set's new `Slot` property has no content yet. The chat's newer Status=Actions is not in the DL TabBar yet.
 - Home indicator: use the system one. Keyboard and Screen Controller in Figma are not components to build.
 
 #### Other Navigation changes
@@ -646,9 +648,11 @@ Figma: 🧭 Navigation › Nudges (Expand On 316 × 58, Off 279 × 58). One anno
 - Compact (Horizontal): 140 wide, padding 12/18, avatar 56, centred text.
 - Disabled: fill `surface-03-pearl`, whole card 70%, CTA disabled.
 - Actionable: trailing `more-vertical` 24. Swiped: two 188 × 102 tiles behind the card (delete in destructive colours, favourite in Secondary).
-- Selection: trailing Secondary XS icon-only `tick-02`.
+- Selection: trailing Secondary XS icon-only `tick-02`; since 6 December, Selected is a Primary XS Green tick (the old swap, K1, is fixed in Figma). Gray BG (`gray`): Ivory with no shadow.
 
-#### RequestCard (11 types; Figma has 12 since 11 Nov)
+#### RequestCard (11 types; Figma has 13 since 5 Dec)
+
+**6 December 2026 ([🃏 Cards › Request Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281)):** every type opens with one header row: the service as a Default MD chip without a background at the start and the status chip at the end. The «upcoming» line and the service line are gone (breaking: `upcoming` is no longer drawn); new `hateem`. The rows below are as before.
 
 - Shell padding 26 top/bottom, 18 sides, gap 18. Types: hajj, umrah, umrah-package, rawdah, electric-cart, hair-cut, hhr, flight, hotel, ticket, marketplace; plus Empty State. SIM left Figma on 10 November: `sim` still renders in code for one release and is deprecated (SIM orders now use Shippment Tracker in 🛍️ Market).
 - Rows: upcoming header (`notes-2-light` + chip XS gold or default), past header (service + StatusChip), title block (Hajj), route pills (Umrah Package), two slots (label `notes-2-light` `text-subtle` with a 12 icon, value `headline-2-regular`, divider Pearl 36 high; Hotel uses a chevron), order line (Marketplace), footer (avatar 24 + text + entity logos) with the open button Primary XS icon-only, optional Alert notice.
@@ -674,7 +678,9 @@ Figma: [🃏 Cards › Quote Widget](https://www.figma.com/design/mg7egvNbr2ciMP
 
 Figma: [🃏 Cards › Hints Widget](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70306-7523). The examples use the Amethyst shade; Direction4 (`direction="logo"`) is Emerald with a white fade from 59% and a 44 logo (was 48). Figma: Direction3 and Direction4 are placeholder names and Direction3 duplicates Horizontal (known issue).
 
-#### OptionCard (13 types)
+#### OptionCard (14 types)
+
+**6 December 2026:** new type **Select**: a 16 ring at the start (filled Illumination with a tick when chosen), the description with an ID chip and a link chip, and approve (Green) and reject (Fate) XS buttons at the end.
 
 **18 November 2026 (Golf Carts review, GC-R15, F115):** rows are 18 all round, so a one-line row is 60 high and a row with a small action 66; title over description stays 78. An empty `title` or `description` renders nothing, and the card spans its container (the 359 cap is gone; screen sections run 386 on a 402 screen, GC-R6). This is not the STD-07 content-card padding (26/18).
 
@@ -804,7 +810,9 @@ Chips XS: 18 high, text 10, icon 12, padding 8 (6 on the icon side, since 15 Nov
 | Approved (new 14 Nov) | `approved` | success | مقبول | `document-validation` |
 | Installation | `installation` | success | جاهزة للتثبيت | `smart-phone-04` |
 
-#### Date & Time and QR Code Status (15 November 2026)
+#### Date & Time and QR Code Status (15 November 2026; 🪁 Booking Experience since 6 December 2026)
+
+**6 December 2026 (the DL sync chat, [🪁 Booking Experience › 📅 Date & Time](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11314)):** the sets moved to 🪁 Booking Experience under the same names, and 📅 Date & Time is kept only as a deprecated backup. Day Picker, Availability Status, the year and month pickers, Information and the time-picker parts are identical (DayPicker and InfoTile change their source only). What changed, as the cards say: **DayTab** has no availability bar (say it with `availabilityLabel`), Available is Ivory, Selected a 1 Longing line, Unavailable white with an Ivory line and its text at 60%, an optional `month` line, and the today chip is White XS unless the day is selected; **DayList** (new) is List of Dates, a scrolling row of DayTabs with month labels and the «التاريخ» tile; **TimeSlot** gains **Large** (72: the icon at the start, an optional label over the range, the markers and the crowd chip, now Chips Gold MD, at the end); **PrayCard** is a 40 pill with Active, Selected and Disabled and the `man` and `woman` icons. Booking Experience's ticket parts and the date and time picker sheets are not coded yet. The paragraphs below describe the earlier builds where the cards record a change.
 
 - **DayPicker (rebuilt 19 November 2026, [📅 Date & Time › Day Picker](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU/?node-id=74392-1944)):** 40 × 40 (the four Figma states measure 40 × 40, checked 27 November), radius 14. The moon mark at the top (`moon-02`), the day in Body 2 and the availability dot under it: available green, filling orange, almost full and full red, not available grey. Today is Ivory, the selected day Ink with white text.
 - **DayTab:** 80 × 78, radius 14, padding 12 / 8 / 8. Weekday `notes-2-regular` `text-subtle` over the date `headline-1-regular`; 14 corner icon (moon-01, or `unavailable`); availability bar 8 × 4 (green, orange, red, Smoke). Selected: `surface-shade-6`, 1.5 `surface-longing` line, `text-link`; Unavailable: Ivory, Pearl line, `text-note`. Today chip: Gold solid XS on the top edge.
@@ -815,7 +823,7 @@ Chips XS: 18 high, text 10, icon 12, padding 8 (6 on the icon side, since 15 Nov
 
 ### Icons, Avatar, Chip
 
-#### Travel (17 November 2026, from the design system comments)
+#### Travel (17 November 2026, from the design system comments; the file is 🪁 Booking Experience since 5 December)
 
 Read from [🏖️ Travel › Travel](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (node 70393:25450) at the DL Advisor's request.
 
@@ -887,7 +895,7 @@ Figma: 📻 Switches (`zhcTb4a0XbF3YeYF9XI6zw`), Status [Default, Selected, Disa
 | | SM | MD | LR | Colour |
 |---|---|---|---|---|
 | Switch track, knob | 32 × 16, 16 × 12 | 42 × 21, 24 × 18 | 54 × 27, 32 × 24 | Off `surface-04-mist`, on `surface-10-ink`, white knob; disabled Pearl track and Mist knob; error solid `alerts-surface-solid-error` |
-| Checkbox | 18 | 18 | 24, tick 18 | Empty: 1 px `surface-longing` line; ticked `surface-illumination` with a white `tick-02`; disabled Pearl (Ink tick at 50% when ticked); error 2 px `alerts-icons-error` line |
+| Checkbox | 18 | 18 | 24, tick 18 | A **circle** since 6 December (Checkbox Icon Master): 1.5 `surface-longing` line; ticked `surface-illumination` with a white `tick-02`; disabled Pearl (a black tick when it was ticked); error 1.5 `alerts-icons-error` line. ⬇️ Dropdown still shows the square until its library accepts the update (F141) |
 | Radio | 18 | 18 | 24, centre 13 | Off Mist, on `surface-illumination`; white rounded-square centre 10, radius 4, avatar shadow; disabled Pearl with an Ivory centre (Mist when chosen); error solid red |
 | Label, gap | 14, 8 | 16, 8 | 18, 8 | `text-content`; disabled `text-note`; error `alerts-text-error`. The gap is 8 at every size since 19 November (the DL Advisor's comments; was 12 at MD and LR); Checkbox and Radio align with the top of the label's first line |
 
@@ -1345,6 +1353,10 @@ Needed by the placement model (M9S, Appendix B) and not yet in the DL. Each star
 | **Pass sheet · multi-use state** (TC20) | the Active content plus "used N of M"; moves to Used, expired, cancelled at 0 | QRCodeStatus | Not mocked yet |
 
 Each Figma section repeats the chip picker's header and some of its accessibility lines (F102), and five loose frames sit on the Templates page (F103). Fix them before the review, so the reviewer reads each pattern's own text.
+
+### Proposed in Figma (6 December 2026): Hateem Flow
+
+[⠏ Patterns › Hateem Flow](https://www.figma.com/design/fIjmiUpwy5UE9KJ9aXfhrn/?node-id=70582-17312), drawn from 🪁 Booking Experience's Hateem (Hijr Ismail) permit flow ([72444:16627](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627)), is the flow every ticket and permit booking follows (the DL Advisor, 6 December 2026): slot and party size, review and confirm (also when the price is zero), then a protected pass, with two optional overlays: the screenshot block on the pass and the priority-card explainer. **Proposed:** listed in `patterns/index.json › proposed`, waiting for the DL Manager. Its steps use the existing contracts (date-slot or date-period, booking-details, pass-sheet, pass-viewer) except the review-and-confirm step, which has none yet (Q-D44). Golf Carts' package picker before the date (TC23) stays outside it.
 
 ### Measuring a template (M5)
 
@@ -1878,6 +1890,7 @@ Format: ID · date · ruling · consequence.
 - **DL-45** · 23 Nov 2026 (recorded 27 Nov) · Figma boards hold only DL instances, Proposed components and three wrappers (screen, navbar, Content): no plain frames, no loose groups, no device mockups. A screen is one vertical auto layout, 402 × 874, Last on top: the navbar (Toolbar and Header Effect, absolute at 0,0, locked, not clipped), then Content, then the Tab Bar. Coded prototypes draw the phone with the DL `Device` component (the 02:22 status bar with the battery percentage, the home indicator), never their own. Decided by the DL Advisor in the complaints-flow work; extends DL-44.
 - **DL-46** · recorded 27 Nov 2026 · The remembrance-counter feature and the concept are spelled **Thikr** in English, not Dhikr (plural **Athkar**; **Tasbih** is the counting act), and these documents follow it. Decided by the DL Advisor; the glossaries of `nusuk-ux`, `nusuk-content-writer` and `nusuk-dx` carry it.
 - **DL-47** · 1 Dec 2026 · The DL's short name is **NDL**: the GitHub repository (https://github.com/ByMoha/NDL, renamed 18 Nov), the claude.ai marketplace and the code (`window.NDL`, bundle namespace `NDL`). The old global stays only as a deprecated alias in `bundle.js` and `index.d.ts`, so pages built before 3.9.0 keep running, and goes at DESIGN.md 4.0. The plugin keeps its name, `nusuk-dl`. Decided by the DL Advisor.
+- **DL-48** · 6 Dec 2026 · Motion for films and in-app is one Proposed skill, `nusuk-motion`, in the plugin: a catalogue of every motion in the reference reel plus Nusuk's own (119, each with use, adapt or avoid), a frame-exact engine with 104 presets on DL tokens and real DL components, an offline MP4 renderer, templates and a flagship pack for the app overview film (route a in code, route b crafted by a studio). Its rules: person first (empathy, focus, impute), no melodic music, nothing celebratory on worship, tawaf counter-clockwise, the logo only faded or mask-revealed, Light and Regular only, Arabic by whole words. In-app motion stays on M8's tokens. Proposed until the DL team adopts it. Asked for by the DL Advisor (5 December 2026), who chose code-rendered films with a brief-and-storyboard pack for the flagship.
 - **DL-23** · 9 Nov 2026 · Code follows the C3 workaround everywhere: text and icons on a fill that inverts use a token that inverts. Token values themselves stay exact as Figma (DL-01), so C7 is still open.
 
 ### Trade-off Register

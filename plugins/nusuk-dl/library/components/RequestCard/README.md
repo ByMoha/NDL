@@ -4,7 +4,7 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 
 **Figma source:** 🃏 Cards › Request Cards (12 types) on `_Request Card Master` (Active, Empty State), with Request Card Status (46). Read 8 November 2026, re-read 17:20.
 
-**24 November 2026 (Figma re-read):** Request Cards has 12 types. New preset `message` (alias `wellness`): «موعد استجمامك», tag «الاستجمام» with the new `wellness` icon. Figma note: the type is named `Message` but draws a wellness booking.
+**5 December 2026 ([🃏 Cards › Request Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281), 13 types, re-read):** every card now opens with one header row: the service as a **Default MD chip without a background** (its icon, then its name: «العمرة», «الروضة», «عربات العمرة», «التحلل», «القطار», «الطيران», «الفنادق», «متحف %s», «سوق نٌسك», «باقات العمرة الاقتصادية» with `ticket-star`, «حجز باقة الحج 1448 هـ») at the start and the status chip at the end. The «upcoming» line (`upcoming`) and the separate service line are gone. New type **Hateem** («الصلاة في حجر إسماعيل», `sujood`). Umrah Package reads «من أبها إلى المدينة ومكة» with take-off and landing days; Hajj's company sample is «شركة نسك الحج»; Ticket's footer «%s تذكرة».
 
 **10 November 2026:** 11 types. `sim` left Figma and is deprecated.
 
@@ -12,9 +12,9 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'hajj' \| 'umrah' \| 'umrah-package' \| 'rawdah' \| 'electric-cart' \| 'hair-cut' \| 'hhr' \| 'flight' \| 'hotel' \| 'ticket' \| 'sim' \| 'marketplace'` | Loads the Figma content for that type |
-| `upcoming, tag, tagIcon` | `string` | Upcoming header with a gold or default chip |
-| `status, service` | `string` | Past header with StatusChip |
+| `type` | `'hajj' \| 'umrah' \| 'umrah-package' \| 'rawdah' \| 'hateem' \| 'electric-cart' \| 'hair-cut' \| 'hhr' \| 'flight' \| 'hotel' \| 'ticket' \| 'sim' \| 'marketplace'` | Loads the Figma content for that type |
+| `tag, tagIcon` | `string` | The service chip at the start of the header (Default MD, no background). `upcoming` is no longer drawn (5 Dec 2026) |
+| `status, service` | `string` | The status chip at the end of the header; `service` is used as the chip label when `tag` is not given |
 | `title, category, city` | `string` | Package title block (Hajj) |
 | `route` | `{ label, text, icons?, flag? }[]` | Umrah Package route pills |
 | `date, time` | `[label, value, icon?]` | Two slots, `headline-2-regular`; `range` swaps the divider for a chevron (Hotel) |
@@ -24,7 +24,8 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 | `empty` | `{ icon, label, action }` | Empty State variant |
 | `openLabel` | `string` |  |
 | `range` | `boolean` |  |
-| `tagState` | `'gold' \| 'default'` |  |
+| `tagState` | `string` | Chip state, default `default` |
+| `upcoming` | `string` | No longer drawn (5 Dec 2026); still accepted so older calls keep working |
 
 ## Use
 

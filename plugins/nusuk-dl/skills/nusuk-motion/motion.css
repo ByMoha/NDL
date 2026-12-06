@@ -1,0 +1,86 @@
+/* nusuk-motion · in-app motion for web prototypes (Proposed, DESIGN.md 3.10.0)
+   The M8 Motion tokens as CSS, plus the few in-app patterns the catalogue allows (its "In app" column).
+   100 ms press and toggle · 250 ms sheets, tabs, accordions, page dots · 400 ms page and hero.
+   Ease-out in, ease-in out, ease-in-out moves. No resting loops: attention cues play once, under 5 s;
+   only a wait indicator loops, and only while the wait lasts. Reduce Motion: movement becomes a short fade (M10).
+   Navigation and sheet presentation in prototypes simulate native iOS (M13, DL-44): the iOS values below.
+   Native apps use the platform equivalents in references/in-app.md, not this file. */
+:root {
+  --nm-press: 100ms;
+  --nm-ui: 250ms;
+  --nm-page: 400ms;
+  --nm-ease-out: cubic-bezier(0, 0, .2, 1);     /* arrivals */
+  --nm-ease-in: cubic-bezier(.4, 0, 1, 1);      /* exits */
+  --nm-ease-move: cubic-bezier(.4, 0, .2, 1);   /* moves */
+  --nm-ios-sheet: 500ms;                        /* prototypes simulate native iOS (M13, DL-44): sheets rise in 500 ms */
+  --nm-ios-ease: cubic-bezier(.32, .72, 0, 1);  /* the iOS curve M13 records */
+  --nm-rise: 8px;                               /* entrance travel */
+  --nm-side: -12px;                             /* from the reading side: LTR enters from the left */
+}
+[dir="rtl"] { --nm-side: 12px; }               /* RTL enters from the right */
+
+/* entrances and exits (TY01 onboarding hero only for text; UI13, UI09) */
+.nm-enter      { animation: nm-rise var(--nm-ui) var(--nm-ease-out) both; }
+.nm-enter-page { animation: nm-rise var(--nm-page) var(--nm-ease-out) both; }
+.nm-enter-side { animation: nm-side var(--nm-ui) var(--nm-ease-out) both; }
+.nm-fade-in    { animation: nm-fade var(--nm-ui) var(--nm-ease-out) both; }
+.nm-exit       { animation: nm-out var(--nm-press) var(--nm-ease-in) both; }
+/* a short list arriving: at most four children stagger (40 ms apart); the rest arrive with the fourth */
+.nm-stagger > *              { animation: nm-rise var(--nm-ui) var(--nm-ease-out) both; }
+.nm-stagger > :nth-child(2)  { animation-delay: 40ms; }
+.nm-stagger > :nth-child(3)  { animation-delay: 80ms; }
+.nm-stagger > :nth-child(n+4){ animation-delay: 120ms; }
+
+/* sheets: presenting one simulates iOS (M13, DL-44); what changes inside it is M8 (UI09, 250 ms). Expanding cards (UI05) */
+.nm-sheet-in  { animation: nm-sheet var(--nm-ios-sheet) var(--nm-ios-ease) both; }
+.nm-sheet-out { animation: nm-sheet-out var(--nm-ios-sheet) var(--nm-ios-ease) both; }
+.nm-expand    { transition: height var(--nm-ui) var(--nm-ease-move), opacity var(--nm-ui) var(--nm-ease-move); }
+
+/* press and selection (UI04, UI02, UI03): the state change is the feedback */
+.nm-press { transition: transform var(--nm-press) var(--nm-ease-out); }
+.nm-press:active { transform: scale(.97); }
+.nm-select { transition: background-color var(--nm-press) var(--nm-ease-out), color var(--nm-press) var(--nm-ease-out), border-color var(--nm-press) var(--nm-ease-out); }
+/* a button becoming available: one light sweep, then solid (once per state change, never a resting shimmer) */
+.nm-enabled { position: relative; overflow: hidden; }
+.nm-enabled::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%); transform: translateX(-100%); animation: nm-sweep var(--nm-ui) var(--nm-ease-move) 1 both; pointer-events: none; }
+[dir="rtl"] .nm-enabled::after { animation-name: nm-sweep-rtl; }
+
+/* a changed number (TY08 in app: 400 ms for a changed total) and a live value (DA06, never a red/green alarm) */
+.nm-tabular { font-variant-numeric: tabular-nums; }
+.nm-updated { animation: nm-tint 300ms var(--nm-ease-out) 1 both; }
+
+/* attention: once, under 5 s (the Nusuk AI shimmer, a highlight); add the class again only for a new reason */
+.nm-attention { animation: nm-pulse 800ms var(--nm-ease-move) 1 both; }
+
+/* waits: the only loops allowed, and only while the wait lasts (remove the class when it ends) */
+.nm-waiting-dots > * { display: inline-block; width: .45em; height: .45em; border-radius: 50%; background: currentColor; opacity: .3; animation: nm-dot 1.2s var(--nm-ease-move) infinite; }
+.nm-waiting-dots > :nth-child(2) { animation-delay: .15s; }
+.nm-waiting-dots > :nth-child(3) { animation-delay: .3s; }
+.nm-loading { animation: nm-breathe 1.6s var(--nm-ease-move) infinite; }
+
+/* worship screens: nothing celebratory; completions land as a calm fade (NU01, NU05, NU18) */
+.nm-complete { animation: nm-fade var(--nm-ui) var(--nm-ease-out) both; }
+
+@keyframes nm-rise     { from { opacity: 0; transform: translateY(var(--nm-rise)); } to { opacity: 1; transform: none; } }
+@keyframes nm-side     { from { opacity: 0; transform: translateX(var(--nm-side)); } to { opacity: 1; transform: none; } }
+@keyframes nm-fade     { from { opacity: 0; } to { opacity: 1; } }
+@keyframes nm-out      { from { opacity: 1; } to { opacity: 0; } }
+@keyframes nm-sheet    { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes nm-sheet-out{ from { transform: none; } to { transform: translateY(100%); } }
+@keyframes nm-sweep    { to { transform: translateX(100%); } }
+@keyframes nm-sweep-rtl{ from { transform: translateX(100%); } to { transform: translateX(-100%); } }
+@keyframes nm-tint     { from { background-color: rgba(217, 151, 38, .22); } to { background-color: transparent; } }
+@keyframes nm-pulse    { 0% { box-shadow: 0 0 0 0 rgba(217, 151, 38, .45); } 100% { box-shadow: 0 0 0 14px rgba(217, 151, 38, 0); } }
+@keyframes nm-dot      { 0%, 80%, 100% { opacity: .3; transform: none; } 40% { opacity: 1; transform: translateY(-2px); } }
+@keyframes nm-breathe  { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+
+/* Reduce Motion (M10): no travel, no parallax, no auto-advance; movement becomes a short fade, waits stay still */
+@media (prefers-reduced-motion: reduce) {
+  .nm-enter, .nm-enter-page, .nm-enter-side, .nm-stagger > *, .nm-sheet-in { animation: nm-fade var(--nm-ui) linear both !important; animation-delay: 0ms !important; }
+  .nm-sheet-out, .nm-exit { animation: nm-out var(--nm-press) linear both !important; }
+  .nm-press:active { transform: none; }
+  .nm-enabled::after, .nm-attention, .nm-updated { animation: none !important; }
+  .nm-waiting-dots > * { animation: none !important; opacity: .6; }
+  .nm-loading { animation: none !important; opacity: .7; }
+  .nm-expand { transition: none !important; }
+}

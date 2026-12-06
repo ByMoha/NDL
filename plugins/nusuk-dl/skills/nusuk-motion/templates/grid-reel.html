@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="gold-light">
+<head>
+<meta charset="utf-8">
+<title>EDIT: grid reel</title>
+<!-- Render: node <skill>/render/render.mjs this-file.html --format 16x9 --sheet 12
+     Layouts: '2x2' (four features), '2x3' or '3x2' (six), '3x3' (nine: the app overview). Cells cut on their own clocks. -->
+<link rel="stylesheet" href="/library/tokens.css">
+<link rel="stylesheet" href="/library/components/bundle.css">
+<script src="/library/vendor/react.production.min.js"></script>
+<script src="/library/vendor/react-dom.production.min.js"></script>
+<script src="/library/components/bundle.js"></script>
+<script src="/nm/engine/nm.js"></script>
+<style>html, body { margin: 0; background: #e5e5e6; } #nm { margin: 16px auto; }</style>
+</head>
+<body>
+<div id="nm"></div>
+<script>
+/* Rules for grids (GR01–GR03): one idea per cell scene · cells hold 2–3 s (slower than the reel's 0.4–1.4 s) ·
+   never all cells cut on the same frame (offsets) · the first cell reads from the top right · real DL components
+   or preset demos only · an outro end card closes the reel. */
+const T = NM.tok, K = NM.kit;
+const title = (text, bg, color, kicker) => ({ dur: 2.2, bg, build(layer, tl) {
+  layer = K.fit(layer);
+  const t = K.title(layer, text, { size: 0.13, color: color || T.ink, weight: 400, y: kicker ? 0.46 : 0.5 });
+  NM.run('words', t, { mode: 'rise', gap: 0.09, dur: 0.32 }, tl, 0.15);
+  if (kicker) { const k = K.title(layer, kicker, { size: 0.06, color: NM.rgba(color || T.ink, 0.6), y: 0.62 }); NM.run('blur', k, { dur: 0.5 }, tl, 0.6); }
+} });
+const demo = (name, variant, dur, bg) => ({ dur: dur || 2.6, bg: bg || T.white, build: K.demo(name, variant) });
+
+NM.grid({
+  format: '16x9', fps: 30, layout: '2x2', gutter: 0, duration: 12,       // EDIT layout and duration (10–16 s)
+  cells: [                                                               // EDIT: one service per cell, three scenes each
+    { bg: T.white, scenes: [title('الخدمة الأولى', T.white, T.ink, 'سطر قصير'), demo('chips', 'value'), demo('seal', 'seal')] },
+    { bg: T.ink, scenes: [title('الخدمة الثانية', T.ink, '#fff'), demo('route', 'cart', 3, '#eef0ee'), demo('ticket', 'rise', 2.6, T.screen)] },
+    { bg: T.white, offset: 0.9, scenes: [demo('prayerArc', 'arc'), demo('qibla', 'needle'), demo('dawn', 'dawn', 2.8, T.ink)] },
+    { bg: T.screen, offset: 0.45, scenes: [demo('prompt', 'type-send', 3.2, T.screen), demo('thinking', 'stream', 3.4, T.screen), demo('swoosh', 'sweep-ring', 2.2)] },
+  ],
+  outro: { dur: 2.4, bg: T.white, build(layer, tl) { NM.run('endcard', NM.box(layer), { mode: 'hold', tone: 'ink', width: 420, line: 'خدماتك في نسك' }, tl, 0.1); } },
+});
+</script>
+</body>
+</html>

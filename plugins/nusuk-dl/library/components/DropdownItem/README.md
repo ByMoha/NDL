@@ -4,6 +4,8 @@ One row in a selection list or sheet: icon, flag, avatar or text, with radio, to
 
 **Figma source:** ⬇️ Dropdown list › Dropdown item (Type × Selector), List Screen. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
+**5 December 2026 ([⬇️ Dropdown list › Dropdown item](https://www.figma.com/design/wLDgE56pPpJnaZ3eZOjHco/?node-id=76393-75643), 16 variants):** Selector Download now shows `play` next to `download-04` (24 each, 18 apart). The 26 November List Screen (Default, Language, Nationality, Empty State) is a screen built from these rows; compose it with a Toolbar (Modal / Search), DropdownItem rows and TabBar Actions.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -16,6 +18,7 @@ One row in a selection list or sheet: icon, flag, avatar or text, with radio, to
 | `iconName` | `string` | Type `icon`, 20 px; default `location-01` |
 | `src`, `initials` | `string` | Type `avatar`: Avatar SM (42) |
 | `downloadLabel` | `string` | Selector `download`: the button's name |
+| `onPlay, playLabel` | `fn, string` | Selector `download`: the play button (5 Dec 2026) |
 | `ariaLabel` | `string` | The selector is named by `title`; override it here |
 | `onChange` | `(checked) => void` | Radio: `true`; Checkbox and Toggle: the new value; Download: on press |
 | `flag` | `string` |  |

@@ -1,0 +1,2102 @@
+{
+ "version": "1.0.0",
+ "presets": [
+  {
+   "name": "words",
+   "family": "Kinetic type",
+   "entries": [
+    "TY01",
+    "TY02",
+    "NU09"
+   ],
+   "variants": [
+    "rise",
+    "drop",
+    "scale-in",
+    "settle",
+    "cascade",
+    "blur"
+   ],
+   "defaults": {
+    "mode": "rise",
+    "gap": 0.08,
+    "dur": 0.32,
+    "dist": 0.25,
+    "jitter": 0.22
+   }
+  },
+  {
+   "name": "type",
+   "family": "Kinetic type",
+   "entries": [
+    "TY03"
+   ],
+   "variants": [
+    "line-caret",
+    "block-caret",
+    "words",
+    "stream"
+   ],
+   "defaults": {
+    "cps": 30,
+    "caret": "line",
+    "color": "#d99726",
+    "blinks": 2
+   }
+  },
+  {
+   "name": "append",
+   "family": "Kinetic type",
+   "entries": [
+    "TY04"
+   ],
+   "variants": [
+    "append",
+    "prepend",
+    "replace"
+   ],
+   "defaults": {
+    "mode": "append",
+    "dur": 0.32
+   }
+  },
+  {
+   "name": "gap",
+   "family": "Kinetic type",
+   "entries": [
+    "TY05"
+   ],
+   "variants": [
+    "close",
+    "open"
+   ],
+   "defaults": {
+    "mode": "close",
+    "dur": 0.55,
+    "from": 0.9
+   }
+  },
+  {
+   "name": "blur",
+   "family": "Kinetic type",
+   "entries": [
+    "TY06"
+   ],
+   "variants": [
+    "in",
+    "out",
+    "in-scale"
+   ],
+   "defaults": {
+    "mode": "in",
+    "dur": 0.7,
+    "amount": 0.35
+   }
+  },
+  {
+   "name": "highlight",
+   "family": "Kinetic type",
+   "entries": [
+    "TY07"
+   ],
+   "variants": [
+    "marker",
+    "pill",
+    "underline"
+   ],
+   "defaults": {
+    "mode": "marker",
+    "color": "#f5b13d",
+    "word": -1,
+    "dur": 0.45
+   }
+  },
+  {
+   "name": "count",
+   "family": "Kinetic type",
+   "entries": [
+    "TY08"
+   ],
+   "variants": [
+    "up",
+    "down",
+    "tick",
+    "replay"
+   ],
+   "defaults": {
+    "mode": "up",
+    "from": 0,
+    "to": 100,
+    "dur": 1.2,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": ""
+   }
+  },
+  {
+   "name": "lines",
+   "family": "Kinetic type",
+   "entries": [
+    "TY10"
+   ],
+   "variants": [
+    "slide-up",
+    "from-side",
+    "mask"
+   ],
+   "defaults": {
+    "mode": "slide-up",
+    "gap": 0.2,
+    "dur": 0.4
+   }
+  },
+  {
+   "name": "roll",
+   "family": "Kinetic type",
+   "entries": [
+    "TY11"
+   ],
+   "variants": [
+    "up",
+    "down",
+    "icons"
+   ],
+   "defaults": {
+    "mode": "up",
+    "step": 0.4,
+    "hold": 0.45
+   }
+  },
+  {
+   "name": "inlineMedia",
+   "family": "Kinetic type",
+   "entries": [
+    "TY12"
+   ],
+   "variants": [
+    "thumb",
+    "strip",
+    "icon"
+   ],
+   "defaults": {
+    "mode": "thumb",
+    "after": 0,
+    "dur": 0.35
+   }
+  },
+  {
+   "name": "weight",
+   "family": "Kinetic type",
+   "entries": [
+    "TY13"
+   ],
+   "variants": [
+    "light-regular",
+    "colour"
+   ],
+   "defaults": {
+    "mode": "light-regular",
+    "beats": 3,
+    "beat": 0.35
+   }
+  },
+  {
+   "name": "sweep",
+   "family": "Kinetic type",
+   "entries": [
+    "TY14"
+   ],
+   "variants": [
+    "ltr",
+    "rtl"
+   ],
+   "defaults": {
+    "dir": "auto",
+    "dur": 1.5,
+    "base": "#070808",
+    "light": "#eab355"
+   }
+  },
+  {
+   "name": "giant",
+   "family": "Kinetic type",
+   "entries": [
+    "TY15"
+   ],
+   "variants": [
+    "push-in",
+    "push-out",
+    "blur-arrive"
+   ],
+   "defaults": {
+    "mode": "push-in",
+    "dur": 1.8
+   }
+  },
+  {
+   "name": "connector",
+   "family": "Kinetic type",
+   "entries": [
+    "TY16",
+    "TR07"
+   ],
+   "variants": [
+    "arrow",
+    "crosshair"
+   ],
+   "defaults": {
+    "mode": "arrow",
+    "dur": 0.5,
+    "color": "#d99726"
+   }
+  },
+  {
+   "name": "swap",
+   "family": "Nusuk additions",
+   "entries": [
+    "NU10"
+   ],
+   "variants": [
+    "ar-en",
+    "en-ar"
+   ],
+   "defaults": {
+    "dur": 0.45,
+    "hold": 0.9
+   }
+  },
+  {
+   "name": "calligraphy",
+   "family": "Nusuk additions",
+   "entries": [
+    "NU08"
+   ],
+   "variants": [
+    "stroke-fill",
+    "stroke"
+   ],
+   "defaults": {
+    "mode": "stroke-fill",
+    "dur": 1.6,
+    "color": "#070808",
+    "weight": 400
+   }
+  },
+  {
+   "name": "dropdown",
+   "family": "UI choreography",
+   "entries": [
+    "UI01"
+   ],
+   "variants": [
+    "open",
+    "walk",
+    "choose"
+   ],
+   "defaults": {
+    "mode": "choose",
+    "choose": 2,
+    "open": 0.25,
+    "step": 0.3
+   }
+  },
+  {
+   "name": "chips",
+   "family": "UI choreography",
+   "entries": [
+    "UI02"
+   ],
+   "variants": [
+    "single",
+    "value"
+   ],
+   "defaults": {
+    "pick": 2,
+    "dur": 0.15
+   }
+  },
+  {
+   "name": "enable",
+   "family": "UI choreography",
+   "entries": [
+    "UI03"
+   ],
+   "variants": [
+    "sweep-fill",
+    "fill"
+   ],
+   "defaults": {
+    "mode": "sweep-fill",
+    "sweep": 0.4,
+    "fill": 0.15,
+    "color": "#070808"
+   }
+  },
+  {
+   "name": "press",
+   "family": "UI choreography",
+   "entries": [
+    "UI04"
+   ],
+   "variants": [
+    "press",
+    "press-zoom"
+   ],
+   "defaults": {
+    "mode": "press",
+    "dur": 0.2
+   }
+  },
+  {
+   "name": "expand",
+   "family": "UI choreography",
+   "entries": [
+    "UI05"
+   ],
+   "variants": [
+    "grow",
+    "grow-shift"
+   ],
+   "defaults": {
+    "mode": "grow",
+    "dur": 0.5,
+    "to": null
+   }
+  },
+  {
+   "name": "tabs",
+   "family": "UI choreography",
+   "entries": [
+    "UI06"
+   ],
+   "variants": [
+    "underline",
+    "pill"
+   ],
+   "defaults": {
+    "mode": "underline",
+    "to": 2,
+    "dur": 0.35
+   }
+  },
+  {
+   "name": "stepper",
+   "family": "UI choreography",
+   "entries": [
+    "UI07"
+   ],
+   "variants": [
+    "weighted",
+    "add",
+    "remove"
+   ],
+   "defaults": {
+    "mode": "weighted",
+    "dur": 0.3,
+    "gap": 0.04
+   }
+  },
+  {
+   "name": "prompt",
+   "family": "UI choreography",
+   "entries": [
+    "UI08"
+   ],
+   "variants": [
+    "type",
+    "type-send",
+    "type-send-zoom"
+   ],
+   "defaults": {
+    "mode": "type-send",
+    "text": "أريد موعدًا لزيارة الروضة"
+   }
+  },
+  {
+   "name": "sheet",
+   "family": "UI choreography",
+   "entries": [
+    "UI09"
+   ],
+   "variants": [
+    "swap",
+    "grow",
+    "shrink"
+   ],
+   "defaults": {
+    "mode": "swap",
+    "dur": 0.35
+   }
+  },
+  {
+   "name": "stream",
+   "family": "UI choreography",
+   "entries": [
+    "UI10",
+    "UI12"
+   ],
+   "variants": [
+    "fade",
+    "blur",
+    "slide",
+    "stack"
+   ],
+   "defaults": {
+    "mode": "fade",
+    "gap": 0.15,
+    "dur": 0.25
+   }
+  },
+  {
+   "name": "nowline",
+   "family": "UI choreography",
+   "entries": [
+    "UI11"
+   ],
+   "variants": [
+    "scroll",
+    "pullback"
+   ],
+   "defaults": {
+    "mode": "scroll",
+    "dur": 0.6
+   }
+  },
+  {
+   "name": "lift",
+   "family": "UI choreography",
+   "entries": [
+    "UI13"
+   ],
+   "variants": [
+    "lift",
+    "lift-highlight"
+   ],
+   "defaults": {
+    "mode": "lift",
+    "dur": 0.3
+   }
+  },
+  {
+   "name": "checklist",
+   "family": "UI choreography",
+   "entries": [
+    "UI14"
+   ],
+   "variants": [
+    "on",
+    "on-off"
+   ],
+   "defaults": {
+    "mode": "on",
+    "gap": 0.12,
+    "dur": 0.15
+   }
+  },
+  {
+   "name": "skeleton",
+   "family": "UI choreography",
+   "entries": [
+    "UI15"
+   ],
+   "variants": [
+    "fade",
+    "wipe"
+   ],
+   "defaults": {
+    "mode": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "name": "focus",
+   "family": "UI choreography",
+   "entries": [
+    "UI16",
+    "CA08"
+   ],
+   "variants": [
+    "label",
+    "control",
+    "to-back"
+   ],
+   "defaults": {
+    "mode": "label",
+    "dur": 0.45,
+    "blur": 10
+   }
+  },
+  {
+   "name": "thinking",
+   "family": "UI choreography",
+   "entries": [
+    "UI17"
+   ],
+   "variants": [
+    "dots",
+    "stream",
+    "cards"
+   ],
+   "defaults": {
+    "mode": "dots",
+    "wait": 1.2
+   }
+  },
+  {
+   "name": "tree",
+   "family": "UI choreography",
+   "entries": [
+    "UI18"
+   ],
+   "variants": [
+    "tree",
+    "fan"
+   ],
+   "defaults": {
+    "mode": "tree",
+    "each": 0.3,
+    "gap": 0.12
+   }
+  },
+  {
+   "name": "tile",
+   "family": "UI choreography",
+   "entries": [
+    "UI19"
+   ],
+   "variants": [
+    "press",
+    "press-drop"
+   ],
+   "defaults": {
+    "mode": "press",
+    "dur": 0.2
+   }
+  },
+  {
+   "name": "line",
+   "family": "Data",
+   "entries": [
+    "DA01"
+   ],
+   "variants": [
+    "head",
+    "plain",
+    "sparkle"
+   ],
+   "defaults": {
+    "mode": "head",
+    "dur": 1.8,
+    "width": 3,
+    "glow": "#d99726",
+    "sparkles": 5
+   }
+  },
+  {
+   "name": "companion",
+   "family": "Data",
+   "entries": [
+    "DA02"
+   ],
+   "variants": [
+    "below",
+    "above"
+   ],
+   "defaults": {
+    "mode": "below",
+    "dur": 1.8,
+    "gap": 0.08,
+    "lag": 0.15,
+    "dash": "#97999b"
+   }
+  },
+  {
+   "name": "route",
+   "family": "Data",
+   "entries": [
+    "NU13"
+   ],
+   "variants": [
+    "walk",
+    "cart"
+   ],
+   "defaults": {
+    "mode": "walk",
+    "dur": 2.2,
+    "km": 1.2,
+    "min": 15
+   }
+  },
+  {
+   "name": "bars",
+   "family": "Data",
+   "entries": [
+    "DA03"
+   ],
+   "variants": [
+    "vertical",
+    "horizontal",
+    "centre"
+   ],
+   "defaults": {
+    "mode": "vertical",
+    "gap": 0.06,
+    "dur": 0.4
+   }
+  },
+  {
+   "name": "stair",
+   "family": "Data",
+   "entries": [
+    "DA08",
+    "TR08"
+   ],
+   "variants": [
+    "up",
+    "down"
+   ],
+   "defaults": {
+    "mode": "up",
+    "n": 8,
+    "gap": 0.04,
+    "dur": 0.3,
+    "hold": 0.08,
+    "colors": [
+     "#eab355",
+     "#3b8c87",
+     "#16125f",
+     "#c97b84",
+     "#47874a",
+     "#9c7bc9",
+     "#c1624c",
+     "#b8aa96"
+    ]
+   }
+  },
+  {
+   "name": "tooltip",
+   "family": "Data",
+   "entries": [
+    "DA05"
+   ],
+   "variants": [
+    "pop",
+    "count"
+   ],
+   "defaults": {
+    "mode": "pop",
+    "dur": 0.2,
+    "base": "translate(-50%,-100%)"
+   }
+  },
+  {
+   "name": "live",
+   "family": "Data",
+   "entries": [
+    "DA06"
+   ],
+   "variants": [
+    "update",
+    "flash"
+   ],
+   "defaults": {
+    "mode": "update",
+    "dur": 0.3,
+    "tint": "#d99726"
+   }
+  },
+  {
+   "name": "pins",
+   "family": "Data",
+   "entries": [
+    "DA07"
+   ],
+   "variants": [
+    "pins",
+    "avatars"
+   ],
+   "defaults": {
+    "gap": 0.08,
+    "dur": 0.32
+   }
+  },
+  {
+   "name": "device",
+   "family": "Camera and device",
+   "entries": [
+    "CA01",
+    "CA02"
+   ],
+   "variants": [
+    "swoop",
+    "tilt",
+    "blur",
+    "rise",
+    "rise-tilt"
+   ],
+   "defaults": {
+    "mode": "swoop",
+    "dur": 0.65,
+    "drift": 6,
+    "until": 0
+   }
+  },
+  {
+   "name": "push",
+   "family": "Camera and device",
+   "entries": [
+    "CA03"
+   ],
+   "variants": [
+    "push",
+    "pull",
+    "push-pull"
+   ],
+   "defaults": {
+    "mode": "push",
+    "scale": 1.8,
+    "dur": 1.2,
+    "hold": 0.6
+   }
+  },
+  {
+   "name": "pan",
+   "family": "Camera and device",
+   "entries": [
+    "CA04"
+   ],
+   "variants": [
+    "horizontal",
+    "vertical"
+   ],
+   "defaults": {
+    "mode": "horizontal",
+    "dur": 1.6
+   }
+  },
+  {
+   "name": "whip",
+   "family": "Camera and device",
+   "entries": [
+    "CA05"
+   ],
+   "variants": [
+    "left",
+    "right",
+    "up"
+   ],
+   "defaults": {
+    "mode": "left",
+    "dur": 0.22
+   }
+  },
+  {
+   "name": "flythrough",
+   "family": "Camera and device",
+   "entries": [
+    "CA06"
+   ],
+   "variants": [
+    "line",
+    "card"
+   ],
+   "defaults": {
+    "mode": "line",
+    "dur": 2.6
+   }
+  },
+  {
+   "name": "parallax",
+   "family": "Camera and device",
+   "entries": [
+    "CA07"
+   ],
+   "variants": [
+    "two-layers",
+    "fanned",
+    "soft-shapes"
+   ],
+   "defaults": {
+    "dur": 4,
+    "speeds": [
+     4,
+     8,
+     14
+    ]
+   }
+  },
+  {
+   "name": "zoomTo",
+   "family": "Camera and device",
+   "entries": [
+    "CA09"
+   ],
+   "variants": [
+    "to-row",
+    "to-card"
+   ],
+   "defaults": {
+    "dur": 0.8,
+    "fill": 0.92
+   }
+  },
+  {
+   "name": "turntable",
+   "family": "Camera and device",
+   "entries": [
+    "CA10",
+    "NU22"
+   ],
+   "variants": [
+    "rotate",
+    "rock"
+   ],
+   "defaults": {
+    "mode": "rock",
+    "dur": 6,
+    "rock": 28
+   }
+  },
+  {
+   "name": "medallion",
+   "family": "Objects",
+   "entries": [
+    "OB01"
+   ],
+   "variants": [
+    "flip-in",
+    "roll",
+    "edge-spin"
+   ],
+   "defaults": {
+    "mode": "flip-in",
+    "dur": 0.7
+   }
+  },
+  {
+   "name": "slabs",
+   "family": "Objects",
+   "entries": [
+    "OB03"
+   ],
+   "variants": [
+    "diagonal",
+    "vertical"
+   ],
+   "defaults": {
+    "mode": "diagonal",
+    "dur": 6,
+    "speed": 0.12
+   }
+  },
+  {
+   "name": "cards3d",
+   "family": "Objects",
+   "entries": [
+    "OB04"
+   ],
+   "variants": [
+    "vertical",
+    "fan"
+   ],
+   "defaults": {
+    "mode": "vertical",
+    "step": 0.4,
+    "hold": 0.5
+   }
+  },
+  {
+   "name": "extrude",
+   "family": "Objects",
+   "entries": [
+    "OB05"
+   ],
+   "variants": [
+    "fly-by"
+   ],
+   "defaults": {
+    "dur": 1.6,
+    "depth": 14
+   }
+  },
+  {
+   "name": "popout",
+   "family": "Objects",
+   "entries": [
+    "OB06"
+   ],
+   "variants": [
+    "pop-out",
+    "drop-in"
+   ],
+   "defaults": {
+    "mode": "pop-out",
+    "dur": 0.5
+   }
+  },
+  {
+   "name": "slats",
+   "family": "Objects",
+   "entries": [
+    "OB07"
+   ],
+   "variants": [
+    "vertical",
+    "horizontal"
+   ],
+   "defaults": {
+    "mode": "vertical",
+    "dur": 2.4
+   }
+  },
+  {
+   "name": "sparkle",
+   "family": "Light",
+   "entries": [
+    "LP01"
+   ],
+   "variants": [
+    "few",
+    "trail"
+   ],
+   "defaults": {
+    "mode": "few",
+    "n": 4,
+    "each": 0.5,
+    "gap": 0.16,
+    "color": "#d99726"
+   }
+  },
+  {
+   "name": "shaft",
+   "family": "Light",
+   "entries": [
+    "LP02"
+   ],
+   "variants": [
+    "shaft",
+    "pedestal"
+   ],
+   "defaults": {
+    "mode": "shaft",
+    "dur": 0.3
+   }
+  },
+  {
+   "name": "comet",
+   "family": "Light",
+   "entries": [
+    "LP03"
+   ],
+   "variants": [
+    "diagonal",
+    "arc"
+   ],
+   "defaults": {
+    "mode": "diagonal",
+    "dur": 0.45,
+    "color": "#fff4dc"
+   }
+  },
+  {
+   "name": "orbs",
+   "family": "Light",
+   "entries": [
+    "LP04"
+   ],
+   "variants": [
+    "two-orbs",
+    "one-orb"
+   ],
+   "defaults": {
+    "mode": "two-orbs",
+    "dur": 6,
+    "colors": [
+     "#eab355",
+     "#3b8c87"
+    ]
+   }
+  },
+  {
+   "name": "pulse",
+   "family": "Light",
+   "entries": [
+    "LP05"
+   ],
+   "variants": [
+    "once",
+    "twice"
+   ],
+   "defaults": {
+    "mode": "once",
+    "dur": 0.8,
+    "color": "#d99726"
+   }
+  },
+  {
+   "name": "rings",
+   "family": "Light",
+   "entries": [
+    "LP06"
+   ],
+   "variants": [
+    "ripple",
+    "still"
+   ],
+   "defaults": {
+    "mode": "ripple",
+    "n": 3,
+    "every": 0.6,
+    "dur": 1.6,
+    "color": "#3b8c87"
+   }
+  },
+  {
+   "name": "orbit",
+   "family": "Light",
+   "entries": [
+    "LP07"
+   ],
+   "variants": [
+    "flat",
+    "tilted"
+   ],
+   "defaults": {
+    "mode": "tilted",
+    "dur": 5,
+    "dots": 3
+   }
+  },
+  {
+   "name": "swoosh",
+   "family": "Light",
+   "entries": [
+    "LP08"
+   ],
+   "variants": [
+    "sweep",
+    "sweep-ring"
+   ],
+   "defaults": {
+    "mode": "sweep",
+    "dur": 0.5,
+    "color": "#9c7bc9"
+   }
+  },
+  {
+   "name": "bubbles",
+   "family": "Light",
+   "entries": [
+    "LP09"
+   ],
+   "variants": [
+    "dense",
+    "sparse"
+   ],
+   "defaults": {
+    "mode": "sparse",
+    "dur": 4
+   }
+  },
+  {
+   "name": "skyline",
+   "family": "Light",
+   "entries": [
+    "LP10"
+   ],
+   "variants": [
+    "rise",
+    "push-through"
+   ],
+   "defaults": {
+    "mode": "rise",
+    "gap": 0.06,
+    "dur": 0.4
+   }
+  },
+  {
+   "name": "balls",
+   "family": "Light",
+   "entries": [
+    "LP11"
+   ],
+   "variants": [
+    "bounce",
+    "merge",
+    "rails",
+    "half-sun"
+   ],
+   "defaults": {
+    "mode": "merge"
+   }
+  },
+  {
+   "name": "dots",
+   "family": "Light",
+   "entries": [
+    "LP12"
+   ],
+   "variants": [
+    "rows",
+    "random"
+   ],
+   "defaults": {
+    "mode": "rows",
+    "step": 0.15,
+    "fill": 0.6
+   }
+  },
+  {
+   "name": "cut",
+   "family": "Transitions",
+   "entries": [
+    "TR01"
+   ],
+   "variants": [
+    "phrase"
+   ],
+   "defaults": {
+    "hold": 0.35
+   }
+  },
+  {
+   "name": "flood",
+   "family": "Transitions",
+   "entries": [
+    "TR02"
+   ],
+   "variants": [
+    "one-orb",
+    "two-orbs"
+   ],
+   "defaults": {
+    "mode": "one-orb",
+    "dur": 0.9
+   }
+  },
+  {
+   "name": "morph",
+   "family": "Transitions",
+   "entries": [
+    "TR03"
+   ],
+   "variants": [
+    "button-orb",
+    "icon-orb"
+   ],
+   "defaults": {
+    "dur": 0.4,
+    "travel": 0.6,
+    "color": "#9c7bc9"
+   }
+  },
+  {
+   "name": "glyph",
+   "family": "Transitions",
+   "entries": [
+    "TR04"
+   ],
+   "variants": [
+    "glyph-dot",
+    "dot-glyph"
+   ],
+   "defaults": {
+    "mode": "glyph-dot",
+    "dur": 0.3,
+    "n": 60,
+    "color": "#070808"
+   }
+  },
+  {
+   "name": "match",
+   "family": "Transitions",
+   "entries": [
+    "TR05"
+   ],
+   "variants": [
+    "object",
+    "colour"
+   ],
+   "defaults": {
+    "mode": "object"
+   }
+  },
+  {
+   "name": "blurx",
+   "family": "Transitions",
+   "entries": [
+    "TR06"
+   ],
+   "variants": [
+    "blur",
+    "blur-scale"
+   ],
+   "defaults": {
+    "mode": "blur",
+    "dur": 0.4
+   }
+  },
+  {
+   "name": "shrinkAway",
+   "family": "Transitions",
+   "entries": [
+    "TR09"
+   ],
+   "variants": [
+    "to-centre",
+    "to-point"
+   ],
+   "defaults": {
+    "mode": "to-centre",
+    "dur": 0.5
+   }
+  },
+  {
+   "name": "opener",
+   "family": "Brand",
+   "entries": [
+    "BR01"
+   ],
+   "variants": [
+    "rings",
+    "orbs"
+   ],
+   "defaults": {
+    "mode": "rings",
+    "kicker": "نقدّم لكم",
+    "name": "عربات العمرة"
+   }
+  },
+  {
+   "name": "endcard",
+   "family": "Brand",
+   "entries": [
+    "BR02"
+   ],
+   "variants": [
+    "hold",
+    "reveal",
+    "frame"
+   ],
+   "defaults": {
+    "mode": "hold",
+    "tone": "ink",
+    "dur": 0.5,
+    "line": ""
+   }
+  },
+  {
+   "name": "hud",
+   "family": "Brand",
+   "entries": [
+    "BR03"
+   ],
+   "variants": [
+    "brackets",
+    "marks"
+   ],
+   "defaults": {
+    "mode": "brackets",
+    "dur": 0.3,
+    "color": "#d99726",
+    "pad": 14
+   }
+  },
+  {
+   "name": "inserts",
+   "family": "Brand",
+   "entries": [
+    "BR04"
+   ],
+   "variants": [
+    "macro"
+   ],
+   "defaults": {
+    "cut": 0.28
+   }
+  },
+  {
+   "name": "widgets",
+   "family": "Brand",
+   "entries": [
+    "BR05"
+   ],
+   "variants": [
+    "widgets"
+   ],
+   "defaults": {
+    "gap": 0.08,
+    "dur": 0.35
+   }
+  },
+  {
+   "name": "gridReel",
+   "family": "Grids",
+   "entries": [
+    "GR01",
+    "GR02",
+    "GR03"
+   ],
+   "variants": [
+    "2x2",
+    "2x2-hairline",
+    "3x3",
+    "2x3",
+    "3x2"
+   ],
+   "defaults": {
+    "dur": 3
+   }
+  },
+  {
+   "name": "frames",
+   "family": "Grids",
+   "entries": [
+    "GR04"
+   ],
+   "variants": [
+    "16x9",
+    "9x16",
+    "1x1",
+    "4x5"
+   ],
+   "defaults": {
+    "dur": 0.6
+   }
+  },
+  {
+   "name": "tawaf",
+   "family": "Nusuk",
+   "entries": [
+    "NU01"
+   ],
+   "variants": [
+    "counter",
+    "labels"
+   ],
+   "defaults": {
+    "mode": "counter",
+    "lap": 0.6,
+    "gap": 0.05,
+    "color": "#d99726"
+   }
+  },
+  {
+   "name": "saee",
+   "family": "Nusuk",
+   "entries": [
+    "NU02"
+   ],
+   "variants": [
+    "seven-passes",
+    "single-pass"
+   ],
+   "defaults": {
+    "mode": "seven-passes",
+    "pass": 1.2
+   }
+  },
+  {
+   "name": "prayerArc",
+   "family": "Nusuk",
+   "entries": [
+    "NU03"
+   ],
+   "variants": [
+    "arc",
+    "line"
+   ],
+   "defaults": {
+    "mode": "arc",
+    "dur": 0.9,
+    "from": 4,
+    "to": 21,
+    "now": 14.5,
+    "prayers": [
+     [
+      "الفجر",
+      5.2
+     ],
+     [
+      "الظهر",
+      12.13
+     ],
+     [
+      "العصر",
+      15.4
+     ],
+     [
+      "المغرب",
+      17.77
+     ],
+     [
+      "العشاء",
+      19.1
+     ]
+    ]
+   }
+  },
+  {
+   "name": "qibla",
+   "family": "Nusuk",
+   "entries": [
+    "NU04"
+   ],
+   "variants": [
+    "needle",
+    "arrow"
+   ],
+   "defaults": {
+    "mode": "needle",
+    "dur": 0.7,
+    "bearing": 247
+   }
+  },
+  {
+   "name": "seal",
+   "family": "Nusuk",
+   "entries": [
+    "NU05"
+   ],
+   "variants": [
+    "seal",
+    "seal-qr"
+   ],
+   "defaults": {
+    "mode": "seal",
+    "color": "#47874a"
+   }
+  },
+  {
+   "name": "ticket",
+   "family": "Nusuk",
+   "entries": [
+    "NU06"
+   ],
+   "variants": [
+    "rise",
+    "rise-perforation"
+   ],
+   "defaults": {
+    "mode": "rise",
+    "dur": 0.5
+   }
+  },
+  {
+   "name": "bloom",
+   "family": "Nusuk",
+   "entries": [
+    "NU07"
+   ],
+   "variants": [
+    "from-centre",
+    "from-corner"
+   ],
+   "defaults": {
+    "mode": "from-centre",
+    "dur": 1.5
+   }
+  },
+  {
+   "name": "arch",
+   "family": "Nusuk",
+   "entries": [
+    "NU11"
+   ],
+   "variants": [
+    "open",
+    "close"
+   ],
+   "defaults": {
+    "mode": "open",
+    "dur": 0.7
+   }
+  },
+  {
+   "name": "girih",
+   "family": "Nusuk",
+   "entries": [
+    "NU12"
+   ],
+   "variants": [
+    "assemble",
+    "dissolve"
+   ],
+   "defaults": {
+    "mode": "assemble",
+    "gap": 0.06,
+    "dur": 0.4,
+    "size": 0.18,
+    "color": "#d99726",
+    "inner": 0,
+    "outer": 0
+   }
+  },
+  {
+   "name": "gather",
+   "family": "Nusuk",
+   "entries": [
+    "NU14"
+   ],
+   "variants": [
+    "gather",
+    "scatter"
+   ],
+   "defaults": {
+    "mode": "gather",
+    "dur": 0.9,
+    "gap": 0.06
+   }
+  },
+  {
+   "name": "crowd",
+   "family": "Nusuk",
+   "entries": [
+    "NU15"
+   ],
+   "variants": [
+    "grid",
+    "map"
+   ],
+   "defaults": {
+    "dur": 0.6,
+    "levels": [
+     "#47874a",
+     "#eab355",
+     "#c1624c"
+    ]
+   }
+  },
+  {
+   "name": "rail",
+   "family": "Nusuk",
+   "entries": [
+    "NU16"
+   ],
+   "variants": [
+    "horizontal",
+    "vertical"
+   ],
+   "defaults": {
+    "mode": "horizontal",
+    "step": 0.3,
+    "gap": 0.15,
+    "color": "#d99726"
+   }
+  },
+  {
+   "name": "dawn",
+   "family": "Nusuk",
+   "entries": [
+    "NU17"
+   ],
+   "variants": [
+    "dawn",
+    "dusk"
+   ],
+   "defaults": {
+    "mode": "dawn",
+    "dur": 3.5
+   }
+  },
+  {
+   "name": "beads",
+   "family": "Nusuk",
+   "entries": [
+    "NU18"
+   ],
+   "variants": [
+    "ripple"
+   ],
+   "defaults": {
+    "every": 0.45,
+    "n": 5,
+    "color": "#3b8c87"
+   }
+  },
+  {
+   "name": "hold",
+   "family": "Nusuk",
+   "entries": [
+    "NU19"
+   ],
+   "variants": [
+    "ring",
+    "bar"
+   ],
+   "defaults": {
+    "mode": "ring",
+    "total": 600,
+    "left": 312,
+    "run": 3
+   }
+  },
+  {
+   "name": "gauge",
+   "family": "Nusuk",
+   "entries": [
+    "NU20"
+   ],
+   "variants": [
+    "gauge",
+    "bar"
+   ],
+   "defaults": {
+    "mode": "gauge",
+    "dur": 0.6,
+    "level": 0.78
+   }
+  },
+  {
+   "name": "gate",
+   "family": "Nusuk",
+   "entries": [
+    "NU21"
+   ],
+   "variants": [
+    "flip",
+    "fade"
+   ],
+   "defaults": {
+    "mode": "flip",
+    "dur": 0.4
+   }
+  },
+  {
+   "name": "converge",
+   "family": "Nusuk",
+   "entries": [
+    "NU23"
+   ],
+   "variants": [
+    "inward",
+    "outward"
+   ],
+   "defaults": {
+    "mode": "inward",
+    "n": 5,
+    "dur": 2.4,
+    "color": "#eab355"
+   }
+  },
+  {
+   "name": "water",
+   "family": "Nusuk",
+   "entries": [
+    "NU24"
+   ],
+   "variants": [
+    "ripple"
+   ],
+   "defaults": {
+    "n": 3,
+    "every": 0.6,
+    "dur": 1.2
+   }
+  },
+  {
+   "name": "hilal",
+   "family": "Nusuk",
+   "entries": [
+    "NU25"
+   ],
+   "variants": [
+    "wax",
+    "sighting"
+   ],
+   "defaults": {
+    "mode": "wax",
+    "dur": 1.6
+   }
+  },
+  {
+   "name": "queue",
+   "family": "Nusuk",
+   "entries": [
+    "NU26"
+   ],
+   "variants": [
+    "advance",
+    "your-turn"
+   ],
+   "defaults": {
+    "mode": "advance",
+    "step": 0.5
+   }
+  },
+  {
+   "name": "miqat",
+   "family": "Nusuk",
+   "entries": [
+    "NU27"
+   ],
+   "variants": [
+    "approach",
+    "cross"
+   ],
+   "defaults": {
+    "mode": "cross",
+    "dur": 2
+   }
+  }
+ ],
+ "transitions": [
+  "cut",
+  "fade",
+  "blur",
+  "shrink",
+  "whip",
+  "push",
+  "blurScale",
+  "shrinkPoint",
+  "whipDir",
+  "stair",
+  "arch",
+  "bloom",
+  "flood"
+ ],
+ "byEntry": {
+  "TY01": [
+   "words"
+  ],
+  "TY02": [
+   "words"
+  ],
+  "NU09": [
+   "words"
+  ],
+  "TY03": [
+   "type"
+  ],
+  "TY04": [
+   "append"
+  ],
+  "TY05": [
+   "gap"
+  ],
+  "TY06": [
+   "blur"
+  ],
+  "TY07": [
+   "highlight"
+  ],
+  "TY08": [
+   "count"
+  ],
+  "TY10": [
+   "lines"
+  ],
+  "TY11": [
+   "roll"
+  ],
+  "TY12": [
+   "inlineMedia"
+  ],
+  "TY13": [
+   "weight"
+  ],
+  "TY14": [
+   "sweep"
+  ],
+  "TY15": [
+   "giant"
+  ],
+  "TY16": [
+   "connector"
+  ],
+  "TR07": [
+   "connector"
+  ],
+  "NU10": [
+   "swap"
+  ],
+  "NU08": [
+   "calligraphy"
+  ],
+  "UI01": [
+   "dropdown"
+  ],
+  "UI02": [
+   "chips"
+  ],
+  "UI03": [
+   "enable"
+  ],
+  "UI04": [
+   "press"
+  ],
+  "UI05": [
+   "expand"
+  ],
+  "UI06": [
+   "tabs"
+  ],
+  "UI07": [
+   "stepper"
+  ],
+  "UI08": [
+   "prompt"
+  ],
+  "UI09": [
+   "sheet"
+  ],
+  "UI10": [
+   "stream"
+  ],
+  "UI12": [
+   "stream"
+  ],
+  "UI11": [
+   "nowline"
+  ],
+  "UI13": [
+   "lift"
+  ],
+  "UI14": [
+   "checklist"
+  ],
+  "UI15": [
+   "skeleton"
+  ],
+  "UI16": [
+   "focus"
+  ],
+  "CA08": [
+   "focus"
+  ],
+  "UI17": [
+   "thinking"
+  ],
+  "UI18": [
+   "tree"
+  ],
+  "UI19": [
+   "tile"
+  ],
+  "DA01": [
+   "line"
+  ],
+  "DA02": [
+   "companion"
+  ],
+  "NU13": [
+   "route"
+  ],
+  "DA03": [
+   "bars"
+  ],
+  "DA08": [
+   "stair"
+  ],
+  "TR08": [
+   "stair"
+  ],
+  "DA05": [
+   "tooltip"
+  ],
+  "DA06": [
+   "live"
+  ],
+  "DA07": [
+   "pins"
+  ],
+  "CA01": [
+   "device"
+  ],
+  "CA02": [
+   "device"
+  ],
+  "CA03": [
+   "push"
+  ],
+  "CA04": [
+   "pan"
+  ],
+  "CA05": [
+   "whip"
+  ],
+  "CA06": [
+   "flythrough"
+  ],
+  "CA07": [
+   "parallax"
+  ],
+  "CA09": [
+   "zoomTo"
+  ],
+  "CA10": [
+   "turntable"
+  ],
+  "NU22": [
+   "turntable"
+  ],
+  "OB01": [
+   "medallion"
+  ],
+  "OB03": [
+   "slabs"
+  ],
+  "OB04": [
+   "cards3d"
+  ],
+  "OB05": [
+   "extrude"
+  ],
+  "OB06": [
+   "popout"
+  ],
+  "OB07": [
+   "slats"
+  ],
+  "LP01": [
+   "sparkle"
+  ],
+  "LP02": [
+   "shaft"
+  ],
+  "LP03": [
+   "comet"
+  ],
+  "LP04": [
+   "orbs"
+  ],
+  "LP05": [
+   "pulse"
+  ],
+  "LP06": [
+   "rings"
+  ],
+  "LP07": [
+   "orbit"
+  ],
+  "LP08": [
+   "swoosh"
+  ],
+  "LP09": [
+   "bubbles"
+  ],
+  "LP10": [
+   "skyline"
+  ],
+  "LP11": [
+   "balls"
+  ],
+  "LP12": [
+   "dots"
+  ],
+  "TR01": [
+   "cut"
+  ],
+  "TR02": [
+   "flood"
+  ],
+  "TR03": [
+   "morph"
+  ],
+  "TR04": [
+   "glyph"
+  ],
+  "TR05": [
+   "match"
+  ],
+  "TR06": [
+   "blurx"
+  ],
+  "TR09": [
+   "shrinkAway"
+  ],
+  "BR01": [
+   "opener"
+  ],
+  "BR02": [
+   "endcard"
+  ],
+  "BR03": [
+   "hud"
+  ],
+  "BR04": [
+   "inserts"
+  ],
+  "BR05": [
+   "widgets"
+  ],
+  "GR01": [
+   "gridReel"
+  ],
+  "GR02": [
+   "gridReel"
+  ],
+  "GR03": [
+   "gridReel"
+  ],
+  "GR04": [
+   "frames"
+  ],
+  "NU01": [
+   "tawaf"
+  ],
+  "NU02": [
+   "saee"
+  ],
+  "NU03": [
+   "prayerArc"
+  ],
+  "NU04": [
+   "qibla"
+  ],
+  "NU05": [
+   "seal"
+  ],
+  "NU06": [
+   "ticket"
+  ],
+  "NU07": [
+   "bloom"
+  ],
+  "NU11": [
+   "arch"
+  ],
+  "NU12": [
+   "girih"
+  ],
+  "NU14": [
+   "gather"
+  ],
+  "NU15": [
+   "crowd"
+  ],
+  "NU16": [
+   "rail"
+  ],
+  "NU17": [
+   "dawn"
+  ],
+  "NU18": [
+   "beads"
+  ],
+  "NU19": [
+   "hold"
+  ],
+  "NU20": [
+   "gauge"
+  ],
+  "NU21": [
+   "gate"
+  ],
+  "NU23": [
+   "converge"
+  ],
+  "NU24": [
+   "water"
+  ],
+  "NU25": [
+   "hilal"
+  ],
+  "NU26": [
+   "queue"
+  ],
+  "NU27": [
+   "miqat"
+  ]
+ }
+}
