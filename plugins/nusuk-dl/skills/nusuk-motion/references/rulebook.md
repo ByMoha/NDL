@@ -53,7 +53,7 @@ Measured from the 2:50 screen recording (5 December 2026; `catalogue.md` has eve
 - **Formats:** 16:9 (1920 × 1080), 9:16 (1080 × 1920), 1:1 (1080 × 1080), 4:5 (1080 × 1350). Keep text inside the 90 % title-safe area. In 9:16, keep key text between 12 % and 78 % of the height: social platforms put their own buttons on the right and at the bottom.
 - **Type:** IBM Plex Sans Arabic only, Light 300 for display, Regular 400 for 20 px-equivalent and below (DL-38: no Medium, no SemiBold). Sizes from the short side of the frame (`K.title` sizes are fractions of it): titles 0.07–0.13, captions 0.024–0.034 of the height.
 - **Colour:** ink `#070808`, ivory `#f5f5f5` or white, plus at most two accents per film from the DL palette (illumination gold, sacred teal, dome-of-prophet green, desert rose, sunset lilac, deep blue). Status colours mean status only.
-- **Device:** the DL `Device` (402 × 874 screen) at 1.4–1.7× in 9:16; titles live inside the camera box so pushes never slide the device under them.
+- **Device:** the DL `Device` (402 × 874 screen) at 1.4–1.7× in 9:16; titles live inside the camera box so pushes never slide the device under them. Its status bar stays at **02:22** with the battery percentage (DL-45): never pass a `time` (Apple's 9:41 is not the DL's).
 
 ## 6 · Transitions
 

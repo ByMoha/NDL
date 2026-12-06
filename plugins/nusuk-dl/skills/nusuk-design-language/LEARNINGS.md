@@ -339,4 +339,5 @@ From this account only (RELEASE.md › 1.7): the DL Advisor's Patterns chat, fol
 - **The DL's weights are Light and Regular (DL-38).** A motion engine that bundled Medium for emphasis drifted from the DL; the fonts and every preset now use 300 and 400 only.
 - **"No music" means no melodic music.** The sound brand allows its own mnemonic, stings and vocal or textural beds once produced; films stay silent until then.
 - **RTL traps in scaled components.** A DL component scaled inside an RTL page is right-aligned by the browser before the scale applies (the Device drifted 200 px, the QR left its card): wrap it in an absolute, `dir="ltr"`, sized box.
+- **Prototype chrome stays the DL's in films too.** The film kit passed Apple's 9:41 to the DL `Device`; the DL's prototype time is 02:22 with the battery percentage (DL-45), so the kit no longer passes a time.
 - **The design system page is an artifact type now.** It is published as files (`publish_files`, patch mode, `shared_live` public, its title), after `list_files`; the old whole-artifact publish no longer applies.

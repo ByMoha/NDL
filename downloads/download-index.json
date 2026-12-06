@@ -1,9 +1,9 @@
 {
  "release": "2026-12-06",
- "built": "2026-12-06T03:48+03:00",
+ "built": "2026-12-06T10:27+03:00",
  "designMd": "DESIGN.md 3.10.0",
  "tokens": "3.12",
- "plugin": "2026.12.60348",
+ "plugin": "2026.12.61027",
  "checked": 364,
  "files": [
   {
@@ -28,14 +28,14 @@
   },
   {
    "file": "nusuk-dl-developer-handoff.zip",
-   "bytes": 1261284,
-   "sha256": "ca2937233233360b41790d0bf4cfcdfea141274c71ae17b2042bde90fdad8970",
+   "bytes": 1261474,
+   "sha256": "622e1248a6fa8974ff57de18dcd0d0629b061b51d02ef9146a81478de04f8b92",
    "files": 360
   },
   {
    "file": "nusuk-dl.plugin",
-   "bytes": 25522064,
-   "sha256": "29aeb963c9a2bde943e7aecc6b95766dc49ac6a2ecfdc6f4cc5486eae8fdab15",
+   "bytes": 25522538,
+   "sha256": "b07568633d35ed47f19f908a790031cc4921913ff425559296d88d8322fd2cbb",
    "files": 607
   },
   {

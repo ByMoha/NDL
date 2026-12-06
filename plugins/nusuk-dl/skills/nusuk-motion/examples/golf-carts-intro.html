@@ -28,7 +28,7 @@ const SLOTS = ['9:00', '9:30', '10:00', '10:30'];
 // the booking screen at a given state: { day, slot, people, cta } (the same tree in S3 and S4 so the cut matches)
 function bookingScreen(h, D, st) {
   return h('div', { style: { display: 'flex', flexDirection: 'column', gap: '14px', paddingBottom: '24px' } },
-    h(D.Toolbar, { type: 'inner', title: 'عربات العمرة', actions: [] }),
+    h(D.Toolbar, { type: 'back', title: 'عربات العمرة' }),
     h('div', { style: { padding: '0 16px', display: 'flex', flexDirection: 'column', gap: '14px' } },
       h(D.SectionTitle, { title: 'اختر اليوم', action: false }),
       h('div', { style: { display: 'flex', gap: '8px' } }, DAYS.map((d, i) => i === 1

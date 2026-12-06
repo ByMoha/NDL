@@ -35,7 +35,7 @@ const COPY = {
 // EDIT the screen: real DL components; tag the parts you animate with K.tag / K.two keys
 function screen(h, D) {
   return h('div', { style: { display: 'flex', flexDirection: 'column', gap: '14px' } },
-    h(D.Toolbar, { type: 'inner', title: COPY.name, actions: [] }),
+    h(D.Toolbar, { type: 'back', title: COPY.name }),
     h('div', { style: { padding: '0 16px', display: 'flex', flexDirection: 'column', gap: '12px' } },
       h(D.SectionTitle, { title: 'اختر', action: false }),
       K.two('pick', D.SelectCard, { title: 'الخيار الأول', description: 'وصف قصير', status: 'active' }, { title: 'الخيار الأول', description: 'وصف قصير', status: 'selected' }),

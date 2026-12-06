@@ -16,7 +16,7 @@
     const wrap = NM.el('div', { class: 'nm-device', style: { position: 'absolute', left: '50%', top: '50%', width: px(W), height: px(H), marginLeft: px(-W / 2 + (o.x || 0)), marginTop: px(-H / 2 + (o.y || 0)), transformOrigin: '50% 50%' } }, parent);
     // absolute and left-to-right so an RTL page cannot right-align the scaled box inside the wrapper
     const inner = NM.el('div', { dir: 'ltr', style: { position: 'absolute', left: 0, top: 0, width: (402 + bz) + 'px', height: (874 + bz) + 'px', transform: 'scale(' + s + ')', transformOrigin: '0 0' } }, wrap);
-    NM.mount(inner, 'Device', Object.assign({ width: 402, height: 874, dir: 'rtl', lang: 'ar', time: '9:41', bezel: o.bezel !== false }, o.device || {}), o.content ? o.content(NM.h, window.NDL) : null);
+    NM.mount(inner, 'Device', Object.assign({ width: 402, height: 874, dir: 'rtl', lang: 'ar', bezel: o.bezel !== false }, o.device || {}), o.content ? o.content(NM.h, window.NDL) : null);
     wrap.q = key => inner.querySelector('[data-nm="' + key + '"]');
     wrap.scale = s;
     return wrap;

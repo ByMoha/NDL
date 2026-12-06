@@ -18,6 +18,7 @@ The two Figma rounds were published to the design system page on 6 December by t
 - **Rules:** the person before the product; one idea per scene; shots 1.5–3 s; no melodic music (the sound brand's own sounds only, when produced); nothing celebratory on worship; sacred places abstract until reviewed; the logo only faded in or revealed by a mask (never spun, extruded or assembled, so the reel's logo coins and extrusions carry an icon or the eight-point star instead); Light and Regular only (DL-38); Arabic by whole words, from the right; no manufactured urgency.
 - **In app:** 21 motions at M8's tokens, `motion.css` for web prototypes (presented sheets follow M13's iOS values: 500 ms, `cubic-bezier(.32, .72, 0, 1)`), and SwiftUI and Compose notes. Nothing changes a token.
 - **DESIGN.md:** M8 › Motion points to the skill; M12 **DL-48**; known issues **F146** (Toolbar › Landings / Search cycles its suggestions on a loop, a resting loop against M8, decided with Q-D40) and **F147** (the in-app column is a proposal).
+- **Fix (6 December, 10:30):** films keep the DL `Device`'s 02:22 status bar with the battery percentage (DL-45): the film kit no longer passes Apple's 9:41, and the feature intro template uses the `back` toolbar, so no empty action group shows. Golf Carts v2 was rendered again.
 
 ### Changed: dates, days and time slots come from 🪁 Booking Experience (DL sync chat, 6 December, 02:30)
 

@@ -565,6 +565,7 @@ The DL Advisor made 🪁 Booking Experience (the file was 🏖️ Travel) the so
 |---|---|---|
 | F146 | 🧭 Navigation › Toolbar › Landings / Search cycles its suggestions on a loop (Figma's Cycling-Text, coded 5 Dec): a resting loop, which M8 Motion allows only for a wait. It is the third case after the Haramain tab (Q-D40) and the Header Effect | Code cycles and holds still with Reduce Motion, as Figma draws it. Decide with Q-D40: cycle once per visit (or while the field is focused and empty), then rest on «ابحث عن …» |
 | F147 | The motion catalogue's in-app column (`nusuk-motion` › references/in-app.md) is a proposal: 21 motions with their M8 token. Nothing in it changes a token | Proposed until the DL team adopts it (DL-48); native teams keep the M8 values |
+| F148 | 🧭 Navigation › Toolbar in code: `type="inner"` with `actions: []` still draws the glass action group, empty (found in the Golf Carts film, 6 Dec) | For a back arrow and a title with no actions use `type="back"`; the library should skip an empty group (open) |
 
 ## Hateem Flow (6 December 2026: the DL Advisor's Patterns chat, Proposed)
 
