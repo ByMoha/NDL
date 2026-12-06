@@ -35,6 +35,8 @@ Claude opens the right skill by itself whenever a task is about Nusuk. You can a
 - "Give me the iOS constants for the Nusuk MD button, with its padding and icon size."
 - "Build a prototype of the Nusuk AI chat answer for picking a hotel, using the DL components."
 
+**Every skill's prompts (6 December 2026):** `reference/prompts.md` in this skill holds ready-to-paste prompts for all eighteen skills, one for each job a skill does, with what to give it and what comes back, and chains that use several skills at once. The same library is `PROMPTS.md` at the plugin's root, each skill folder has its own `PROMPTS.md` with its part, and the design system's Prompt library and the DL guide › Design system show every prompt with a Copy button.
+
 What it does with that: it reads `SKILL.md` first, then only the module or reference the task needs (see the table in `SKILL.md`), takes values from the tokens, never from memory, and says when something is Proposed or not in Figma yet.
 
 ## Keep it current

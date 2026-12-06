@@ -5,7 +5,7 @@ description: "Nusuk Design Language: use for any Nusuk concept, deck, design, pr
 
 # Nusuk Design Language (DL) · skill
 
-Version 3.10.0 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.10.1 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -214,6 +214,7 @@ The chat is one aspect of this skill, a **Proposed lane** of the DL built from F
 | File | Open it when |
 |---|---|
 | `GETTING-STARTED.md` | Someone asks how to install, share, use or update this skill |
+| `reference/prompts.md` | Which skill fits a task, and a ready-to-paste prompt for each of its jobs |
 | `LEARNINGS.md` | Changing the DL, reading the Figma library, accepting library updates, releasing, or asking what is still broken |
 | `reference/templates/index.json`, `reference/templates/contracts/<id>.json` | Designing or reviewing a screen of a known kind (§8) |
 | `reference/patterns-index.json` | Choosing the layout pattern for a space |

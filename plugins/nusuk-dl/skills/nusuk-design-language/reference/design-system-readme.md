@@ -2,7 +2,9 @@ Nusuk is the faith companion for every Muslim: the app for Hajj, Umrah, Rawdah v
 
 **The Figma library is the source of truth.** If anything here differs from the DL Foundation file, Figma wins. Updates are announced on the DL channel on Microsoft Teams.
 
-**Latest (6 December 2026, 04:30: the motion skill, 🪁 Booking Experience and the 5 December round; DESIGN.md 3.10.0, tokens 3.12).** The plugin carries eighteen skills: `nusuk-motion` (Proposed, DL-48) makes feature intro films, grid reels and the overview film's storyboard with real DL components and renders them to MP4; its in-app column keeps M8's tokens. Dates, days and time slots come from 🪁 Booking Experience (📅 Date & Time is a deprecated backup): DayTab, TimeSlot, PrayCard and FlightTicket follow it, and DayList is new. The 5 December round brings OptionCard `select`, RequestCard's header row, a circular Checkbox, TabBar `book-now` and `selection`, and the new FullscreenSheet.
+**Latest (6 December 2026, 11:15: the prompt library; DESIGN.md 3.10.1, tokens 3.12).** Every skill in the plugin has ready-to-paste prompts, one for each job it does: the Prompt library in this system, `PROMPTS.md` in the plugin and in each skill's folder, and the guide › Design system with a Copy button on each. No component, token or screen rule changed.
+
+**Earlier — Latest (6 December 2026, 04:30: the motion skill, 🪁 Booking Experience and the 5 December round; DESIGN.md 3.10.0, tokens 3.12).** The plugin carries eighteen skills: `nusuk-motion` (Proposed, DL-48) makes feature intro films, grid reels and the overview film's storyboard with real DL components and renders them to MP4; its in-app column keeps M8's tokens. Dates, days and time slots come from 🪁 Booking Experience (📅 Date & Time is a deprecated backup): DayTab, TimeSlot, PrayCard and FlightTicket follow it, and DayList is new. The 5 December round brings OptionCard `select`, RequestCard's header row, a circular Checkbox, TabBar `book-now` and `selection`, and the new FullscreenSheet.
 
 **Earlier — Latest (1 December 2026, 16:00: the name is NDL; DESIGN.md 3.9.0, tokens 3.12).** The library, its repository (https://github.com/ByMoha/NDL) and the claude.ai marketplace are all NDL. Code uses `window.NDL`; the old global stays as a deprecated alias until 4.0. The Nusuk AI chat is at 2.9.3. Nusuk paintings are made with the references attached and checked beside them.
 
@@ -179,7 +181,7 @@ Before composing any page, place it (*DESIGN.md › M9S*). Placement P0–P5 is 
 
 ## Further sections
 
-Governance and contribution · Library files · Component inventory · Brand · Writing and live rules · DX practice · Behavioural patterns and nudges · Targets and KPIs · Devices, accessibility and rulings · Known library issues · Using DL with Claude · Release notes · DESIGN.md and its modules.
+Governance and contribution · Library files · Component inventory · Brand · Writing and live rules · DX practice · Behavioural patterns and nudges · Targets and KPIs · Devices, accessibility and rulings · Known library issues · Using DL with Claude · Prompt library · Release notes · DESIGN.md and its modules.
 
 
 ---

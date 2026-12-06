@@ -1,15 +1,15 @@
 {
  "release": "2026-12-06",
- "built": "2026-12-06T10:27+03:00",
- "designMd": "DESIGN.md 3.10.0",
+ "built": "2026-12-06T11:04+03:00",
+ "designMd": "DESIGN.md 3.10.1",
  "tokens": "3.12",
- "plugin": "2026.12.61027",
- "checked": 364,
+ "plugin": "2026.12.61104",
+ "checked": 366,
  "files": [
   {
    "file": "DESIGN.md",
-   "bytes": 292721,
-   "sha256": "99cf93fb40ace7ca23240c17fadda104a0aec3f292e0a32160b1cf3c3a9728e2"
+   "bytes": 293175,
+   "sha256": "18a40bf7ca5ec892986be0ef49b9537ff48c35a4c089fe970a1eef2f4a022336"
   },
   {
    "file": "NusukTokens.kt",
@@ -28,15 +28,15 @@
   },
   {
    "file": "nusuk-dl-developer-handoff.zip",
-   "bytes": 1261474,
-   "sha256": "622e1248a6fa8974ff57de18dcd0d0629b061b51d02ef9146a81478de04f8b92",
-   "files": 360
+   "bytes": 1263120,
+   "sha256": "d8f242855290d9a587c3ef6f27f81019643ebb8213bf5b289fa0b49c1a230cb5",
+   "files": 361
   },
   {
    "file": "nusuk-dl.plugin",
-   "bytes": 25522538,
-   "sha256": "b07568633d35ed47f19f908a790031cc4921913ff425559296d88d8322fd2cbb",
-   "files": 607
+   "bytes": 25586942,
+   "sha256": "55ef7bd8189fc4e5fd3d3aa14bd9fadec030296da9d826b1b3d94cf886f156ef",
+   "files": 629
   },
   {
    "file": "tokens-native.json",

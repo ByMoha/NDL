@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-06b-prompt-library",
+ "date": "2026-12-06",
+ "designMd": "3.10.1",
+ "tokens": "3.12",
+ "figma": [],
+ "breaking": false,
+ "breakingNotes": [],
+ "added": [
+  "17-prompt-library.md",
+  "PROMPTS.md (plugin root)",
+  "skills/<name>/PROMPTS.md",
+  "nusuk-design-language reference/prompts.md",
+  "guide › Design system › Prompts for every skill"
+ ],
+ "changed": [
+  "plugin README (nusuk-motion row, Prompts)",
+  "11-using-with-claude (all seventeen skills)",
+  "GETTING-STARTED"
+ ],
+ "library": [],
+ "modules": [
+  "M13",
+  "11-using-with-claude",
+  "17-prompt-library"
+ ],
+ "process": [
+  "plugin health: every skill has its prompts; the prompt library's copies are identical"
+ ],
+ "skillsCount": 18,
+ "repository": "https://github.com/ByMoha/NDL"
+}

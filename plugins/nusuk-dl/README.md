@@ -1,6 +1,6 @@
 # nusuk-dl · the Nusuk plugin
 
-Version 2026.12.61027, built 2026-12-06T10:27+03:00. Release 2026-12-06: DESIGN.md 3.10.0, tokens 3.12, NusukChat 2.9.3.
+Version 2026.12.61104, built 2026-12-06T11:04+03:00. Release 2026-12-06: DESIGN.md 3.10.1, tokens 3.12, NusukChat 2.9.3.
 
 The one way the Nusuk DL reaches Claude (DL-42). The developer handoff (`nusuk-dl-developer-handoff.zip`) is the only other download.
 
@@ -25,6 +25,7 @@ Every prototype simulates Apple's native transitions and draws the iOS status ba
 | `nusuk-voice-rules` | The microcopy house rules: message voice, no manufactured urgency, dignity, placeholders, Arabic grammar checks |
 | `nusuk-visual-system` | Nusuk watercolour illustrations, with the 18 approved reference paintings |
 | `nusuk-feature-handoff` | A feature from brief to developer handoff: canvas, prototype, gaps questionnaire, native handoff page. Worked examples: Support-in-Chat (from a brief) and Nusuk Charity (from a Figma file, `examples/nusuk-charity/`) |
+| `nusuk-motion` | Feature intro films, grid reels, the app overview film's brief and storyboard, and which motion may ship in the app, rendered to MP4 with real DL components (Proposed, DL-48) |
 | `accessibility-audit` | A full WCAG 2.2 audit (general method; the DL sets the Nusuk floor) |
 | `design-critique` | Heuristic and pattern critique (general method; DESIGN.md M13 sets the Nusuk protocol) |
 | `ux-writing` | General microcopy method (Nusuk wording comes from the Nusuk skills) |
@@ -37,6 +38,10 @@ Every prototype simulates Apple's native transitions and draws the iOS status ba
 | `learn-taste` | Turns Moha's corrections into rules, written to the design system page's UNRELEASED.md › Learnings for the next release |
 
 The last ten are MIT-licensed; each folder keeps its `LICENSE` and credits its source. Where a general skill and a Nusuk rule disagree, the Nusuk rule wins. Skills installed outside this plugin that set their own look (frontend-design, impeccable, the taste-skill family, brand-guidelines) never set Nusuk tokens, type, colour or motion: see `nusuk-design-language` §10 › Who wins. `LICENSE` covers the whole plugin.
+
+## Prompts
+
+`PROMPTS.md` is the prompt library: ready-to-paste prompts for every skill above, one for each job it does, with what to give it and what comes back, and chains that use several skills at once. Each skill folder has its own `PROMPTS.md` with its part. The same library is in the design system (Prompt library) and the DL guide › Design system.
 
 ## library/
 

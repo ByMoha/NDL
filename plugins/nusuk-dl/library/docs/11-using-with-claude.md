@@ -46,7 +46,11 @@ Change DL itself, invent components and present them as official, restyle compon
 
 **Learnings and downloads (27 November 2026).** A correction the DL Advisor confirms in a working chat is logged the same way, as a `Learnings` entry in `UNRELEASED.md` (one line per rule); working chats never edit DESIGN.md, the skills or the plugin. A session that ships a developer handoff zip between releases uploads it beside the one the guide links and trashes nothing: only a release points the guide at a new zip and trashes the old ones, after opening the linked file to check it is live.
 
-## The other skills in the plugin (17 November 2026)
+## Prompts for every skill (6 December 2026)
+
+The **Prompt library** (`17-prompt-library.md` in this system) has ready-to-paste prompts for all eighteen skills in the plugin, one for each job a skill does, with what to give it and what comes back, and chains that use several skills at once. The same library is `PROMPTS.md` at the plugin's root, each skill folder carries its own part as `PROMPTS.md`, the DL skill reads it as `reference/prompts.md`, and the DL guide › Design system shows every prompt with a Copy button.
+
+## The other skills in the plugin (17 November 2026; all seventeen since 6 December 2026)
 
 The plugin installs these with the DL skill. They cover what the DL does not; the DL still decides tokens, components, placement and the never-ship list, and where a general skill and a Nusuk rule disagree, the Nusuk rule wins.
 
@@ -55,12 +59,19 @@ The plugin installs these with the DL skill. They cover what the DL does not; th
 | Heuristic evaluation, research plan, behavioural model, metrics | `nusuk-dx` | The DX team's method: S0–S4 and E0–E4, Nielsen and Rams lenses, report template, 3Ms. The DL's WCAG floor (2.2 AA, 48 targets) overrides its older 2.1 / 44 line |
 | Arabic or English copy, notifications, store replies | `nusuk-ux`, `nusuk-voice-rules`, `nusuk-content-writer` | The writing guide in full. M6 › House rules records where they disagreed: adverse outcomes are agentless and never use تم («أُلغي حجزك») |
 | Illustrations and campaign art | `nusuk-visual-system` (with its 18 reference paintings) | The watercolour painting language, colour discipline and the create, refine and QA steps (M7) |
-| Any change in Figma | `figma-use` (with `figma-generate-library` for library work) | The Plugin API rules; never run two Figma calls at once |
+| A feature from brief to developer handoff | `nusuk-feature-handoff` | Project Canvas, a clickable DL prototype, the gaps questionnaire and the iOS and Android handoff page |
+| Feature intro films, grid reels, the app overview film, motion studies, which motion may ship in the app | `nusuk-motion` (Proposed, 6 December 2026, DL-48) | A frame-exact engine with 104 presets for the 114 usable motions of its catalogue (kinetic Arabic type, UI choreography, data, camera, light, transitions, brand moments, Nusuk rituals), real DL components in a `Device`, an MP4 renderer, templates, the rulebook (no melodic music, nothing celebratory on worship, the logo never animated in parts) and the in-app subset on M8's tokens |
 | A full accessibility audit | `accessibility-audit` | The five-layer audit (automated, keyboard, screen reader, visual, flow) behind the M10 floor |
 | A structured design critique | `design-critique` | Heuristics, UX laws, pattern and excise reviews; M13 › Critique and review protocol sets the Nusuk scales and the closing lines |
 | General microcopy method | `ux-writing` | Patterns and checklists for interface copy; Nusuk wording comes from the Nusuk skills and M6 |
 | Rephrasing so text reads as written by a person | `humanizer` | Detects and rewrites AI-sounding prose; never for Quran, hadith or approved faith text |
-| A feature from brief to developer handoff | `nusuk-feature-handoff` | Project Canvas, a clickable DL prototype, the gaps questionnaire and the iOS and Android handoff page |
-| Feature intro films, grid reels, the app overview film, motion studies, which motion may ship in the app | `nusuk-motion` (Proposed, 6 December 2026, DL-48) | A frame-exact engine with 104 presets for the 114 usable motions of its catalogue (kinetic Arabic type, UI choreography, data, camera, light, transitions, brand moments, Nusuk rituals), real DL components in a `Device`, an MP4 renderer, templates, the rulebook (no melodic music, nothing celebratory on worship, the logo never animated in parts) and the in-app subset on M8's tokens |
+| Native iOS motion and materials in a prototype | `apple-design` | Apple's fluid motion, springs, gestures and materials, translated for the web; DESIGN.md M13's values win |
+| A prototype that feels installed on a phone | `mobile-native` | Safe areas, `dvh`, 16 px inputs, no tap highlight, overscroll; with the DL `StatusBar` at 02:22 and right-to-left by default |
+| Stress-testing a screen or component | `break-ui` | Worst-case data behind a toggle, with Nusuk's cases: four-part Arabic names, Hijri dates, riyal amounts, long permit names, every status |
+| Reviewing motion code | `review-animations` | A strict motion review; the DL's native values are deliberate and are not findings |
+| Drags, swipes and sheets in a prototype | `gestures` | Tracking 1:1, velocity-seeded release, interruptible sheets; the DL-44 sheet motion and mirrored directions in Arabic win |
+| Capturing the DL Advisor's corrections as rules | `learn-taste` | Only his own corrections count; approved rules go to `UNRELEASED.md` › Learnings, and the next release folds them in |
 
-*Mirrors the skill’s SKILL.md › §9.*
+Outside the plugin, install separately: `figma-use` (with `figma-generate-library`) for any change in Figma, and `swift-ios-skills` with `figma-swiftui` for native iOS code in a handoff; the DL tokens and M11 win.
+
+*Mirrors the DL skill's SKILL.md › §10.*

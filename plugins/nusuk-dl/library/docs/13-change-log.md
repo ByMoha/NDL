@@ -4,6 +4,28 @@ For developers and coding agents. Newest first. Figma is the source of truth; re
 
 Sizes are pt on iOS and dp on Android: 1 Figma px = 1 pt = 1 dp; text is sp on Android. The values are also shipped as code: `native/NusukTokens.swift` and `native/NusukTokens.kt`. How to use them: *iOS and Android handoff*.
 
+## 6 December 2026, 11:15 (the prompt library: ready-to-paste prompts for every skill) · DESIGN.md 3.10.1 · tokens 3.12 unchanged
+
+**Figma:** no library file changed. Asked for by the DL Advisor on 6 December: update the documentation, with prompts for each skill of the plugin and each of its jobs.
+
+### Added: the prompt library
+
+- **`17-prompt-library.md` (new):** 96 ready-to-paste prompts for the plugin's eighteen skills, one for each job a skill does (91 jobs), each skill with what to use it for, what to give it and what comes back, a short guide to good results, and five chains that use several skills at once. One source, shipped as `PROMPTS.md` at the plugin's root, each skill's own `PROMPTS.md` (its part, with the chains that name it), the DL skill's `reference/prompts.md`, this system's Prompt library, and the DL guide › Design system › Prompts for every skill, where every prompt has a Copy button and reads in Arabic too.
+- **Plugin health:** every skill in the plugin must have its section and its own current `PROMPTS.md`, and the four copies of the library must be identical. M13 › Keeping this file true: a release that adds a skill, or changes what one does, updates its prompts in the same release.
+
+### Changed: documentation
+
+- The plugin's README lists `nusuk-motion`, which the 3.10.0 table left out, and points to `PROMPTS.md`.
+- Using DL with Claude lists all seventeen skills beside the DL (six were missing) and points to the prompt library; GETTING-STARTED and the DL skill's file table point to it too.
+
+### iOS
+
+- No change.
+
+### Android
+
+- No change.
+
 ## 6 December 2026, 04:30 (the motion skill; 🪁 Booking Experience replaces 📅 Date & Time; the 5 December Figma round; eighteen skills) · DESIGN.md 3.10.0 · tokens 3.12 unchanged
 
 **Figma:** [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627) (📅 Date & Time page 72212-11314, 🏖️ Tickets and Reservation 70393-17066; the file was 🏖️ Travel) · deprecated: [📅 Date & Time (Backup)](https://www.figma.com/design/A7Jna80Khqc6WMQicRfLwU/?node-id=2402-18252) · [🃏 Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/) (Option Cards 68435-974, Request Cards 69244-4281, Member Card 68400-9755) · [🧭 Navigation](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/) (Toolbar 68392-24950, Tab Bar 68392-25296) · [📻 Switches › Checkbox](https://www.figma.com/design/zhcTb4a0XbF3YeYF9XI6zw/?node-id=70408-108114) · [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880) · [⭐️ Rating & CSAT › Customer Feedback Bottom Sheet](https://www.figma.com/design/aBwaxX7ipeurOVoQXNC2Kl/?node-id=76404-3106) · [💸 Payment › Tickets Payment Details](https://www.figma.com/design/dDCL4mpAsg5Juht7XBAHEF/?node-id=72392-2124) · [⬇️ Dropdown item](https://www.figma.com/design/wLDgE56pPpJnaZ3eZOjHco/?node-id=76393-75643) · [⬆️ Modals & Sheets › Fullscreen sheets](https://www.figma.com/design/amc1XbBjs5YtztnLxoKvh6/?node-id=68640-6552). The motion skill reads no Figma file: it mounts the coded DL.

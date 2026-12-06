@@ -1,6 +1,6 @@
 # DESIGN.md — Nusuk Design Language
 
-Version 3.10.0 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.10.1 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -1996,6 +1996,7 @@ How a screen, flow or concept is reviewed against the DL. It takes the DX team's
 - **Edits between releases go in `UNRELEASED.md` (18 November 2026).** Any session that publishes to the design system page outside the release chat (a comment-thread fix, a chat-lane round, a quick code change) adds an entry to `project/UNRELEASED.md` in the same publish: date and time, what changed and why, every file it touched, the Figma file, and the iOS and Android impact. It does not edit the change log, release notes, the DESIGN.md version or the migrations: the next release reads `UNRELEASED.md`, ships those changes to every output and empties it. A release does not start while an edit is missing from it.
 - **Learnings go in the same log (27 November 2026).** A correction the DL Advisor confirms in a working chat (the `learn-taste` method) is written as one line under `### Learnings` in `project/UNRELEASED.md`; the release folds it into `LEARNINGS.md`, this module or a component card. Working chats never edit DESIGN.md, the skills or the plugin.
 - **The guide's download stays live (27 November 2026).** Only a release points the guide at a new developer handoff zip on Drive and trashes the old ones. A session that ships a zip between releases (at the DL Advisor's request) uploads it beside the linked one and trashes nothing; the next release keeps the newest. Every release opens the linked file first.
+- **Prompts follow the skills (6 December 2026).** The prompt library (`17-prompt-library.md`) holds ready-to-paste prompts for every skill in the plugin, one for each job a skill does. A release that adds a skill, or changes what one does, updates its section in the same release; the build copies the library to the plugin's `PROMPTS.md`, each skill's own `PROMPTS.md`, the DL skill and the guide, and plugin health fails while a skill has no section.
 
 - **Release audit (DL-22).** Before publishing, render every preview in the six themes and measure: text contrast per text run, target size per control, names from the browser's accessibility tree, and a pixel comparison with the last release. The numbers go in the release notes and in M10 › Measured baseline; an unplanned pixel change stops the release.
 - **Generated files.** The design system page rebuilds `tokens.css`, the API cards and `manifest.json` only when someone saves on the page. After a release published by tools, make one save there, then check that `tokens.css` matches `tokens.json` and the card index lists every component (DS1).
