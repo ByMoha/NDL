@@ -331,6 +331,27 @@
    "usage": ""
   },
   {
+   "name": "nkc-bot-muslim-a",
+   "proposedDLName": "chat-bot-muslim-a",
+   "group": "Colour: Nusuk Bot (brand, fixed across themes)",
+   "value": "#993DF5",
+   "usage": "Nusuk Bot · Type=Muslim gradient start (72465:97, Nusuk Companion). = Surface/Longing in Court Fabrics (lavender-light); fixed like Makkah and Madina so the type keeps its identity in every theme."
+  },
+  {
+   "name": "nkc-bot-muslim-b",
+   "proposedDLName": "chat-bot-muslim-b",
+   "group": "Colour: Nusuk Bot (brand, fixed across themes)",
+   "value": "#993DF5",
+   "usage": "… gradient end (opacity 0)."
+  },
+  {
+   "name": "nkc-bot-muslim-glow-color",
+   "proposedDLName": "chat-bot-muslim-glow-color",
+   "group": "Colour: Nusuk Bot (brand, fixed across themes)",
+   "value": "rgba(204, 173, 235, .9)",
+   "usage": "Drop shadow, 22px at 80px (Figma #CCADEB)."
+  },
+  {
    "name": "nkc-note-tint-madinah",
    "proposedDLName": "chat-note-tint-madinah",
    "group": "Colour: Nusuk Bot (brand, fixed across themes)",

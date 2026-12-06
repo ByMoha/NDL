@@ -1,6 +1,6 @@
 # Nusuk AI chat · a skill aspect of the Nusuk DL
 
-**Version:** NusukChat 2.10.0 on DL 3.10 (6 December 2026: Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (7 sets, 55 variants, 3 masters)
+**Version:** NusukChat 2.11.0 on DL 3.10 (6 December 2026: the Nusuk Companion DL file — Muslim bot and 16 expressions; Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (7 sets, 55 variants, 3 masters)
 
 ## When to open this folder
 Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot, OTP, password, mobile, gender, passport, border number, IBAN, face scan), the AI tab bar (default, text, typing, recording, recorded, responding, limit reached), the Nusuk Bot and its notes, booking tickets, hotel and flight cards, location guides and option lists.
@@ -36,6 +36,12 @@ Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot,
 <script src="components/bundle.js"></script>
 <script src="chat/nk-chat.js"></script>
 ```
+
+## Nusuk Companion DL file (2.11.0, 6 December)
+- **Source:** the Companion's components live in the DL file [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=72465-49) (page 👾 Companion Details): Nusuk Bot (72465:49), _Eyes (72465:56, 16 expressions), _Eye (72492:65, 15 shapes), Nusuk Bot Messages (72526:538), Companion BG (72494:1237) and a Use Cases section of 16 screens. 💬 Chat UI holds local copies (80559:*). The Companion file's Nusuk Bot Messages match 2.10.0, so the bubbles don't change.
+- **New · Type=Muslim:** `Bot`, `BotNote` and `ScreenClosure` take `location: 'muslim'` — an 8-point star (corner 4, inner radius 0.77) in Court Fabrics lavender #993DF5 with a #CCADEB glow (`--nkc-bot-muslim-*`).
+- **New · expressions:** `Bot` `expression` renders one of the 16 _Eyes variants statically (`NusukChat.EXPR`: neutral, smile and unsure left/front/right, calm front/right, thinking-right, look-up, look-up-right, look-down, expression10). Without it the live eyes stay the default.
+- **Open:** Chat UI should use instances of the Companion file, not copies; Nusuk Bot Messages has no Muslim variant; Madina and Muslim pin a theme mode while Makkah uses fixed hex; `Property 1=Variant2–4` and `Expression10` need real names; the file is not published as a library. Migration `migrations/2026-12-06b-nusuk-chat-companion-dl.json`.
 
 ## Companion and search (2.10.0, 6 December)
 - **Nusuk Bot Messages (redesign, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80559-28807)):** `BotNote` insight has a 24 bot, gap 12 and the text in a Surface/02 Ivory bubble (padding 8/12, radius 8 with a 4 corner beside the bot, Light/Body/Two, Text/Heading). Pill has a 16 bot, padding 4/18, gap 8 and an Ivory bubble (padding 4/8, radius 18/4/8/18, Regular/Notes/Two). The gradient text and the tinted pill are gone.

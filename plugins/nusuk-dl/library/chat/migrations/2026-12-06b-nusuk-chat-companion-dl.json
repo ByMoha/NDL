@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-06",
+ "name": "NusukChat 2.11.0: Nusuk Companion DL file — Muslim bot type and expressions",
+ "status": "proposed",
+ "figma": "https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=72465-49",
+ "source": "The DL Advisor asked to check the DL files for the Nusuk Companion (6 Dec 2026). 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ, page 👾 Companion Details) holds Nusuk Bot (Makkah, Madina, Muslim), _Eyes (16 expressions), _Eye (15 shapes), Nusuk Bot Messages (4), Companion BG (3) and a Use Cases section (16 screens).",
+ "chat": {
+  "version": {
+   "from": "2.10.0",
+   "to": "2.11.0"
+  },
+  "added": [
+   {
+    "component": "Bot",
+    "figma": {
+     "Type=Muslim": "72465:97"
+    },
+    "what": "location 'muslim': 8-point star, corner radius 4, inner radius 0.77, 91.66 square centred on the 80×90 frame, linear gradient Surface/Longing (#993DF5) to 0, drop shadow #CCADEB 22 at 80."
+   },
+   {
+    "component": "Bot",
+    "figma": {
+     "_Eyes": "72465:56"
+    },
+    "what": "expression: the 16 _Eyes variants as static eye shapes in the 80×30 eye box (NusukChat.EXPR)."
+   }
+  ],
+  "changed": [
+   {
+    "component": "BotNote",
+    "change": "location 'muslim' and expression; data-dl carries the Companion DL node (72526:539/543/547/551)."
+   }
+  ]
+ },
+ "openDL": [
+  "Figma: 💬 Chat UI keeps local copies of Nusuk Bot, _Eyes and Nusuk Bot Messages (80559:*) instead of instances of 🧑‍🚀 Nusuk Companion — two sources that can drift.",
+  "Figma: Nusuk Bot Messages has Makkah and Madina variants only; add Muslim.",
+  "Figma: Type=Madina and Type=Muslim pin a theme mode while Type=Makkah uses fixed hex; pick one approach.",
+  "Figma: variant names Property 1=Default/Variant2-4 and Expression=Expression10 need real names.",
+  "Library: 🧑‍🚀 Nusuk Companion is listed in the DL but not published as a library (publishedLibrary: false)."
+ ],
+ "native": {
+  "ios": "Bot: a Shape for each type (StarShape(points: 8, innerRatio: 0.77, cornerRadius: 4) for Muslim) filled with LinearGradient(#993DF5 → clear) and a 22pt glow; eyes from an EyeExpression enum mapping to two Paths in an 80×30 box.",
+  "android": "Bot: Path from the star vertices with CornerPathEffect(4.dp) + Brush.linearGradient(0xFF993DF5, Transparent) + shadow; eyes as a sealed EyeExpression with two Paths in an 80×30 viewport."
+ },
+ "tokens": {
+  "added": [
+   "nkc-bot-muslim-a",
+   "nkc-bot-muslim-b",
+   "nkc-bot-muslim-glow-color"
+  ],
+  "changed": [],
+  "removed": []
+ },
+ "breaking": []
+}

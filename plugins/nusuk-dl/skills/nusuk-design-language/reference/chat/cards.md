@@ -149,17 +149,18 @@ The content (labels, values, images from the CMS) and the container. Colour, typ
 
 # Bot  ·  *Proposed*
 
-Nusuk Bot avatar, Makkah / Madinah, live eyes. Figma section is “Beta – Do Not Use” (F1).
+Nusuk Bot avatar: Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 Nusuk Companion), live eyes or one of 16 _Eyes expressions. DL source: 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ); 💬 Chat UI keeps local copies.
 
 **Status:** Proposed as a new DL component.  
-**Figma source:** 💬 Chat UI › Nusuk Bot · _Eyes — Location=Makkah `80559:28820` · Location=Madina `80559:28823` · _Eyes (7 frames) `80559:28826`.  
+**Figma source:** 🧑‍🚀 Nusuk Companion › Nusuk Bot · _Eyes · _Eye (DL source); 💬 Chat UI keeps local copies (Location=Makkah 80559:28820, Madina 80559:28823, _Eyes 80559:28826) — Type=Makkah (DL) `72465:50` · Type=Madina (DL) `72465:53` · Type=Muslim (DL) `72465:97` · _Eyes (DL, 16 expressions) `72465:56` · _Eye (DL, 15 shapes) `72492:65`.  
 **Code today:** `NusukChat.Bot` in nk-chat.js (built with: Gold body = surface-longing → surface-shade-4 (gold) · green body #288A42 → #E0FAD1 (not DL tokens) · glow + 4px layer blur · ⚠ section "Beta – Do Not Use").
 
 ## Props
 
 | Prop | Notes |
 |---|---|
-| `location` | "makkah"\|"madinah" |
+| `location` | "makkah"\|"madinah"\|"muslim" |
+| `expression` | optional one of NusukChat.EXPR (neutral-left/front/right, smile-…, calm-front/right, unsure-…, thinking-right, look-up, look-up-right, look-down, expression10; static) |
 | `size` | (24) |
 | `motion` | "live" (default: follows pointer, idle glances + blinks) \| "prototype" \| "sequence" \| "static" |
 | `frame` | (static) |
@@ -192,17 +193,18 @@ The content (labels, values, images from the CMS) and the container. Colour, typ
 Nusuk Bot message (Companion): insight (bot 24, Ivory bubble, Light Body 2) or pill (bot 16, Ivory bubble, Notes 2). Gradient text and pill tint removed in Figma 6 Dec 2026.
 
 **Status:** Proposed as a new DL component.  
-**Figma source:** 💬 Chat UI › Nusuk Bot Messages — Default (Makkah insight) `80559:28807` · Variant3 (Madinah insight) `80559:28810` · Variant2 (Makkah pill) `80559:28813` · Variant4 (Madinah pill) `80559:28816`.  
+**Figma source:** 💬 Chat UI › Nusuk Bot Messages (DL: 🧑‍🚀 Nusuk Companion 72526:538) — DL · Makkah insight `72526:539` · DL · Madina insight `72526:543` · DL · Makkah pill `72526:547` · DL · Madina pill `72526:551` · Default (Makkah insight) `80559:28807` · Variant3 (Madinah insight) `80559:28810` · Variant2 (Makkah pill) `80559:28813` · Variant4 (Madinah pill) `80559:28816`.  
 **Code today:** `NusukChat.BotNote` in nk-chat.js (built with: Ivory bubble (Surface/02 Ivory), Light/Body/Two or Regular/Notes/Two in Text/Heading · was: Light/Body/Two gradient text (black → text-link | alerts-text-success → #666) · Regular/Notes/One · pill tint shade-5 gold / #E4FBEA green).
 
 ## Props
 
 | Prop | Notes |
 |---|---|
-| `location` |  |
+| `location` | (makkah \| madinah \| muslim) |
 | `variant` | "insight"\|"pill" |
 | `text` |  |
 | `motion` |  |
+| `expression` | optional  |
 | `bot` | optional false (drops the bot when a Nusuk message follows) |
 
 ## Use

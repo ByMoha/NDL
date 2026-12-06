@@ -60,6 +60,9 @@
   --nkc-bot-madinah-a: #288A42;       /* Nusuk Bot · Location=Madina radial start (80559:28823). = Brand Dome green family. */
   --nkc-bot-madinah-b: #E0FAD1;       /* … radial end. */
   --nkc-bot-madinah-glow-color: rgba(40, 138, 66, .4);
+  --nkc-bot-muslim-a: #993DF5;        /* Nusuk Bot · Type=Muslim gradient start (72465:97, Nusuk Companion). = Surface/Longing in Court Fabrics (lavender-light); fixed like Makkah and Madina so the type keeps its identity in every theme. */
+  --nkc-bot-muslim-b: #993DF5;        /* … gradient end (opacity 0). */
+  --nkc-bot-muslim-glow-color: rgba(204, 173, 235, .9); /* Drop shadow, 22px at 80px (Figma #CCADEB). */
   --nkc-note-tint-madinah: #E4FBEA;   /* Nusuk Bot Messages · Madinah insight tint (80559:28810). Closest DL: alerts-surface-success #F0FFF5. */
 
   /* ---- Colour: city badges (Logos Group) ---------------------------------- */

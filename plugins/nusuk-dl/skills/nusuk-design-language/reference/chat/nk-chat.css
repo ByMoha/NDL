@@ -13,6 +13,7 @@
    (the old var(--surface-shade-1) turned the gold bot's halo purple-pink in the Lavender theme). */
 .nkc-bot.makkah  > .nkc-bot-body { filter: drop-shadow(0 0 var(--nkc-bot-glow, 11px) var(--nkc-bot-makkah-glow-color)) blur(var(--nkc-bot-blur, 0px)); }
 .nkc-bot.madinah > .nkc-bot-body { filter: drop-shadow(0 0 var(--nkc-bot-glow, 11px) var(--nkc-bot-madinah-glow-color)) blur(var(--nkc-bot-blur, 0px)); }
+.nkc-bot.muslim  > .nkc-bot-body { filter: drop-shadow(0 0 var(--nkc-bot-glow, 11px) var(--nkc-bot-muslim-glow-color)) blur(var(--nkc-bot-blur, 0px)); }
 /* Eyes stay sharp: no filter, so no blurred layer edge around them and nothing to re-rasterise while they move */
 .nkc-bot > .nkc-bot-eyes { filter: none; }
 .nkc-bot.live { cursor: default; }

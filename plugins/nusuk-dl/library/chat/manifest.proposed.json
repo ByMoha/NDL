@@ -488,15 +488,19 @@
    "figma": {
     "file": "b2JRq5iuFo8rvl354ggpjR",
     "library": "💬 Chat UI",
-    "component": "Nusuk Bot Messages",
+    "component": "Nusuk Bot Messages (DL: 🧑‍🚀 Nusuk Companion 72526:538)",
     "nodes": {
+     "DL · Makkah insight": "72526:539",
+     "DL · Madina insight": "72526:543",
+     "DL · Makkah pill": "72526:547",
+     "DL · Madina pill": "72526:551",
      "Default (Makkah insight)": "80559:28807",
      "Variant3 (Madinah insight)": "80559:28810",
      "Variant2 (Makkah pill)": "80559:28813",
      "Variant4 (Madinah pill)": "80559:28816"
     }
    },
-   "props": "location · variant: \"insight\"|\"pill\" · text · motion · bot?: false (drops the bot when a Nusuk message follows)",
+   "props": "location (makkah | madinah | muslim) · variant: \"insight\"|\"pill\" · text · motion · expression? · bot?: false (drops the bot when a Nusuk message follows)",
    "builtWith": "Ivory bubble (Surface/02 Ivory), Light/Body/Two or Regular/Notes/Two in Text/Heading · was: Light/Body/Two gradient text (black → text-link | alerts-text-success → #666) · Regular/Notes/One · pill tint shade-5 gold / #E4FBEA green"
   },
   {
@@ -505,18 +509,20 @@
    "status": "new",
    "dlTarget": null,
    "group": "Nusuk AI",
-   "summary": "Nusuk Bot avatar, Makkah / Madinah, live eyes. Figma section is “Beta – Do Not Use” (F1).",
+   "summary": "Nusuk Bot avatar: Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 Nusuk Companion), live eyes or one of 16 _Eyes expressions. DL source: 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ); 💬 Chat UI keeps local copies.",
    "figma": {
-    "file": "b2JRq5iuFo8rvl354ggpjR",
-    "library": "💬 Chat UI",
-    "component": "Nusuk Bot · _Eyes",
+    "file": "YGxfKOOJZt2WjLGE0AaAnZ",
+    "library": "🧑‍🚀 Nusuk Companion",
+    "component": "Nusuk Bot · _Eyes · _Eye (DL source); 💬 Chat UI keeps local copies (Location=Makkah 80559:28820, Madina 80559:28823, _Eyes 80559:28826)",
     "nodes": {
-     "Location=Makkah": "80559:28820",
-     "Location=Madina": "80559:28823",
-     "_Eyes (7 frames)": "80559:28826"
+     "Type=Makkah (DL)": "72465:50",
+     "Type=Madina (DL)": "72465:53",
+     "Type=Muslim (DL)": "72465:97",
+     "_Eyes (DL, 16 expressions)": "72465:56",
+     "_Eye (DL, 15 shapes)": "72492:65"
     }
    },
-   "props": "location: \"makkah\"|\"madinah\" · size (24) · motion: \"live\" (default: follows pointer, idle glances + blinks) | \"prototype\" | \"sequence\" | \"static\" · frame (static) · mirror · label · eyes: false (the 12×14 mark in a user question row, 17 Nov)",
+   "props": "location: \"makkah\"|\"madinah\"|\"muslim\" · expression?: one of NusukChat.EXPR (neutral-left/front/right, smile-…, calm-front/right, unsure-…, thinking-right, look-up, look-up-right, look-down, expression10; static) · size (24) · motion: \"live\" (default: follows pointer, idle glances + blinks) | \"prototype\" | \"sequence\" | \"static\" · frame (static) · mirror · label · eyes: false (the 12×14 mark in a user question row, 17 Nov)",
    "builtWith": "Gold body = surface-longing → surface-shade-4 (gold) · green body #288A42 → #E0FAD1 (not DL tokens) · glow + 4px layer blur · ⚠ section \"Beta – Do Not Use\""
   },
   {
