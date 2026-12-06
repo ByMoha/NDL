@@ -61,6 +61,9 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 ### A Nusuk AI chat answer
 > Using the Nusuk DL's chat lane, build the Nusuk AI answer to "[question]": the chat exports for the question and the answer, the AI tab bar, one question per bubble. Say which parts are Proposed.
 
+### Place a Nusuk Companion moment
+> Using the Nusuk DL, decide whether [moment] in [service] is a Nusuk Companion moment: which beat (nudge, hand off or step back), which hat, where it sits (the Nudge above the bottom navigation, a section header's NusukBot, or the chat lane) and which form (Makkah, Madinah or Muslim). Check it against the five things the Companion refuses to be, then build it from DL components.
+
 ### Something the DL doesn't have
 > The Nusuk DL has no component for [need]. Build it as Proposed with DL tokens only, and draft the request: name, need, evidence of reuse, use cases, where not to use it, requirements, accessibility and tokens.
 
@@ -151,6 +154,9 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 ### A notification set for a service
 > Using nusuk-content-writer, write the Arabic notification set for [service]: the reminder, the update and the completion message.
 
+### The Nusuk Companion's line
+> Using nusuk-content-writer, write the Nusuk Companion's nudge for [moment] in Arabic and English under the [logistical or transactional] hat: what, when and one action, in one line, with no sale and no urgency. If the moment is spiritual or a rejection, say why it gets no Companion line.
+
 ### Bring a text back to the guide
 > Using nusuk-content-writer, rewrite this text so it follows the Nusuk writing guide, and say what you changed: [text].
 
@@ -177,6 +183,9 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 ### Messages about a person
 > Using nusuk-voice-rules, write the lost-and-found messages for a person who was found, not an object, with the reunion wording, in Arabic and English.
 
+### Check Nusuk Companion lines
+> Using nusuk-voice-rules, check these Nusuk Companion lines against the house rules and their hat: [lines]. Flag any second message, narrated hand-off, self-introduction, urgency that isn't real, and praise or a tally on worship.
+
 ## `nusuk-visual-system` · watercolour illustration
 
 **Use it for:** creating, refining and reviewing Nusuk watercolour illustrations against the 18 approved reference paintings: one focal subject, few painted planes, the reference blue, soft gold.
@@ -200,6 +209,9 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 ### Pick from the library first
 > Which approved Nusuk illustration fits [screen or moment]? Show the two closest, and what would have to change before a new one is painted.
 
+### Keep the Nusuk Companion out of the painting
+> Using nusuk-visual-system, review [artwork or brief] for the Nusuk Companion: it is never painted, given a body or used as decoration in a scene. Say where the screen's own Companion mark sits instead.
+
 ## `nusuk-feature-handoff` · from brief to developer handoff
 
 **Use it for:** taking a Nusuk feature from a brief or a Figma file to what the iOS and Android teams build from.
@@ -222,6 +234,9 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 
 ### Handoff sections for one screen
 > Using nusuk-feature-handoff, write for the [screen]: the acceptance criteria (Given / When / Then), the API contract with a sample payload, the analytics events, and the string table (key, Arabic, English, notes).
+
+### Hand off a Nusuk Companion moment
+> Using nusuk-feature-handoff, write the handoff block for the Nusuk Companion moment in [service]: beat, hat, place, form and face, the deep link and the state it fills, when it steps back, its Arabic and English line, and the iOS and Android notes. Mark anything Proposed.
 
 ### The answers are in
 > The answers to the [feature] questionnaire are in. Using nusuk-feature-handoff, replace the assumptions in the handoff with the decisions, record the approved platform-level answers in the register, and update the prototype where an answer changes it.
@@ -251,6 +266,9 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 
 ### Review the motion in a film or prototype
 > Using nusuk-motion, review the motion in [file or link] against the rulebook: silence, dignified worship, the logo, trust, type and Arabic, tempo and Reduce Motion. List each finding with its rule and the fix.
+
+### The Nusuk Companion in motion
+> Using nusuk-motion, animate the Nusuk Companion in [moment]: the nudge entering above the bottom navigation, the hand-off into [service] and the step back to its mark, at M8's tokens, with Reduce Motion, one face from Figma's _Eyes and nothing moving at rest.
 
 ### Browse the catalogue
 > Using nusuk-motion, show me the catalogue entries for [kinetic Arabic type, UI choreography, Nusuk rituals or another family] with their verdicts, and send the gallery page that plays them.
@@ -447,3 +465,6 @@ The same library ships in the plugin (`PROMPTS.md` at its root, and each skill's
 
 ### A mechanic, judged and then written
 > Using nusuk-dx, decide whether [mechanic] may ship in [feature]; if it may, write its strings with nusuk-ux and check them with nusuk-voice-rules.
+
+### A Nusuk Companion moment, end to end
+> Using the Nusuk DL, place the Nusuk Companion moment for [moment] in [service]; write its line with nusuk-content-writer and check it with nusuk-voice-rules; animate its three beats with nusuk-motion; then hand it off with nusuk-feature-handoff.

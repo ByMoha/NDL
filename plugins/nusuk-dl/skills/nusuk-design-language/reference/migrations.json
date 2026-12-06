@@ -4348,5 +4348,82 @@
   ],
   "skillsCount": 18,
   "repository": "https://github.com/ByMoha/NDL"
+ },
+ "2026-12-06c-chat-companion.json": {
+  "id": "2026-12-06c-chat-companion",
+  "date": "2026-12-06",
+  "designMd": "3.11.0",
+  "tokens": "3.12",
+  "figma": [
+   "https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821",
+   "https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=2402-18252",
+   "https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=72465-49"
+  ],
+  "breaking": true,
+  "breakingNotes": [
+   "NusukChat.BookingTicket: status 'train' no longer renders (removed in Figma)",
+   "NusukChat.BotNote: text is no longer gradient-filled"
+  ],
+  "added": [
+   "NusukChat.ScreenClosure (Proposed)",
+   "NusukChat.SearchChoose (Proposed)",
+   "chat/assets/closure/ (four icons)",
+   "nusuk-motion references/companion.md",
+   "nusuk-content-writer references/companion.md",
+   "nusuk-voice-rules § 9",
+   "nusuk-feature-handoff › A Nusuk Companion moment",
+   "nusuk-visual-system › The Nusuk Companion is not painted",
+   "nusuk-design-language reference/brand/companion-*.jpg",
+   "17-prompt-library: six Nusuk Companion jobs and one chain"
+  ],
+  "changed": [
+   "NusukChat 2.9.3 → 2.11.0: BotNote, SingleChoose, six flags; Bot location 'muslim' and expression (16 faces); 🧑‍🚀 Nusuk Companion as the bot's DL source",
+   "04-brand › Nusuk Companion (Figma sets, where it shows, four meanings)",
+   "M7 (three forms, the full name)",
+   "M9 (chat counts: 47 exports)",
+   "03-component-inventory, 02-library (Nusuk Companion file)",
+   "guide: Figma library tab from 02-library.md; prompt library anchor ds-prompts; Brand › Nusuk Companion",
+   "nusuk-motion DA02 display name: Follower dashed line (preset id companion unchanged)",
+   "nusuk-dx glossary: Nusuk Companion"
+  ],
+  "library": [],
+  "modules": [
+   "M7",
+   "M9",
+   "M9C",
+   "M13",
+   "04-brand",
+   "10-known-issues",
+   "17-prompt-library"
+  ],
+  "process": [
+   "plugin health: cross-skill concepts (the Nusuk Companion) reach every owning skill and its prompts"
+  ],
+  "knownIssues": {
+   "new": [
+    "F149",
+    "F150",
+    "F151",
+    "F152",
+    "F153",
+    "F154",
+    "F155",
+    "Q-D45",
+    "Q-D46",
+    "Q-D47",
+    "Q-D48",
+    "Q-D49"
+   ],
+   "updated": [
+    "FR3"
+   ]
+  },
+  "chat": {
+   "from": "2.9.3",
+   "to": "2.11.0",
+   "exports": 47
+  },
+  "skillsCount": 18,
+  "repository": "https://github.com/ByMoha/NDL"
  }
 }

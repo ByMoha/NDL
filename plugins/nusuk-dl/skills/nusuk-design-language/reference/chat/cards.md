@@ -4,6 +4,7 @@ Every chat card in one file; search `# <Name>`. One file per card in the GitHub 
 
 Contents: AddedNationalities · Badge · BookingTicket · BorderNumber · Bot · BotNote · Chips · Closure · Days · DaysAnswer · ErrorMsg · Fld · FlightTicketFull · FlightsSelection · GenderField · GeneralError · HotelCard · HotelChoose · IbanField · Liveness · Loading · LocationGuide · LogosGroup · Message · Mixed · MobileField · NafathAnswer · NationalitySearch · Otp · PassportAttach · PassportNumber · PassportPreview · PasswordField · Question · ScreenClosure · SearchChoose · SelCard · SingleChoose · Slots · SlotsAnswer · TabBar · Text · Voice
 
+
 ---
 
 # AddedNationalities  ·  *Proposed*
@@ -38,6 +39,7 @@ Removable chips with flags (Button Secondary XS icon-left today).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -75,6 +77,7 @@ Status mark at the top of a chat bubble: success rosette, failure triangle, aler
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # BookingTicket  ·  *Proposed*
@@ -110,6 +113,7 @@ Booking_Ticket (3 statuses: Umrah packages, flight, Rawdah). Train removed in Fi
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # BorderNumber  ·  *Proposed*
@@ -144,6 +148,7 @@ Select Card without radio + dependent input.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -186,6 +191,7 @@ Nusuk Bot avatar: Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 N
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # BotNote  ·  *Proposed*
@@ -224,6 +230,7 @@ Nusuk Bot message (Companion): insight (bot 24, Ivory bubble, Light Body 2) or p
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -264,6 +271,7 @@ Follow-up actions: a wrapping row of DL CTA Primary SM with a trailing arrow (Fi
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -309,6 +317,7 @@ Closing message: the answer, a “was this helpful?” card with لا / نعم, 
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # Days  ·  *Proposed*
@@ -348,6 +357,7 @@ Question card + DL DayPicker month grid.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # DaysAnswer  ·  *Proposed*
@@ -383,6 +393,7 @@ Date answer.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -422,6 +433,7 @@ Error message = DL Alert (error) + a row of recovery actions as DL CTA Primary X
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -468,6 +480,7 @@ Trailing slot (icon button / action button / logo) and floating label.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # FlightTicketFull  ·  *Proposed*
@@ -504,6 +517,7 @@ Version=Full: countries, flags, duration arc, tags, ribbon, airline group, seats
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -543,6 +557,7 @@ Filters + Flight Ticket (Full) list + show all.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # GenderField  ·  *Proposed*
@@ -577,6 +592,7 @@ Select Card with custom icon (hijab / haji).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -618,6 +634,7 @@ A question that stops the flow: the 72 error mark, the message (Body 1) and one 
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # HotelCard  ·  *Proposed*
@@ -654,6 +671,7 @@ The content (labels, values, images from the CMS) and the container. Colour, typ
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -694,6 +712,7 @@ Filters + Hotel Offer rail + CTA.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # IbanField  ·  *Proposed*
@@ -731,6 +750,7 @@ TextField Action (verify) + Filled-Disabled bank row with logo.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # Liveness  ·  *Proposed*
@@ -766,6 +786,7 @@ Scan Photo + copy + DL Hint warning + CTA.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # Loading  ·  *Proposed*
@@ -799,6 +820,7 @@ Typing / loading state.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -839,6 +861,7 @@ Photo + steps + open-maps select cards.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # LogosGroup  ·  *Proposed*
@@ -873,6 +896,7 @@ Logos Group + Logo Icons + City Logo badge as code.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -914,6 +938,7 @@ Adds Nusuk/User × BG/Transparent, question echo, footer actions and the Nusuk B
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -959,6 +984,7 @@ Question card in the bubble with follow-up DL Buttons outside it (Nusuk), or an 
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # MobileField  ·  *Proposed*
@@ -993,6 +1019,7 @@ Mobile: country code 115 + number (TextField Mobile).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1029,6 +1056,7 @@ Nafath sign-in answer pill with the Nafath logo.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # NationalitySearch  ·  *Proposed*
@@ -1064,6 +1092,7 @@ Search with flag result list (TextField Search + DropdownItem flag).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1103,6 +1132,7 @@ TextField OTP + ResendTimer inside the Question card.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # PassportAttach  ·  *Proposed*
@@ -1138,6 +1168,7 @@ Select Card without radio as the answer (no CTA).
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # PassportNumber  ·  *Proposed*
@@ -1172,6 +1203,7 @@ TextField Input with a trailing camera action.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1209,6 +1241,7 @@ Document preview + Secondary SM / Primary SM.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # PasswordField  ·  *Proposed*
@@ -1243,6 +1276,7 @@ Password field (62), then its Strength Meter: the criteria as DL Checkbox SM, 8 
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1286,6 +1320,7 @@ Chat question card: type row, title, description, back, content slot, one Primar
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # ScreenClosure  ·  *Proposed*
@@ -1325,6 +1360,7 @@ Companion visit notes (Screen closure): gradient header with the bot, a white no
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # SearchChoose  ·  *Proposed*
@@ -1359,6 +1395,7 @@ Single Choose with a search pill and flag or plain options: Search Country and S
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1398,6 +1435,7 @@ Figma icon via FigIcon; one label renders as the 16 description line.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1439,6 +1477,7 @@ Option Cards (Icon with Action) as one radio group: Ivory cards with a Primary X
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # Slots  ·  *Proposed*
@@ -1474,6 +1513,7 @@ Question card + DL PrayCard + DL TimeSlot groups.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1511,6 +1551,7 @@ Date + time answer.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
 
 ---
 
@@ -1560,6 +1601,7 @@ AI Tab Bar: 8 statuses (default, limit, recording, recorded, text, responding, a
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # Text  ·  *Proposed*
@@ -1598,6 +1640,7 @@ Answer text with question echo and “تعديل الإجابة”.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+
 ---
 
 # Voice  ·  *Proposed*
@@ -1634,3 +1677,4 @@ Voice message: the 42 Ink play button and the waveform (bars on Surface/Longing,
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+

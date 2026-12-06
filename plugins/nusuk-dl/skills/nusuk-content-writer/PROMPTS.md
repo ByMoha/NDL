@@ -35,5 +35,13 @@ Ready-to-paste prompts for `nusuk-content-writer`, one for each job it does. Rep
 ### A notification set for a service
 > Using nusuk-content-writer, write the Arabic notification set for [service]: the reminder, the update and the completion message.
 
+### The Nusuk Companion's line
+> Using nusuk-content-writer, write the Nusuk Companion's nudge for [moment] in Arabic and English under the [logistical or transactional] hat: what, when and one action, in one line, with no sale and no urgency. If the moment is spiritual or a rejection, say why it gets no Companion line.
+
 ### Bring a text back to the guide
 > Using nusuk-content-writer, rewrite this text so it follows the Nusuk writing guide, and say what you changed: [text].
+
+## Chains that use it
+
+### A Nusuk Companion moment, end to end
+> Using the Nusuk DL, place the Nusuk Companion moment for [moment] in [service]; write its line with nusuk-content-writer and check it with nusuk-voice-rules; animate its three beats with nusuk-motion; then hand it off with nusuk-feature-handoff.

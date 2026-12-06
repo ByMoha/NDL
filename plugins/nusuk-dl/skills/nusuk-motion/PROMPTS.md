@@ -38,6 +38,9 @@ Ready-to-paste prompts for `nusuk-motion`, one for each job it does. Replace the
 ### Review the motion in a film or prototype
 > Using nusuk-motion, review the motion in [file or link] against the rulebook: silence, dignified worship, the logo, trust, type and Arabic, tempo and Reduce Motion. List each finding with its rule and the fix.
 
+### The Nusuk Companion in motion
+> Using nusuk-motion, animate the Nusuk Companion in [moment]: the nudge entering above the bottom navigation, the hand-off into [service] and the step back to its mark, at M8's tokens, with Reduce Motion, one face from Figma's _Eyes and nothing moving at rest.
+
 ### Browse the catalogue
 > Using nusuk-motion, show me the catalogue entries for [kinetic Arabic type, UI choreography, Nusuk rituals or another family] with their verdicts, and send the gallery page that plays them.
 
@@ -45,3 +48,6 @@ Ready-to-paste prompts for `nusuk-motion`, one for each job it does. Replace the
 
 ### From brief to handoff, with its film
 > Using nusuk-feature-handoff, take [feature] to developer handoff; then, using nusuk-motion, make its 9:16 intro film from the prototype's screens.
+
+### A Nusuk Companion moment, end to end
+> Using the Nusuk DL, place the Nusuk Companion moment for [moment] in [service]; write its line with nusuk-content-writer and check it with nusuk-voice-rules; animate its three beats with nusuk-motion; then hand it off with nusuk-feature-handoff.

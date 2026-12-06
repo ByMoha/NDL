@@ -63,5 +63,14 @@ Six categories: zero, one, two, few (n%100 = 3–10), many (n%100 = 11–99), ot
 ## 8. English
 Plain language, sentence case, Western numerals, comma over 999 (10,000), 12-hour "8 PM". Negative messages go agentless-passive in English too ("Your booking was cancelled", not "We cancelled your booking").
 
+## 9. The Nusuk Companion's lines
+The Nusuk Companion is Nusuk personified (DESIGN.md › M7; the DL's 04-brand › Nusuk Companion). Its words follow every rule above, plus these:
+- **One line, one action, at a flow boundary.** What and when, then one action. No second message, no explanation, no persuasion, no sale. «موعد زيارتك للروضة الشريفة بعد ساعتين» + «عرض الحجز».
+- **Hats set the tone, not the reach.** Logistical (flights, bookings, transport, appointments) may nudge. Spiritual (prayer, athkar, Quran, rites) never initiates: no confirmation request, no praise, no tally («أحسنت، سبّحت 100 مرة» is refused); a ruling is quoted with its source, madhab-neutral. Transactional speaks only where two services collide, and the service's voice leads. Institutional (rejections, failures) has no face: § 1's agentless passive or accountable «نحن» comes from the service, never the Companion consoling. Marketing never reaches into the app.
+- **A hand-off has no narration.** The action opens the service: no «سأنقلك إلى…», no "Taking you to…".
+- **No self-introduction.** It never says «أنا» or gives itself a name in the app; it speaks as Nusuk, under § 1.
+- **Real time only.** A nudge's time is true or left out (§ 2). An opening slot is never a reason for «سارع».
+- **Say which Companion.** In specs, tickets and prompts write «Nusuk Companion» for the character. «مرافق / المرافقين» are people on a booking (§ 7, the glossary), and «الرفيق» is the brand persona's word for the app.
+
 ## Faith content
 Follow nusuk-ux faith-content-rules: emojis follow contextual precedent (don't auto-strip or auto-add); 🕋/🕌 on sacred references are an editorial call, not a blanket rule. Hadith/Quran need the content team's exact approved wording, attribution, and verified per-language translation — never a generated rendering presented as authoritative.

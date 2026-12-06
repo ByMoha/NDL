@@ -4,6 +4,48 @@ For developers and coding agents. Newest first. Figma is the source of truth; re
 
 Sizes are pt on iOS and dp on Android: 1 Figma px = 1 pt = 1 dp; text is sp on Android. The values are also shipped as code: `native/NusukTokens.swift` and `native/NusukTokens.kt`. How to use them: *iOS and Android handoff*.
 
+## 6 December 2026, 21:45 (Chat UI 2.10.0 and 2.11.0: the Companion's bot messages, Screen closure, Search Country and City, the Muslim bot and 16 faces; the Nusuk Companion across the plugin) · DESIGN.md 3.11.0 · tokens 3.12 unchanged
+
+**Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821) (Screen closure 80852:64821 and its icons 80852:64844; Nusuk Bot Messages 80559:28807, 28810, 28813, 28816; Search Country 80867:23484; Search City 80867:23982; Single Choose 80626:36740) · [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=2402-18252) (Nusuk Bot 72465:49 with Type=Muslim 72465:97, _Eyes 72465:56, Companion BG 72494:1237, Nusuk Bot Messages 72526:538, Use Cases 72538:113408).
+
+The Chat UI chat published NusukChat 2.10.0 and then 2.11.0, after the DL Advisor asked it to check the DL files for the Companion, to the design system page and GitHub on 6 December (`UNRELEASED.md`, 21:10 and 21:30). The same evening the DL Advisor asked for the chat to ship, and pointed out that the Nusuk Companion was missing from the prompts and the skills. This release ships both to every output.
+
+### Changed: Nusuk AI chat (NusukChat 2.9.3 → 2.11.0, the Chat UI chat; Proposed lane)
+
+- **BotNote**, the Companion's bot messages, redesigned: insight with a 24 bot and the text in an Ivory bubble (Light Body 2); pill with a 16 bot, an Ivory bubble and Notes 2. No gradient text and no tinted pill. In Figma the edits are not published yet.
+- **ScreenClosure (new):** visit notes under a gradient header with four 44 icons (permit, clock, calendar, person; raster from Figma), then the Ask Nusuk card, marked Proposed in Figma.
+- **SearchChoose (new, an OptionCard variant):** Search Country and Search City, a Single Choose with a 44 search pill that filters the list; country options carry DL Country Flags. Six flags added: Indonesia, Egypt, Pakistan, India, Bangladesh and Turkey.
+- **SingleChoose:** Ivory cards with no shadow and a Primary XS tick-02 on every card; the chosen card keeps Alerts/Surface/Success. New props `search` and `option.flag`.
+- **Breaking:** BookingTicket's `train` status no longer renders (removed in Figma); BotNote's text is no longer gradient-filled.
+- **Bot (2.11.0):** the Companion's DL source is 🧑‍🚀 Nusuk Companion, and 💬 Chat UI keeps copies. New `location: 'muslim'`: an eight-point star in Court Fabrics lavender (#993DF5, glow #CCADEB). New `expression`: one of the 16 `_Eyes` faces, static (`NusukChat.EXPR`). `BotNote` and `ScreenClosure` take the Muslim bot too.
+- 47 exports: 4 DL, 26 variants, 17 new. Open in Figma: F151 to F155, Q-D47 and Q-D48.
+
+### Added: the Nusuk Companion across the plugin (M13 › Concepts follow the skills)
+
+- **04-brand › Nusuk Companion** records the Figma file as read today: Nusuk Bot in three forms (Makkah gold hexagon, Madina green dome, Muslim lavender eight-point star), 16 faces in `_Eyes`, 15 eye shapes, Companion BG, Nusuk Bot Messages, the Companion board and 16 use-case screens. It also says where the Companion shows in the DL (the Nudge, `NusukBot` in SectionHeader, the chat lane's Bot, BotNote and ScreenClosure) and gives the four meanings of «Companion».
+- **Skills:** `nusuk-motion` › references/companion.md (the three beats as motion: nothing moves at rest in the app, no motion on spiritual screens, faces from `_Eyes`); `nusuk-content-writer` › references/companion.md (when it writes a line, under which hat, and how long); `nusuk-voice-rules` › 9 (its lines); `nusuk-visual-system` (never painted into an artwork); `nusuk-feature-handoff` (a Companion block in every handoff that shows it); the `nusuk-dx` glossary (Nusuk Companion beside «the Companion» and «companions»). The DL skill ships the four Companion boards in `reference/brand/`.
+- **Prompts:** six Companion jobs (DL, content writer, voice rules, motion, visual system, handoff) and a chain from placement to handoff: 103 prompts (97 jobs, 6 chains).
+- **Plugin health** fails while a listed cross-skill concept, the Nusuk Companion first, is missing from a skill that owns it or from that skill's prompts.
+- **Motion:** DA02 is shown as *Follower dashed line*. Its preset id `companion` is unchanged and has nothing to do with the Nusuk Companion.
+
+### Changed: documentation and the guide
+
+- The guide's Figma library tab is built from `02-library.md` at each release: it still showed 📅 Date & Time, 🏖️ Travel and November's counts.
+- The guide's link to the prompt library opens it (in 3.10.1 it jumped to the start page); each skill's prompts can be linked as `#ds-pl-<skill>`.
+- The guide's Brand › Nusuk Companion section shows the three forms, where the Companion shows today, the four meanings and its prompts.
+- The guide's developer handoff download is live again: the chat lane's upload at 20:52 had replaced the linked file.
+- Known issues: F149 to F155 and Q-D45 to Q-D49 are new, and FR3 is updated. The component inventory and the library list show the Nusuk Companion file as read today.
+
+### iOS
+
+- **BotNote:** HStack(alignment: .top, spacing: 12) { bot 24; Text(.body2Light).padding(.vertical, 8).padding(.horizontal, 12).background(ivory, in UnevenRoundedRectangle: 4 at the top corner on the bot's side, 8 elsewhere) }. **ScreenClosure:** VStack(spacing: -30) { gradient header; white notes card; Ask card }. **SearchChoose:** a 44 Capsule search field in Ivory that filters the option cards. **Bot, Muslim:** StarShape(points: 8, innerRatio: 0.77, cornerRadius: 4) filled with LinearGradient(#993DF5 → clear) and a 22 pt glow; faces as an enum of two Paths in an 80 × 30 box. All Proposed.
+- **Nusuk Companion:** no new component. Where a screen shows it, it stays still at rest (with Reduce Motion the eyes hold the centre), and its mark is decorative for VoiceOver: the line and the action carry the meaning.
+
+### Android
+
+- **BotNote:** Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) { Bot(24.dp); Text(body2Light, Modifier.background(Ivory, RoundedCornerShape(topStart = 4.dp, topEnd = 8.dp, bottomEnd = 8.dp, bottomStart = 8.dp)).padding(horizontal = 12.dp, vertical = 8.dp)) }. **ScreenClosure:** Column(verticalArrangement = Arrangement.spacedBy((-30).dp)). **SearchChoose:** a 44.dp CircleShape search pill and a filtered LazyColumn. **Bot, Muslim:** a Path from the star's vertices with CornerPathEffect(4.dp), Brush.linearGradient(0xFF993DF5, Transparent) and a shadow; faces as a sealed class of two Paths in an 80 × 30 viewport. All Proposed.
+- **Nusuk Companion:** as on iOS: still at rest, and decorative for TalkBack.
+
 ## 6 December 2026, 11:15 (the prompt library: ready-to-paste prompts for every skill) · DESIGN.md 3.10.1 · tokens 3.12 unchanged
 
 **Figma:** no library file changed. Asked for by the DL Advisor on 6 December: update the documentation, with prompts for each skill of the plugin and each of its jobs.

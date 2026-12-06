@@ -59,6 +59,9 @@ Ready-to-paste prompts for `nusuk-design-language`, one for each job it does. Re
 ### A Nusuk AI chat answer
 > Using the Nusuk DL's chat lane, build the Nusuk AI answer to "[question]": the chat exports for the question and the answer, the AI tab bar, one question per bubble. Say which parts are Proposed.
 
+### Place a Nusuk Companion moment
+> Using the Nusuk DL, decide whether [moment] in [service] is a Nusuk Companion moment: which beat (nudge, hand off or step back), which hat, where it sits (the Nudge above the bottom navigation, a section header's NusukBot, or the chat lane) and which form (Makkah, Madinah or Muslim). Check it against the five things the Companion refuses to be, then build it from DL components.
+
 ### Something the DL doesn't have
 > The Nusuk DL has no component for [need]. Build it as Proposed with DL tokens only, and draft the request: name, need, evidence of reuse, use cases, where not to use it, requirements, accessibility and tokens.
 
@@ -78,3 +81,6 @@ Ready-to-paste prompts for `nusuk-design-language`, one for each job it does. Re
 
 ### A prototype that feels native
 > Build [flow] with the Nusuk DL; then make it feel installed with mobile-native, apple-design and gestures, and review its motion with review-animations.
+
+### A Nusuk Companion moment, end to end
+> Using the Nusuk DL, place the Nusuk Companion moment for [moment] in [service]; write its line with nusuk-content-writer and check it with nusuk-voice-rules; animate its three beats with nusuk-motion; then hand it off with nusuk-feature-handoff.

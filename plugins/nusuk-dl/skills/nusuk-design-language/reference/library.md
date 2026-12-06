@@ -49,7 +49,7 @@ All 32 DL files in the ELM - HUIC Figma organisation. Add the library from Asset
 | [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR) | 10 sets · 57 variants |
 | [🗺️ Map](https://www.figma.com/design/b2qV49cswRJHHiXMzJhaxz) | Map screens and pins |
 | [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU) | Was 🏖️ Travel (same file). 33 sets · 98 variants on two pages, read 5 Dec 2026: [🏖️ Tickets and Reservation](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (17 sets · 50: flights, hotels, from–to, tickets, QR codes, booking slots) and [📅 Date & Time](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72212-11314) (16 sets · 48: day tabs, list of dates, date and time pickers, time slots, Pray Card, Information; replaces the 📅 Date & Time file). The [🪁 E2E Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=72444-16627) page shows the parts in a flow (Hateem) |
-| [Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ) | Companion details · 3 sets |
+| [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ) | 👾 Companion Details: Nusuk Bot (three forms), _Eyes, _Eye, Companion BG, Nusuk Bot Messages, the Companion board and 16 use-case screens; the Companion's DL source (read 6 Dec 2026; 04-brand › Nusuk Companion) |
 
 ## How the libraries depend on each other
 
@@ -59,7 +59,7 @@ Most DL files use components from other DL files, so one publish can leave sever
 2. 🕹️ Buttons, ⚡️ Animation
 3. ‼️ Status Handlers, ⌨️ Inputs, 🧭 Navigation, 🃏 Cards, 🛎️ Notifications, 🔌 Misc, 🎫 Widgets, ⭐️ Rating, ⬇️ Dropdown, ⬆️ Modals, 💬 Chat UI, 🗺️ Map, 🪁 Booking Experience, 🖼️ Visual Assets. These use each other, so go round them until nothing changes; it took four rounds on 15 November.
 4. 💸 Payment, 🎥 Media, 🔦 Tracker, 🛍️ Market (📅 Date & Time is deprecated: do not publish it)
-5. Files that only consume: Templates & Patterns, 🕋 Hajj Theme, 📱 App Assets, Nusuk Companion. Accept their updates; they are not published as libraries.
+5. Files that only consume: Templates & Patterns, 🕋 Hajj Theme, 📱 App Assets, 🧑‍🚀 Nusuk Companion. Accept their updates; they are not published as libraries (🧑‍🚀 Nusuk Companion is the Companion's source all the same, FR2).
 
 Loops to expect: Foundation and Visual Assets / Animation (Foundation's documentation pages); Buttons and Animation (Loading Icon); Inputs and Navigation (File Uploader Sheet and Direction Sheet); Cards, Misc, Chat UI and Widgets.
 

@@ -341,3 +341,12 @@ From this account only (RELEASE.md › 1.7): the DL Advisor's Patterns chat, fol
 - **RTL traps in scaled components.** A DL component scaled inside an RTL page is right-aligned by the browser before the scale applies (the Device drifted 200 px, the QR left its card): wrap it in an absolute, `dir="ltr"`, sized box.
 - **Prototype chrome stays the DL's in films too.** The film kit passed Apple's 9:41 to the DL `Device`; the DL's prototype time is 02:22 with the battery percentage (DL-45), so the kit no longer passes a time.
 - **The design system page is an artifact type now.** It is published as files (`publish_files`, patch mode, `shared_live` public, its title), after `list_files`; the old whole-artifact publish no longer applies.
+
+## Concepts and lanes (6 December 2026, 3.11.0)
+
+- **A concept that runs across skills must reach each of them.** The Nusuk Companion lived only in the DL skill's brand reference; the prompt library mirrors the skills, so it had no prompts, and the motion, writing, voice, visual and handoff skills never mentioned it. The DL Advisor caught it. Plugin health now checks a list of such concepts against every skill that owns one of their surfaces and its prompts (M13 › Concepts follow the skills).
+- **Read the Figma file before documenting a character.** The brand board shows two Companion forms; the Nusuk Companion file has three, with 16 faces and 16 use-case screens. The docs follow Figma and log the difference as a question (Q-D45) instead of picking a side.
+- **One word, four meanings.** «Companion» is the character, people on a booking, the app's persona descriptor and a motion preset id. Write «Nusuk Companion» for the character everywhere a model or a developer will read it.
+- **A lane's push can break the guide's download.** The chat lane uploaded a handoff zip and trashed the one the guide linked (as on 26 November). Every release checks the linked file first (RELEASE.md › 1.8) and ships a fresh one.
+- **Hand-kept copies drift.** The guide's Figma library list was typed in November and still showed 📅 Date & Time and 🏖️ Travel two releases after both changed; it is now generated from `02-library.md` at every build.
+- **A hash link must name its tab.** The guide routes by an anchor's prefix (`ds-`, `cl-`, `nh-`…); the 3.10.1 link `#dsPlT` matched none and sent readers to the start page. Anchors inside a tab take that tab's prefix.

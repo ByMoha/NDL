@@ -35,6 +35,9 @@ Ready-to-paste prompts for `nusuk-voice-rules`, one for each job it does. Replac
 ### Messages about a person
 > Using nusuk-voice-rules, write the lost-and-found messages for a person who was found, not an object, with the reunion wording, in Arabic and English.
 
+### Check Nusuk Companion lines
+> Using nusuk-voice-rules, check these Nusuk Companion lines against the house rules and their hat: [lines]. Flag any second message, narrated hand-off, self-introduction, urgency that isn't real, and praise or a tally on worship.
+
 ## Chains that use it
 
 ### Copy from first draft to string table
@@ -42,3 +45,6 @@ Ready-to-paste prompts for `nusuk-voice-rules`, one for each job it does. Replac
 
 ### A mechanic, judged and then written
 > Using nusuk-dx, decide whether [mechanic] may ship in [feature]; if it may, write its strings with nusuk-ux and check them with nusuk-voice-rules.
+
+### A Nusuk Companion moment, end to end
+> Using the Nusuk DL, place the Nusuk Companion moment for [moment] in [service]; write its line with nusuk-content-writer and check it with nusuk-voice-rules; animate its three beats with nusuk-motion; then hand it off with nusuk-feature-handoff.

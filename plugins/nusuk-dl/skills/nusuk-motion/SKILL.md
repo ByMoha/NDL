@@ -17,7 +17,7 @@ What is here:
 | `templates/` | `feature-intro.html` (five scenes, 9:16) and `grid-reel.html` (2×2 with an end card). Copy, then edit the marked lines. |
 | `examples/` | `golf-carts-intro.html` (Golf Carts v2, 9:16) and `reel-2x2.html` (four services, 16:9). |
 | `motion.css` | The M8 tokens and the in-app patterns for web prototypes, with Reduce Motion. |
-| `references/` | `catalogue.md` (119 motions, verdicts, presets), `rulebook.md`, `in-app.md`, `api.md`, `brief-template.md`, `storyboard-template.md`, `flagship-pack.md`, `qa.md`, `sources.md`. |
+| `references/` | `catalogue.md` (119 motions, verdicts, presets), `rulebook.md`, `in-app.md`, `api.md`, `brief-template.md`, `storyboard-template.md`, `flagship-pack.md`, `qa.md`, `sources.md`, `companion.md` (the Nusuk Companion's three beats as motion). |
 | `tools/` | `build.mjs` (rebuild `nm.js`, the catalogue and the coverage check after editing a preset) and `check.mjs` (builds and seeks every variant, loads every scene). |
 
 ## Choose the route first
@@ -25,6 +25,7 @@ What is here:
 - **Code-rendered film** (this skill): feature intros, grid reels, store previews, internal demos, motion specs. Real DL components, exact tokens, rebuilt in minutes when the design changes.
 - **Crafted flagship** (`references/flagship-pack.md`): the app overview film for launches and events. The pack gives the brief, the storyboard, the shot list with catalogue IDs and what a studio must film or model (live action BR04, 3D OB05, illustration NU07). Code renders an animatic of it first.
 - **In-app motion**: `references/in-app.md` and `motion.css`. Only entries whose *In app* column has a token may ship in the app; everything else is video only.
+- **The Nusuk Companion** (`references/companion.md`), in a film or on a screen: it moves only on its three beats (nudge, hand off, step back), never at rest in the app, never on spiritual screens, and only from Figma's forms and faces.
 
 ## Make a film, in this order
 

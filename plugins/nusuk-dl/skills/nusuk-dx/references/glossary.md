@@ -45,6 +45,7 @@ The distinction matters in practice — the shipped string base carries 36 insta
 |---|---|---|---|
 | The pilgrim, Umrah performer, or visitor | Guest of the Most Merciful | ضيف الرحمن | **Never "user" in direct address** |
 | The Nusuk app | The Companion | الرفيق | The unified descriptor |
+| The character (Nusuk personified) | Nusuk Companion | — | Always the full name in specs, tickets and prompts: bare "Companion" also means the app (above) and people on a booking (below). DESIGN.md › M7 |
 | The app | the app | التطبيق | Never "program" or transliterated "application" in Arabic |
 | People added to a booking | Companions | المرافقين | |
 | Hajj campaign offering | Package | باقة | |

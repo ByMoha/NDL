@@ -34,3 +34,6 @@ Ready-to-paste prompts for `nusuk-visual-system`, one for each job it does. Repl
 
 ### Pick from the library first
 > Which approved Nusuk illustration fits [screen or moment]? Show the two closest, and what would have to change before a new one is painted.
+
+### Keep the Nusuk Companion out of the painting
+> Using nusuk-visual-system, review [artwork or brief] for the Nusuk Companion: it is never painted, given a body or used as decoration in a scene. Say where the screen's own Companion mark sits instead.

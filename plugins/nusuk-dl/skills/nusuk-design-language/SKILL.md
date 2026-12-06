@@ -5,7 +5,7 @@ description: "Nusuk Design Language: use for any Nusuk concept, deck, design, pr
 
 # Nusuk Design Language (DL) · skill
 
-Version 3.10.1 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.11.0 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -203,7 +203,7 @@ If one of these starts to restyle a Nusuk screen, stop, say which skill did it, 
 The chat is one aspect of this skill, a **Proposed lane** of the DL built from Figma [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (7 sets, 54 variants, 3 masters on 17 Nov 2026). Load it for any chat answer, question, AI tab bar, bot, ticket or chat card.
 
 1. **Classify first (§3).** Chat answers are mostly logistics intents: fast, one step, one primary action. A spiritual question gets a calm text answer with its source; the bot never issues rulings (M4).
-2. **Use a chat export before drawing.** `reference/chat/components.md` lists the 41 exports: 4 are DL components as they are, 23 are variants of DL components (ChatMessage, TextField, SelectCard, Chip, TabBar, FlightTicket, OptionCard) and 14 are new. Configure them; don't restyle them.
+2. **Use a chat export before drawing.** `reference/chat/components.md` lists the 47 exports: 4 are DL components as they are, 26 are variants of DL components (ChatMessage, TextField, SelectCard, Chip, TabBar, FlightTicket, OptionCard) and 17 are new. Configure them; don't restyle them.
 3. **Values come from DL tokens.** The only exceptions are the proposed `chat-*` tokens in `reference/chat/tokens.proposed.json`; never add a raw value.
 4. **One question per bubble, one bubble per answer.** A question is a Question container with its own primary Button MD; suggestions are Chips (or DL Button MD with `buttons: true`). Once answered, the question bubble is dismissed and the answer becomes one user bubble with the question as its header row (pass `question` on the answer) and "Edit answer". Replies to suggestions after a result have no header (M9C).
 5. **Load order in code:** `tokens.css` → `bundle.css` → `nk-chat.tokens.css` → `nk-chat.css`, then React 18 → `bundle.js` → `nk-chat.js`. `NusukChat.setLang('en')` for English; Arabic is the default.
@@ -215,11 +215,12 @@ The chat is one aspect of this skill, a **Proposed lane** of the DL built from F
 |---|---|
 | `GETTING-STARTED.md` | Someone asks how to install, share, use or update this skill |
 | `reference/prompts.md` | Which skill fits a task, and a ready-to-paste prompt for each of its jobs |
+| `reference/brand/companion-*.jpg` | The four Nusuk Companion boards (position, behaviour, hats, look): read them before placing or describing the Companion; `reference/brand.md` › Nusuk Companion has its Figma sets |
 | `LEARNINGS.md` | Changing the DL, reading the Figma library, accepting library updates, releasing, or asking what is still broken |
 | `reference/templates/index.json`, `reference/templates/contracts/<id>.json` | Designing or reviewing a screen of a known kind (§8) |
 | `reference/patterns-index.json` | Choosing the layout pattern for a space |
 | `reference/templates-and-patterns.md`, `reference/template-contracts.md` | The method for templates and patterns, and the full text of every contract |
-| `reference/chat/README.md`, `reference/chat/components.md`, `reference/chat/` | The Nusuk AI chat (Proposed lane, NusukChat 2.8.5): how to use it, the 41 exports with their Figma nodes and DL parents, code, proposed tokens, icons and manifest; every card in `reference/chat/cards.md`, every chat migration in `reference/chat/migrations.json`; the rules are DESIGN.md › M9C |
+| `reference/chat/README.md`, `reference/chat/components.md`, `reference/chat/` | The Nusuk AI chat (Proposed lane, NusukChat 2.11.0): how to use it, the 47 exports with their Figma nodes and DL parents, code, proposed tokens, icons and manifest; every card in `reference/chat/cards.md`, every chat migration in `reference/chat/migrations.json`; the rules are DESIGN.md › M9C |
 | `reference/known-issues.md` | A value looks wrong: it may be a logged Figma defect that code copies on purpose |
 | `reference/component-inventory.md`, `reference/library.md` | Finding a Figma set, its variants, or a library file key |
 | `reference/native/NusukTokens.swift`, `reference/native/NusukTokens.kt`, `reference/native/tokens-native.json`, `reference/native-handoff.md` | Any iOS or Android work: the tokens as Swift and Kotlin constants, the name map, units and the pull-request checks |

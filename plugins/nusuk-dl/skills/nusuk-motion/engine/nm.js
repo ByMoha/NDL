@@ -1017,7 +1017,7 @@
     },
   });
 
-  // DA02 a dashed companion line (planned vs actual)
+  // DA02 Follower dashed line (planned vs actual). The id 'companion' is the reel's name for the line, not the Nusuk Companion
   NM.def('companion', {
     family: 'Data', entries: ['DA02'], variants: ['below', 'above'],
     defaults: { mode: 'below', dur: 1.8, gap: 0.08, lag: 0.15, dash: T.smoke },

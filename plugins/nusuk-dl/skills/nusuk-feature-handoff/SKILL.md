@@ -101,6 +101,19 @@ Sections: status tiles and a "not ready to build from" banner while blockers are
 - **Native notes**: write the iOS column with `swift-ios-skills` when it is installed (`ios-localization` for right-to-left and String Catalogs, `ios-accessibility`, `swiftui-navigation`, `swiftui-liquid-glass`, `activitykit` for Live Activities such as PrayerLiveActivity, `widgetkit`) and `figma-swiftui` for Figma to SwiftUI; values come from `NusukTokens.swift` / `NusukTokens.kt` and DESIGN.md M11, never from those skills. Say in the handoff which ones were used.
 - **Figma leg**: when the user wants frames, load the Figma skills and push the agreed screens with DL library components; otherwise state that the handoff has no Figma frames yet.
 
+## A Nusuk Companion moment
+
+When the feature shows the Nusuk Companion (DESIGN.md › M7; the DL's 04-brand › Nusuk Companion), the handoff gives it its own block, and the gaps questionnaire asks what the brief leaves open:
+
+- **Beat**: nudge, hand off or step back. Anything else belongs to the service.
+- **Hat**: logistical, spiritual, transactional, institutional or marketing, and what the hat allows (a spiritual or institutional moment has no nudge; marketing never reaches the app).
+- **Place**: the Nudge above the bottom navigation, `NusukBot` at the end of a section header, or the chat lane (Proposed). Never a floating bubble or a launcher.
+- **Form and face**: Makkah, Madinah or Muslim (Q-D45), and the `_Eyes` face, from 🧑‍🚀 Nusuk Companion (in code, the chat lane's `Bot` `location` and `expression`); still at rest (`nusuk-motion` › references/companion.md).
+- **The hand-off**: the deep link, the service it opens and the state it fills, so the service speaks next in its own voice.
+- **Step back**: when it leaves (the moment is no longer true, or the guest is inside the service).
+- **Words**: one line and one action, Arabic first, from `nusuk-content-writer` and checked with `nusuk-voice-rules` › 9.
+- **iOS and Android**: where it sits, the analytics event for its action, Reduce Motion, and VoiceOver and TalkBack (the mark is decorative; the line and the action carry the meaning).
+
 ## Keeping it current
 
 When the user says answers are in: read them (`db_list` / `db_query` on the questionnaire), then

@@ -26,6 +26,10 @@ Match the actual reference blue across dark cores, midtones and pale washes; nev
 
 A blue-tone-only correction changes hue/chroma while preserving light/dark values, white balance, composition and detail. Preserve an accepted palette through unrelated edits. Use the [colour procedure](references/colour.md) for a requested numerical blue match; painting, spatial changes and value edits require the image tool.
 
+## The Nusuk Companion is not painted
+
+The Nusuk Companion (Nusuk personified, DESIGN.md › M7) comes only from its Figma vectors: 🧑‍🚀 Nusuk Companion's Nusuk Bot forms (Makkah gold hexagon, Madinah green dome, Muslim lavender star, Q-D45) and `_Eyes` faces. Never paint it into an artwork, give it a body, make it a guide figure in a sacred scene, or use it as decoration: it refuses to be a mascot or a spiritual guide. A scene that needs Nusuk's presence leaves room for the screen's own Companion mark instead.
+
 ## Creation and refinement
 
 Use built-in Imagegen for raster painting, with the references attached. Never paint from text alone: a text-only generator (Figma's `generate_image` is one) never sees the library, so when no tool that takes the references is available, say so and ask for one, such as Weave linked to Figma, instead of falling back (27 November 2026). Assign references clear roles: painting/palette, exact edit target and necessary subject geometry. For a continuation, preserve the selected crop, pose, scale and layout unless a change is requested. Reconstructing from scratch changes the painting rather than the agreed composition.

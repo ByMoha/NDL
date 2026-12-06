@@ -211,7 +211,7 @@ The date and time sets below are read from 🪁 Booking Experience › 📅 Date
 | Manasek | 3 | Topic [Hajj, Rawdah, Umrah] | Figma only |
 | Start Journey | 3 | Size [SM, LR, XS]: SM is Start Journey Animated, XS three tiles, LR a section title over three cards. Re-read 14 Nov 2026 (F21) | StartJourney (`size`) |
 | Start Journey Animated | 3 | Status [Haj, Umrah, Rawdah] (Figma spells Haj), on `_Master Icon Card` | StartJourney (`size="sm"`, `journey`) |
-| Nusuk Bot, Nusuk (Makkah, Madina), Nusuk (12 states) | 18 | Companion character states | Figma only |
+| Nusuk Companion: Nusuk Bot, _Eyes, _Eye, Companion BG, Nusuk Bot Messages | 41 | Nusuk Bot Type [Makkah, Madina, Muslim] · _Eyes Expression [Neutral, Smile, Calm, Unsure, Thinking, Look Up, Look Down, Expression10] × Turn (16) · _Eye Shape (15) · Companion BG Type (3) · Bot Messages (4: Makkah and Madinah, insight and pill). Read 6 Dec 2026 (was 18: Nusuk Bot, Nusuk (Makkah, Madina), Nusuk (12 states)); the file is not published (FR2) | Code: the chat lane's Bot (three forms, 16 expressions, NusukChat 2.11.0), BotNote and ScreenClosure; the DL's NusukBot (Makkah, Madina) (F149, FR3) |
 
 ## Foundations and assets
 

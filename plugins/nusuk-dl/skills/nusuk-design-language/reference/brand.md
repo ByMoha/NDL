@@ -113,7 +113,32 @@ Nusuk personified. Not a mascot beside the platform and not an assistant above i
 | Institutional: rejections, failures, declines | Present only | No | No | No | An accountable "we". No face on a rejection, no consolation that reads as dismissive |
 | Marketing: campaigns, offers, discovery | No | No | No | No | Fullest on social and owned channels; no in-app reach at any tier. One campaign in-app makes every nudge it ever sent suspect |
 
-Two forms: Makkah (gold) and Madinah (green), with a small set of expressions. The components live in the *Nusuk Companion* file. In the DL, the Nudge above the bottom navigation is the Companion's nudge: one line, one action, never a promotion.
+**Forms and faces (Figma, read 6 December 2026).** The components live in the DL file [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=2402-18252), page 👾 Companion Details. It is the Companion's source in the DL; 💬 Chat UI keeps copies (FR3), and the file is not published as a library yet (FR2).
+
+| Set | What it holds | Node |
+|---|---|---|
+| Nusuk Bot | Three forms, 80 × 90: Makkah (gold hexagon), Madina (green dome), Muslim (eight-point star in Court Fabrics lavender, #993DF5) | `72465:49` |
+| _Eyes | 16 faces: Neutral, Smile, Calm, Unsure, Thinking, Look Up and Look Down, turned left, front, right, up or down (one is still named Expression10) | `72465:56` |
+| _Eye | The 15 eye shapes the faces are built from | `72492:65` |
+| Companion BG | The glow behind each form: Makkah, Madina, Muslim | `72494:1237` |
+| Nusuk Bot Messages | Four messages: Makkah and Madinah, insight and pill; no Muslim message yet (F154). 💬 Chat UI keeps a copy (FR3) | `72526:538` |
+| Companion board | The nine gaze directions and the expressions (smiling, calm, unsure, thinking, idle) in all three forms | `72493:1115` |
+| Use Cases | 16 screens with the Companion in place: Tawaf, Explore Rawdah, Traffic state, Build Your Own, Fajr (three), a live notification, Thikr, Quran, Marketplace cart, Tracking order, Nusuk AI, the welcome screen, Rawdah landing and a Rawdah booking awaiting confirmation | `72538:113408` |
+
+The brand board (*companion-shape*) shows the Makkah and Madinah forms. Figma adds the Muslim form, which the use cases put on daily-worship screens (Fajr, Thikr, Quran) and on Nusuk AI (Q-D45). In code the chat lane's `Bot` draws all three forms and the 16 faces (`expression`, NusukChat 2.11.0); the DL's `NusukBot` in SectionHeader draws Makkah and Madinah (F149).
+
+**Where it shows in the DL.**
+- The Nudge above the bottom navigation is the Companion's nudge: one line, one action, never a promotion.
+- `NusukBot` in a SectionHeader's end slot is the Companion as identity (Makkah or Madinah by `location`).
+- In the Nusuk AI chat lane (Proposed, M9C): the Bot mark, its insight and pill messages (`BotNote`), and the visit notes that close a screen (`ScreenClosure`), whose Ask Nusuk card hands off to the chat (Q-D46, Q-D48).
+
+**Say which Companion you mean.** The word names four things in Nusuk:
+- **Nusuk Companion**: the character. Write the full name in docs, prompts and tickets.
+- **companions** (مرافق، المرافقين): people added to a booking. Never «Member» (nusuk-dx glossary).
+- **The Companion** (الرفيق): the brand persona's descriptor for the app.
+- **`companion`**: a motion preset id in `nusuk-motion` (a dashed line that follows another line), shown as *Follower dashed line*. It has nothing to do with the character.
+
+**Who carries it.** Every skill that owns one of its surfaces: the DL skill (rules, this section), `nusuk-content-writer` and `nusuk-voice-rules` (its lines by hat), `nusuk-motion` (the three beats as motion), `nusuk-visual-system` (never painted into an artwork), `nusuk-feature-handoff` (the Companion checklist), `nusuk-dx` (the glossary), and the prompt library (M13 › Concepts follow the skills).
 
 ## Imagery
 

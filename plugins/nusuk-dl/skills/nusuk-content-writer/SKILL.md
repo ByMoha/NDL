@@ -19,6 +19,7 @@ description: "كاتب محتوى نسك الرسمي. استخدم هذا ال�
 2. **`references/writing-rules.md`** — القواعد النحوية والإملائية والأسلوبية
 3. **`references/content-types.md`** — ضوابط وأمثلة لكل نوع محتوى
 4. **`references/terminology.md`** — المصطلحات المعتمدة والمحظورة
+5. **`references/companion.md`** — Nusuk Companion: متى يكتب سطرًا، وبأي دور، وبأي طول (اقرأه قبل كتابة أي سطر له)
 
 هذه الملفات هي مرجعك الوحيد. لا تخترع قواعد خارجها.
 

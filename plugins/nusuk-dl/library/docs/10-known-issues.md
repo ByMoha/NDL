@@ -240,7 +240,7 @@ A read of the DL library files on 11 November 2026, before the Nusuk AI chat joi
 |---|---|
 | FR1 | Edits not published yet in 15 files: 🕹️ Buttons (Animated Forms CTA), ⬇️ Dropdown list (Dropdown item, List Screen), 📻 Switches, Checkbox and Radio (all 5 sets), 🃏 Cards (Media Cards, Cards Slider, Leaderboard, Bento Grid, Cards List), 🛍️ Market (8 sets), ⬆️ Modals & Sheets (4), 🛎️ Notifications (7), 👩🏻‍💻 Avatar, ⭐️ Rating & CSAT (9), 🎫 Widgets (5), 💸 Payment (3), 🎥 Media (15), 💬 Chat UI (AI Tab Bar, AI Chat Messages, Booking_Ticket) 🗺️ Map (4) and 🖼️ Visual Assets (Nusuk Visuals, Mosque, Nusuk Illustrations). Code follows the published version until they are published |
 | FR2 | Not published at all: 🏖️ Travel › Hotel Offer, 🃏 Cards › Quote Widget, ⭐️ Rating & CSAT › Customer Feedback, 🛎️ Notifications › LiveActivity and LiveActivity/LockScreen/Athkar, and the 3 sets of Nusuk Companion |
-| FR3 | Two sets named Nusuk Bot: 💬 Chat UI (2 variants, published) and Nusuk Companion (4 variants, not published). One should be the source |
+| FR3 | Two sets named Nusuk Bot: 💬 Chat UI (2 variants, published) and Nusuk Companion (4 variants, not published). One should be the source (6 Dec 2026, NusukChat 2.11.0: 🧑‍🚀 Nusuk Companion is the source and code follows it; 💬 Chat UI still keeps local copies (80559:*) instead of instances, which can drift) |
 | FR4 | Superseded on 12 November 2026 (R2): fields are radius 18 (Radius/MD). On 11 November they were 14 (Radius/S); the DL said 12. Select cards and day tabs are still drawn without a radius variable |
 | FR5 | Hint has a fifth type, Success, with the `clapping-02` icon (⌨️ Inputs › Hint). Added to the coded Hint. Figma Hint and Info use `information-circle` and Warning uses `spam`; the coded Hint still shows the generic `info` and `alert` icons |
 | FR6 | New sets not in the coded DL yet: ⌨️ Inputs › Error Messages Content (23 validation messages), 🛍️ Market › Product Size Options (11), ⭐️ Rating & CSAT › Product Review Card and Total Review Card, 🎥 Media › Live, Reel and Articles sets, 🛎️ Notifications › Dynamic Island and Live Activity sets |
@@ -572,3 +572,23 @@ The DL Advisor made 🪁 Booking Experience (the file was 🏖️ Travel) the so
 | # | Question | Why it matters |
 |---|---|---|
 | Q-D44 | Hateem Flow (⠏ Patterns, Proposed) is the flow for every ticket and permit booking, but its review-and-confirm step, with a price breakdown that can read zero, has no template contract: date-slot's rule 5 says the Primary «continues to the summary», and no contract draws that summary. A 21st contract, or a state of booking-details? | Without a contract each service draws the confirm step its own way, and a free booking can read as not yet confirmed |
+
+## Chat UI and the Nusuk Companion (6 December 2026)
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F149 | 🧑‍🚀 Nusuk Companion › Nusuk Bot has three forms (Makkah, Madina, Muslim) and the brand board two. In code the chat lane's `Bot` draws all three since NusukChat 2.11.0, while the DL's `NusukBot` (SectionHeader's end slot) draws Makkah and Madinah | `NusukBot` takes the Muslim vector from the chat lane's `Bot` (same Figma source) once Q-D45 names its screens; until then it keeps two |
+| F150 | 🧑‍🚀 Nusuk Companion names: the sample board is a section named «Compnanion», one face is still «Expression10», the messages are «Property 1=Default» and «Variant2» to «Variant4», and «Nusuk Bot» and «Nusuk Bot Messages» are set names 💬 Chat UI's copies use too (FR3) | Docs call the section the Companion board; code names the faces and messages by what they show (`NusukChat.EXPR`, insight and pill) |
+| F151 | 💬 Chat UI › Search Country: the chosen card (مصر) has no fill, while Search City and Single Choose use Alerts/Surface/Success | Code follows Search City and Single Choose |
+| F152 | 💬 Chat UI › the search pill uses Buttons/Surface/Reject (#F5F5F5), which is not in the DL token export | Code uses Surface/02 Ivory, which has the same value |
+| F153 | 💬 Chat UI › Screen closure icons are raster image fills (six variants: permit, clock, Time, Location, calendar, person) | Code ships four PNGs from Figma (`chat/assets/closure/`); vector or Hugeicons versions would scale and take the theme |
+| F154 | 🧑‍🚀 Nusuk Companion › Nusuk Bot Messages has Makkah and Madinah variants only; there is no Muslim message | Code: `BotNote` takes `location: 'muslim'` with the Muslim bot and the same bubble (NusukChat 2.11.0) |
+| F155 | 🧑‍🚀 Nusuk Companion › Nusuk Bot: Type=Madina and Type=Muslim pin a theme mode while Type=Makkah uses fixed hex | Code draws each as Figma does; one approach would let all three follow the theme |
+
+| # | Question | Why it matters |
+|---|---|---|
+| Q-D45 | The Muslim form (eight-point star in Court Fabrics lavender) is in 🧑‍🚀 Nusuk Companion, in the chat's code (NusukChat 2.11.0) and in the use cases on daily-worship screens (Fajr, Thikr, Quran) and on Nusuk AI, but not on the brand board. On which screens does it belong, and does the brand board add it? | It decides the third mark in the DL's NusukBot (F149) and the brand board |
+| Q-D46 | Nusuk Companion › Use Cases › Nusuk AI shows the Companion's face as the chat's welcome, and 💬 Chat UI's bot messages are called the Companion's. The brand rule says the Companion refuses to be a chat assistant. Is the face in the chat identity (present everywhere as identity) or the assistant itself? | It decides how Claude places the Companion on chat screens, and whether the chat's bot is the Companion at all |
+| Q-D47 | Search Country and Search City use Secondary ticks on unchosen cards; Single Choose uses Primary on every card. Which rule? | Two looks for one control in one chat |
+| Q-D48 | Screen closure's Ask Nusuk card is labelled Proposed in Figma. Accept it, as the Companion's hand-off to the chat? | Until then the card stays behind `ask` and Proposed |
+| Q-D49 | May the Nusuk Companion's eyes move at rest in the app? The chat lane's `Bot` defaults to `motion: "live"` (idle glances and blinks); M8 allows a resting loop only for a wait | A face that never rests is a loop on every screen it sits on. Until answered, `nusuk-motion` › companion.md keeps app screens `static` with one gaze when new content arrives; prototypes and films may keep `live` |

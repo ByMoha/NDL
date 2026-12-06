@@ -35,6 +35,9 @@ Ready-to-paste prompts for `nusuk-feature-handoff`, one for each job it does. Re
 ### Handoff sections for one screen
 > Using nusuk-feature-handoff, write for the [screen]: the acceptance criteria (Given / When / Then), the API contract with a sample payload, the analytics events, and the string table (key, Arabic, English, notes).
 
+### Hand off a Nusuk Companion moment
+> Using nusuk-feature-handoff, write the handoff block for the Nusuk Companion moment in [service]: beat, hat, place, form and face, the deep link and the state it fills, when it steps back, its Arabic and English line, and the iOS and Android notes. Mark anything Proposed.
+
 ### The answers are in
 > The answers to the [feature] questionnaire are in. Using nusuk-feature-handoff, replace the assumptions in the handoff with the decisions, record the approved platform-level answers in the register, and update the prototype where an answer changes it.
 
@@ -42,3 +45,6 @@ Ready-to-paste prompts for `nusuk-feature-handoff`, one for each job it does. Re
 
 ### From brief to handoff, with its film
 > Using nusuk-feature-handoff, take [feature] to developer handoff; then, using nusuk-motion, make its 9:16 intro film from the prototype's screens.
+
+### A Nusuk Companion moment, end to end
+> Using the Nusuk DL, place the Nusuk Companion moment for [moment] in [service]; write its line with nusuk-content-writer and check it with nusuk-voice-rules; animate its three beats with nusuk-motion; then hand it off with nusuk-feature-handoff.

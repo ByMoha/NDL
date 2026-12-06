@@ -570,7 +570,7 @@
   {
    "id": "DA02",
    "family": "Data and charts",
-   "name": "Companion dashed line",
+   "name": "Follower dashed line",
    "t": "0:57.8–0:58.8",
    "what": "A dashed line follows the main line at a set gap.",
    "ms": "same timing as DA01",
@@ -579,7 +579,7 @@
     "below"
    ],
    "verdict": "use",
-   "nusuk": "Planned vs actual route or time.",
+   "nusuk": "Planned vs actual route or time. The preset id is `companion` (the line's name in the reel); it has nothing to do with the Nusuk Companion.",
    "inapp": "video only"
   },
   {
