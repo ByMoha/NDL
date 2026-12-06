@@ -73,6 +73,13 @@
   --nkc-scan-face: #EBD4AD;                                             /* Scan Photo face fill start. */
   --nkc-scan-glow: drop-shadow(0 0 5px rgba(245, 177, 61, .9)) drop-shadow(0 0 10px rgba(245, 177, 61, .6)); /* Scan Photo corner glow (two Figma drop shadows, 10.5 / 21). */
   --nkc-scan-line-glow: drop-shadow(0 0 5px rgba(245, 177, 61, .9));
+
+  /* ---- Screen closure and search (Figma 6 Dec 2026) ---- */
+  --nkc-search-height: 44px;            /* Search pill, Search Country / City */
+  --nkc-closure-icon: 44px;             /* Screen closure icons (image fills) */
+  --nkc-closure-overlap: -30px;         /* " Visit Notes" vertical gap −30 */
+  --nkc-closure-head-shadow: -6px 6px 30px rgba(0, 0, 0, .05); /* _NoticeBar Master drop shadow */
+  --nkc-flag-h: 18px;                   /* DL Country Flags 24×18 */
 }
 /* Dark themes: effects that sit on surfaces flip to light */
 [data-theme$="-dark"] {

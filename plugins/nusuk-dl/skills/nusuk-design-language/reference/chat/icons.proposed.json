@@ -1,5 +1,5 @@
 {
- "format": "NDL HI map: name → { vb, p } (paste into components/bundle.js `var HI`)",
+ "format": "NusukDL HI map: name → { vb, p } (paste into components/bundle.js `var HI`)",
  "date": "2026-11-12",
  "icons": {
   "earth": {

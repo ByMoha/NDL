@@ -4,10 +4,10 @@
  "namespace": "NusukChat",
  "status": "proposed",
  "date": "2026-11-12",
- "updated": "2026-11-26",
+ "updated": "2026-12-06",
  "counts": {
-  "variant": 25,
-  "new": 16,
+  "variant": 26,
+  "new": 17,
   "dl": 4
  },
  "components": [
@@ -484,7 +484,7 @@
    "status": "new",
    "dlTarget": null,
    "group": "Nusuk AI",
-   "summary": "Nusuk Bot message (insight / pill) with gradient text.",
+   "summary": "Nusuk Bot message (Companion): insight (bot 24, Ivory bubble, Light Body 2) or pill (bot 16, Ivory bubble, Notes 2). Gradient text and pill tint removed in Figma 6 Dec 2026.",
    "figma": {
     "file": "b2JRq5iuFo8rvl354ggpjR",
     "library": "💬 Chat UI",
@@ -497,7 +497,7 @@
     }
    },
    "props": "location · variant: \"insight\"|\"pill\" · text · motion · bot?: false (drops the bot when a Nusuk message follows)",
-   "builtWith": "Light/Body/Two gradient text (black → text-link | alerts-text-success → #666) · Regular/Notes/One · pill tint shade-5 gold / #E4FBEA green"
+   "builtWith": "Ivory bubble (Surface/02 Ivory), Light/Body/Two or Regular/Notes/Two in Text/Heading · was: Light/Body/Two gradient text (black → text-link | alerts-text-success → #666) · Regular/Notes/One · pill tint shade-5 gold / #E4FBEA green"
   },
   {
    "name": "Bot",
@@ -797,7 +797,7 @@
    "status": "new",
    "dlTarget": null,
    "group": "Cards",
-   "summary": "Booking_Ticket (4 statuses).",
+   "summary": "Booking_Ticket (3 statuses: Umrah packages, flight, Rawdah). Train removed in Figma 6 Dec 2026.",
    "figma": {
     "file": "b2JRq5iuFo8rvl354ggpjR",
     "library": "💬 Chat UI",
@@ -806,11 +806,10 @@
      "Umrah Packages": "80632:38115",
      "Flight Ticket": "80632:38117",
      "Rawdah Permit": "80632:38119",
-     "Train": "80632:38121",
      "Master": "80632:38068"
     }
    },
-   "props": "status: \"umrah\"|\"flight\"|\"rawdah\"|\"train\" · onOpen",
+   "props": "status: \"umrah\"|\"flight\"|\"rawdah\" · onOpen (Train removed in Figma 6 Dec 2026)",
    "builtWith": "Nusuk Bot 36 · DL Chips (pending/success/default) · NusukChat.LogosGroup (code) · CTA Primary SM icon-only arrow-left-02"
   },
   {
@@ -879,7 +878,7 @@
    "status": "variant",
    "dlTarget": "OptionCard",
    "group": "Nusuk AI",
-   "summary": "Option Cards (Icon with Action) as one radio group; the chosen card takes Alerts/Surface/Success and a green action (12 Nov 2026).",
+   "summary": "Option Cards (Icon with Action) as one radio group: Ivory cards with a Primary XS tick-02; the chosen card takes Alerts/Surface/Success (Figma 6 Dec 2026). Optional search pill.",
    "figma": {
     "file": "b2JRq5iuFo8rvl354ggpjR",
     "library": "💬 Chat UI",
@@ -888,8 +887,46 @@
      "Variant": "80626:36740"
     }
    },
-   "props": "type · typeIcon · title · options: [{icon, title}] · selected · onConfirm(option, i)",
-   "builtWith": "Question card · DL Option Cards (Icon with Action) · Alerts/Surface/Success · Buttons Green · DL Button Primary MD"
+   "props": "type · typeIcon · title · options: [{icon | flag, title}] · selected · search? (placeholder; adds the filter pill) · onConfirm(option, i)",
+   "builtWith": "Question card · DL Option Cards (Icon with Action), Surface/02 Ivory · Alerts/Surface/Success when chosen · DL CTA Primary XS icon-only tick-02 · DL Button Primary MD"
+  },
+  {
+   "name": "SearchChoose",
+   "code": "NusukChat.SearchChoose",
+   "status": "variant",
+   "dlTarget": "OptionCard",
+   "group": "Nusuk AI",
+   "summary": "Single Choose with a search pill and flag or plain options: Search Country and Search City presets. Figma 6 Dec 2026.",
+   "figma": {
+    "file": "b2JRq5iuFo8rvl354ggpjR",
+    "library": "💬 Chat UI",
+    "component": "Search Country / Search City (Single Choose with search)",
+    "nodes": {
+     "Search Country": "80867:23484",
+     "Search City": "80867:23982"
+    }
+   },
+   "props": "kind: \"country\"|\"city\" · any SingleChoose prop (options, selected, search, onConfirm)",
+   "builtWith": "Search pill: Buttons/Surface/Reject, radius full, 44 high, padding 0/20, Regular/Body/Two + search-01 20 · DL Country Flags 24×18 · DL CTA XS tick-02: Primary when chosen, Secondary otherwise · DL Button Primary MD"
+  },
+  {
+   "name": "ScreenClosure",
+   "code": "NusukChat.ScreenClosure",
+   "status": "new",
+   "dlTarget": null,
+   "group": "Nusuk AI",
+   "summary": "Companion visit notes (Screen closure): gradient header with the bot, a white notes card with 44 image icons, and the Ask Nusuk card (Proposed in Figma). Figma 6 Dec 2026.",
+   "figma": {
+    "file": "b2JRq5iuFo8rvl354ggpjR",
+    "library": "💬 Chat UI",
+    "component": "Screen closure (Companion visit notes)",
+    "nodes": {
+     "Screen closure": "80852:64821",
+     "Screen closure icons": "80852:64844"
+    }
+   },
+   "props": "content?: {lead, title, items: [{icon: permit|clock|calendar|person, text}]} · ask?: false | {title, sub, questions[], help} · onAsk(text, i) · onHelp · location · motion",
+   "builtWith": "Header: _NoticeBar Master, gradient Surface/shade 2 → Surface/Screen BK, radius 18/18/0/0, padding 18/18/48/18, bot 38, Regular/Notes/One Alerts/Text/Reject + Regular/Body/Two · Notes: Surface/01 White, radius 18, padding 26/18/32/18, gap 18, items gap 12, Regular/Body/Two Text/Content, 1px Ivory divider · Ask Nusuk (Proposed): Body 1, Notes 1 Text/Note, DL CTA Secondary XS ×3, DL CTA Secondary MD Icon=Left customer-support"
   }
  ]
 }

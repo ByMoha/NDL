@@ -1,17 +1,17 @@
 # BookingTicket  ·  *Proposed*
 
-Booking_Ticket (4 statuses).
+Booking_Ticket (3 statuses: Umrah packages, flight, Rawdah). Train removed in Figma 6 Dec 2026.
 
 **Status:** Proposed as a new DL component.  
-**Figma source:** 💬 Chat UI › Booking_Ticket — Umrah Packages `80632:38115` · Flight Ticket `80632:38117` · Rawdah Permit `80632:38119` · Train `80632:38121` · Master `80632:38068`.  
+**Figma source:** 💬 Chat UI › Booking_Ticket — Umrah Packages `80632:38115` · Flight Ticket `80632:38117` · Rawdah Permit `80632:38119` · Master `80632:38068`.  
 **Code today:** `NusukChat.BookingTicket` in nk-chat.js (built with: Nusuk Bot 36 · DL Chips (pending/success/default) · NusukChat.LogosGroup (code) · CTA Primary SM icon-only arrow-left-02).
 
 ## Props
 
 | Prop | Notes |
 |---|---|
-| `status` | "umrah"\|"flight"\|"rawdah"\|"train" |
-| `onOpen` |  |
+| `status` | "umrah"\|"flight"\|"rawdah" |
+| `onOpen` | (Train removed in Figma 6 Dec 2026) |
 
 ## Use
 

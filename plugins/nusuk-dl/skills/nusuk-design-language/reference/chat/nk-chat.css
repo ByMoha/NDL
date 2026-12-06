@@ -22,12 +22,13 @@
 
 /* Nusuk Bot Messages */
 .nkc-note { display: flex; align-items: center; }
-.nkc-note.insight { gap: var(--space-nr); padding: 0 var(--space-nr); }
-.nkc-note.insight .nkc-note-text { flex: 1; margin: 0; font: var(--nkc-type-body-2-light); background: linear-gradient(to right, var(--text-heading) 0%, var(--nkc-note-accent) 41.3%, var(--text-note) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nkc-note.insight { align-items: flex-start; gap: var(--space-sm); padding: 0 var(--space-nr); }
+.nkc-note.insight .nkc-note-text { flex: 1; margin: 0; padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-xs); border-start-start-radius: var(--radius-xxs); background: var(--surface-02-ivory); font: var(--nkc-type-body-2-light); color: var(--text-heading); text-align: start; }
 .nkc-note.makkah  { --nkc-note-accent: var(--text-link); --nkc-note-tint: var(--alerts-surface-gold); }
 .nkc-note.madinah { --nkc-note-accent: var(--alerts-text-success); --nkc-note-tint: var(--nkc-note-tint-madinah); }
-.nkc-note.pill { align-self: flex-start; gap: var(--space-xs); padding: var(--space-xxs) var(--space-xs); border-radius: var(--radius-full); background: linear-gradient(110deg, transparent 36.6%, var(--surface-01-white) 79.8%), var(--nkc-note-tint); }
-.nkc-note.pill .nkc-note-text { margin: 0; font: var(--nkc-type-notes-1-regular); color: var(--text-heading); }
+/* Pill (Figma 6 Dec 2026): no outer tint; padding 4/18, gap 8, Ivory bubble 4/8, radius 18/4/8/18 */
+.nkc-note.pill { align-self: flex-start; gap: var(--space-xs); padding: var(--space-xxs) var(--space-nr); }
+.nkc-note.pill .nkc-note-text { margin: 0; padding: var(--space-xxs) var(--space-xs); background: var(--surface-02-ivory); border-start-start-radius: var(--radius-xxs); border-start-end-radius: var(--radius-md); border-end-start-radius: var(--radius-xs); border-end-end-radius: var(--radius-md); font: var(--nkc-type-notes-2-regular); color: var(--text-heading); }
 
 /* ---- Avatar (DL _Avatar_Master, XS 24, Ink) ---- */
 .nkc-avatar { width: var(--dimension-md); height: var(--dimension-md); border-radius: var(--radius-full); background: var(--surface-10-ink); display: grid; place-items: center; flex: none; box-shadow: var(--shadow-xs); color: var(--surface-01-white); }
@@ -376,10 +377,39 @@
 
 /* Style=Single Choose (80626:36740), 12 November 2026: DL Option Cards as one radio group */
 .nkc-choices { display: flex; flex-direction: column; gap: var(--space-xs); }
-.nkc-choice { max-width: none; min-height: 0; font: inherit; text-align: start; cursor: pointer; border: 0; } /* Option Card (Icon with Action): white with Glass/Full, no line — 66 high (Figma 19 Nov) */
+.nkc-choices-list { display: flex; flex-direction: column; gap: var(--space-xs); }
+/* Option Card (Icon with Action), Figma 6 Dec 2026: Surface/02 Ivory, no shadow or line; chosen = Alerts/Surface/Success */
+.nkc-choice { max-width: none; min-height: 0; font: inherit; text-align: start; cursor: pointer; border: 0; background: var(--surface-02-ivory); box-shadow: none; }
 .nkc-choice.on { background: var(--alerts-surface-success); }
-.nkc-choice-go { width: var(--button-height-xs); height: var(--button-height-xs); border-radius: var(--radius-full); display: grid; place-items: center; background: var(--button-secondary-surface); color: var(--button-secondary-content); }
-.nkc-choice.on .nkc-choice-go { background: var(--button-green-surface); color: var(--button-green-content); }
+.nkc-choice .lead .nkc-flag { width: var(--dimension-md); height: var(--nkc-flag-h); }
+/* DL CTA XS icon-only tick-02: Primary (Single Choose); Secondary until chosen in the search presets */
+.nkc-choice-go { width: var(--button-height-xs); height: var(--button-height-xs); border-radius: var(--radius-full); display: grid; place-items: center; background: var(--button-primary-surface); color: var(--button-primary-content); }
+.nkc-choice-go.secondary { background: var(--button-secondary-surface); color: var(--button-secondary-content); }
+/* Search pill: Buttons/Surface/Reject (#F5F5F5, same as Surface/02 Ivory; no DL token yet), radius full, 44 high, padding 0/20 */
+.nkc-choice-search { display: flex; align-items: center; gap: var(--space-xs); height: var(--nkc-search-height); padding: 0 var(--space-md); border-radius: var(--radius-full); background: var(--surface-02-ivory); color: var(--icons-black); }
+.nkc-choice-search input { flex: 1; min-width: 0; border: 0; background: none; outline: none; color: var(--text-heading); font: var(--nkc-type-body-2-regular); }
+.nkc-choice-search input::placeholder { color: var(--text-note); }
+.nkc-choice-search:focus-within { box-shadow: 0 0 0 var(--border-thick) var(--surface-10-ink); }
+.nkc-choice-none { margin: 0; padding: var(--space-sm) 0; color: var(--text-note); text-align: center; }
+
+/* Screen closure — Companion visit notes (80852:64821, Figma 6 Dec 2026) */
+.nkc-sclose { display: flex; flex-direction: column; padding: 0 var(--space-xs); }
+.nkc-sclose-head { display: flex; align-items: flex-start; gap: var(--space-nr); padding: var(--space-nr) var(--space-nr) var(--space-xxl); border-radius: var(--radius-md) var(--radius-md) 0 0; background: linear-gradient(180deg, var(--surface-shade-2), var(--surface-screen-bk)); box-shadow: var(--nkc-closure-head-shadow); }
+.nkc-sclose-htxt { flex: 1; display: flex; flex-direction: column; gap: var(--space-sm); }
+.nkc-sclose-lead { margin: 0; font: var(--nkc-type-notes-1-regular); color: var(--alerts-text-reject); }
+.nkc-sclose-title { margin: 0; font: var(--nkc-type-body-2-regular); color: var(--text-heading); }
+.nkc-sclose-notes { list-style: none; margin: var(--nkc-closure-overlap) 0 0; display: flex; flex-direction: column; gap: var(--space-nr); padding: var(--space-lr) var(--space-nr) var(--space-xl); border-radius: var(--radius-md); background: var(--surface-01-white); box-shadow: var(--shadow-01); position: relative; }
+.nkc-sclose.has-ask .nkc-sclose-notes { border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.nkc-sclose-item { display: flex; align-items: flex-start; gap: var(--space-sm); }
+.nkc-sclose-item p { flex: 1; margin: 0; padding-bottom: var(--space-nr); border-bottom: var(--border-thin) solid var(--surface-02-ivory); font: var(--nkc-type-body-2-regular); color: var(--text-content); }
+.nkc-sclose-item:last-child p { padding-bottom: 0; border-bottom: 0; }
+.nkc-sclose-ic { width: var(--nkc-closure-icon); height: var(--nkc-closure-icon); flex: none; }
+.nkc-sclose-ask { display: flex; align-items: flex-start; gap: var(--space-nr); padding: var(--space-lr) var(--space-nr); border-top: var(--border-thin) solid var(--surface-02-ivory); border-radius: 0 0 var(--radius-md) var(--radius-md); background: var(--surface-01-white); box-shadow: var(--shadow-01); position: relative; }
+.nkc-sclose-acol { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--space-nr); }
+.nkc-sclose-atxt h3 { margin: 0; color: var(--text-heading); }
+.nkc-sclose-atxt p { margin: var(--space-xxs) 0 0; color: var(--text-note); }
+.nkc-sclose-qs { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.nkc-sclose-help > * { width: 100%; }
 
 /* 2.8.5 · Avatar grouping (thread 56b0e6d5): in a run of Nusuk messages only the last one shows the bot.
    Native: pass bot:false to every Nusuk item except the last. Web: put .nkc-thread on the thread and it is automatic. */

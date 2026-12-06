@@ -2,8 +2,7 @@
 
 Every chat card in one file; search `# <Name>`. One file per card in the GitHub repo (chat/cards/) and the developer package.
 
-Contents: AddedNationalities · Badge · BookingTicket · BorderNumber · Bot · BotNote · Chips · Closure · Days · DaysAnswer · ErrorMsg · Fld · FlightTicketFull · FlightsSelection · GenderField · GeneralError · HotelCard · HotelChoose · IbanField · Liveness · Loading · LocationGuide · LogosGroup · Message · Mixed · MobileField · NafathAnswer · NationalitySearch · Otp · PassportAttach · PassportNumber · PassportPreview · PasswordField · Question · SelCard · SingleChoose · Slots · SlotsAnswer · TabBar · Text · Voice
-
+Contents: AddedNationalities · Badge · BookingTicket · BorderNumber · Bot · BotNote · Chips · Closure · Days · DaysAnswer · ErrorMsg · Fld · FlightTicketFull · FlightsSelection · GenderField · GeneralError · HotelCard · HotelChoose · IbanField · Liveness · Loading · LocationGuide · LogosGroup · Message · Mixed · MobileField · NafathAnswer · NationalitySearch · Otp · PassportAttach · PassportNumber · PassportPreview · PasswordField · Question · ScreenClosure · SearchChoose · SelCard · SingleChoose · Slots · SlotsAnswer · TabBar · Text · Voice
 
 ---
 
@@ -39,7 +38,6 @@ Removable chips with flags (Button Secondary XS icon-left today).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -77,23 +75,22 @@ Status mark at the top of a chat bubble: success rosette, failure triangle, aler
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # BookingTicket  ·  *Proposed*
 
-Booking_Ticket (4 statuses).
+Booking_Ticket (3 statuses: Umrah packages, flight, Rawdah). Train removed in Figma 6 Dec 2026.
 
 **Status:** Proposed as a new DL component.  
-**Figma source:** 💬 Chat UI › Booking_Ticket — Umrah Packages `80632:38115` · Flight Ticket `80632:38117` · Rawdah Permit `80632:38119` · Train `80632:38121` · Master `80632:38068`.  
+**Figma source:** 💬 Chat UI › Booking_Ticket — Umrah Packages `80632:38115` · Flight Ticket `80632:38117` · Rawdah Permit `80632:38119` · Master `80632:38068`.  
 **Code today:** `NusukChat.BookingTicket` in nk-chat.js (built with: Nusuk Bot 36 · DL Chips (pending/success/default) · NusukChat.LogosGroup (code) · CTA Primary SM icon-only arrow-left-02).
 
 ## Props
 
 | Prop | Notes |
 |---|---|
-| `status` | "umrah"\|"flight"\|"rawdah"\|"train" |
-| `onOpen` |  |
+| `status` | "umrah"\|"flight"\|"rawdah" |
+| `onOpen` | (Train removed in Figma 6 Dec 2026) |
 
 ## Use
 
@@ -112,7 +109,6 @@ Booking_Ticket (4 statuses).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -148,7 +144,6 @@ Select Card without radio + dependent input.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -190,16 +185,15 @@ Nusuk Bot avatar, Makkah / Madinah, live eyes. Figma section is “Beta – Do N
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # BotNote  ·  *Proposed*
 
-Nusuk Bot message (insight / pill) with gradient text.
+Nusuk Bot message (Companion): insight (bot 24, Ivory bubble, Light Body 2) or pill (bot 16, Ivory bubble, Notes 2). Gradient text and pill tint removed in Figma 6 Dec 2026.
 
 **Status:** Proposed as a new DL component.  
 **Figma source:** 💬 Chat UI › Nusuk Bot Messages — Default (Makkah insight) `80559:28807` · Variant3 (Madinah insight) `80559:28810` · Variant2 (Makkah pill) `80559:28813` · Variant4 (Madinah pill) `80559:28816`.  
-**Code today:** `NusukChat.BotNote` in nk-chat.js (built with: Light/Body/Two gradient text (black → text-link | alerts-text-success → #666) · Regular/Notes/One · pill tint shade-5 gold / #E4FBEA green).
+**Code today:** `NusukChat.BotNote` in nk-chat.js (built with: Ivory bubble (Surface/02 Ivory), Light/Body/Two or Regular/Notes/Two in Text/Heading · was: Light/Body/Two gradient text (black → text-link | alerts-text-success → #666) · Regular/Notes/One · pill tint shade-5 gold / #E4FBEA green).
 
 ## Props
 
@@ -228,7 +222,6 @@ Nusuk Bot message (insight / pill) with gradient text.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -269,7 +262,6 @@ Follow-up actions: a wrapping row of DL CTA Primary SM with a trailing arrow (Fi
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -315,7 +307,6 @@ Closing message: the answer, a “was this helpful?” card with لا / نعم, 
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # Days  ·  *Proposed*
@@ -355,7 +346,6 @@ Question card + DL DayPicker month grid.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # DaysAnswer  ·  *Proposed*
@@ -391,7 +381,6 @@ Date answer.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -431,7 +420,6 @@ Error message = DL Alert (error) + a row of recovery actions as DL CTA Primary X
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -478,7 +466,6 @@ Trailing slot (icon button / action button / logo) and floating label.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # FlightTicketFull  ·  *Proposed*
@@ -515,7 +502,6 @@ Version=Full: countries, flags, duration arc, tags, ribbon, airline group, seats
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -555,7 +541,6 @@ Filters + Flight Ticket (Full) list + show all.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # GenderField  ·  *Proposed*
@@ -590,7 +575,6 @@ Select Card with custom icon (hijab / haji).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -632,7 +616,6 @@ A question that stops the flow: the 72 error mark, the message (Body 1) and one 
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # HotelCard  ·  *Proposed*
@@ -669,7 +652,6 @@ The content (labels, values, images from the CMS) and the container. Colour, typ
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -710,7 +692,6 @@ Filters + Hotel Offer rail + CTA.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # IbanField  ·  *Proposed*
@@ -748,7 +729,6 @@ TextField Action (verify) + Filled-Disabled bank row with logo.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # Liveness  ·  *Proposed*
@@ -784,7 +764,6 @@ Scan Photo + copy + DL Hint warning + CTA.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # Loading  ·  *Proposed*
@@ -818,7 +797,6 @@ Typing / loading state.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -859,7 +837,6 @@ Photo + steps + open-maps select cards.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # LogosGroup  ·  *Proposed*
@@ -894,7 +871,6 @@ Logos Group + Logo Icons + City Logo badge as code.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -936,7 +912,6 @@ Adds Nusuk/User × BG/Transparent, question echo, footer actions and the Nusuk B
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -982,7 +957,6 @@ Question card in the bubble with follow-up DL Buttons outside it (Nusuk), or an 
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # MobileField  ·  *Proposed*
@@ -1017,7 +991,6 @@ Mobile: country code 115 + number (TextField Mobile).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -1054,7 +1027,6 @@ Nafath sign-in answer pill with the Nafath logo.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # NationalitySearch  ·  *Proposed*
@@ -1090,7 +1062,6 @@ Search with flag result list (TextField Search + DropdownItem flag).
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -1130,7 +1101,6 @@ TextField OTP + ResendTimer inside the Question card.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # PassportAttach  ·  *Proposed*
@@ -1166,7 +1136,6 @@ Select Card without radio as the answer (no CTA).
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # PassportNumber  ·  *Proposed*
@@ -1201,7 +1170,6 @@ TextField Input with a trailing camera action.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -1239,7 +1207,6 @@ Document preview + Secondary SM / Primary SM.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # PasswordField  ·  *Proposed*
@@ -1274,7 +1241,6 @@ Password field (62), then its Strength Meter: the criteria as DL Checkbox SM, 8 
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -1318,6 +1284,79 @@ Chat question card: type row, title, description, back, content slot, one Primar
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
+---
+
+# ScreenClosure  ·  *Proposed*
+
+Companion visit notes (Screen closure): gradient header with the bot, a white notes card with 44 image icons, and the Ask Nusuk card (Proposed in Figma). Figma 6 Dec 2026.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › Screen closure (Companion visit notes) — Screen closure `80852:64821` · Screen closure icons `80852:64844`.  
+**Code today:** `NusukChat.ScreenClosure` in nk-chat.js (built with: Header: _NoticeBar Master, gradient Surface/shade 2 → Surface/Screen BK, radius 18/18/0/0, padding 18/18/48/18, bot 38, Regular/Notes/One Alerts/Text/Reject + Regular/Body/Two · Notes: Surface/01 White, radius 18, padding 26/18/32/18, gap 18, items gap 12, Regular/Body/Two Text/Content, 1px Ivory divider · Ask Nusuk (Proposed): Body 1, Notes 1 Text/Note, DL CTA Secondary XS ×3, DL CTA Secondary MD Icon=Left customer-support).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `content` | optional {lead, title, items: [{icon: permit\|clock\|calendar\|person, text}]} |
+| `ask` | optional false \| {title, sub, questions[], help} |
+| `onAsk` | (text, i) |
+| `onHelp` |  |
+| `location` |  |
+| `motion` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+---
+
+# SearchChoose  ·  *Proposed*
+
+Single Choose with a search pill and flag or plain options: Search Country and Search City presets. Figma 6 Dec 2026.
+
+**Status:** Proposed as a variant / prop of DL **OptionCard**.  
+**Figma source:** 💬 Chat UI › Search Country / Search City (Single Choose with search) — Search Country `80867:23484` · Search City `80867:23982`.  
+**Code today:** `NusukChat.SearchChoose` in nk-chat.js (built with: Search pill: Buttons/Surface/Reject, radius full, 44 high, padding 0/20, Regular/Body/Two + search-01 20 · DL Country Flags 24×18 · DL CTA XS tick-02: Primary when chosen, Secondary otherwise · DL Button Primary MD).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `kind` | "country"\|"city" |
+| `any` | SingleChoose prop (options, selected, search, onConfirm) |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
 ---
 
@@ -1358,16 +1397,15 @@ Figma icon via FigIcon; one label renders as the 16 description line.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # SingleChoose  ·  *Proposed*
 
-Option Cards (Icon with Action) as one radio group; the chosen card takes Alerts/Surface/Success and a green action (12 Nov 2026).
+Option Cards (Icon with Action) as one radio group: Ivory cards with a Primary XS tick-02; the chosen card takes Alerts/Surface/Success (Figma 6 Dec 2026). Optional search pill.
 
 **Status:** Proposed as a variant / prop of DL **OptionCard**.  
 **Figma source:** 💬 Chat UI › AI Chat Messages › Style=Single Choose — Variant `80626:36740`.  
-**Code today:** `NusukChat.SingleChoose` in nk-chat.js (built with: Question card · DL Option Cards (Icon with Action) · Alerts/Surface/Success · Buttons Green · DL Button Primary MD).
+**Code today:** `NusukChat.SingleChoose` in nk-chat.js (built with: Question card · DL Option Cards (Icon with Action), Surface/02 Ivory · Alerts/Surface/Success when chosen · DL CTA Primary XS icon-only tick-02 · DL Button Primary MD).
 
 ## Props
 
@@ -1376,8 +1414,9 @@ Option Cards (Icon with Action) as one radio group; the chosen card takes Alerts
 | `type` |  |
 | `typeIcon` |  |
 | `title` |  |
-| `options` | [{icon, title}] |
+| `options` | [{icon \| flag, title}] |
 | `selected` |  |
+| `search` | optional (placeholder; adds the filter pill) |
 | `onConfirm` | (option, i) |
 
 ## Use
@@ -1397,7 +1436,6 @@ Option Cards (Icon with Action) as one radio group; the chosen card takes Alerts
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -1435,7 +1473,6 @@ Question card + DL PrayCard + DL TimeSlot groups.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # SlotsAnswer  ·  *Proposed*
@@ -1472,7 +1509,6 @@ Date + time answer.
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-
 
 ---
 
@@ -1522,7 +1558,6 @@ AI Tab Bar: 8 statuses (default, limit, recording, recorded, text, responding, a
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # Text  ·  *Proposed*
@@ -1561,7 +1596,6 @@ Answer text with question echo and “تعديل الإجابة”.
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
-
 ---
 
 # Voice  ·  *Proposed*
@@ -1598,4 +1632,3 @@ Voice message: the 42 Ink play button and the waveform (bars on Surface/Longing,
 ## You provide
 
 The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
-

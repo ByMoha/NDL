@@ -429,7 +429,7 @@ Load when: choosing or configuring a component. Each component card in the desig
 - **Prototype chrome:** StatusBar (02:22 with the battery percentage), HomeIndicator and **Device**, the iPhone frame every coded prototype sits in (27 Nov, DL-45). Native apps draw none of them.
 - **Features:** PaymentDetails, SoundPlayer, ChatMessage, StepCard, QRCodeStatus, DetailsListItem, StartJourney, PrayerLiveActivity, MapPin.
 - **Market (🛍️ Market library, new 10 November):** 15 public sets and 5 private in Figma on 17 November (was 17 public: Breathing Effect left the file and Select Location became a set); not coded yet apart from the shared parts above (see Market below).
-- **Nusuk AI chat (Proposed lane, 11 November 2026; counts of 26 November):** 45 exports from 💬 Chat UI in `chat/` (NusukChat 2.9.3, 1 December: loads `window.NDL`; 2.9.2, 26 November: eight container states with Mixed, follow-ups as DL CTA Primary, General Error, Loading Text, tab bar Actions, Badge and Closure): 4 DL, 25 variants of ChatMessage, TextField, SelectCard, Chip, TabBar, FlightTicket and OptionCard, and 16 new (Bot, BotNote, Badge, GeneralError, BookingTicket, LogosGroup, HotelCard and the chat answers). Every value comes from a DL token except the 54 proposed `chat-*` values in `tokens.proposed.json`. A chat component becomes DL when its Figma set is published and the DL Manager accepts its card; M9C lists the Figma source and status of each.
+- **Nusuk AI chat (Proposed lane, 11 November 2026; counts of 26 November):** 45 exports from 💬 Chat UI in `chat/` (NusukChat 2.10.0, 6 December: Companion bot messages, Screen closure, Search Country and City; 2.9.3, 1 December: loads `window.NDL`; 2.9.2, 26 November: eight container states with Mixed, follow-ups as DL CTA Primary, General Error, Loading Text, tab bar Actions, Badge and Closure): 4 DL, 25 variants of ChatMessage, TextField, SelectCard, Chip, TabBar, FlightTicket and OptionCard, and 16 new (Bot, BotNote, Badge, GeneralError, BookingTicket, LogosGroup, HotelCard and the chat answers). Every value comes from a DL token except the 54 proposed `chat-*` values in `tokens.proposed.json`. A chat component becomes DL when its Figma set is published and the DL Manager accepts its card; M9C lists the Figma source and status of each.
 - **Patterns and templates:** see M9P.
 
 ### Cross-cutting logic
@@ -1468,7 +1468,7 @@ Load when: designing, reviewing or building anything in the Nusuk AI chat: answe
 The chat UI built from Figma 💬 Chat UI is now part of the Nusuk DL as a **Proposed lane**. Figma stays the source of truth (DL-01). A chat component moves from Proposed to DL when its Figma set is published and the DL Manager accepts its card.
 
 - **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR), plus the DL files it draws from (table below).
-- **Code:** `chat/nk-chat.js`, `chat/nk-chat.css` and `chat/nk-chat.tokens.css` (NusukChat 2.9.3, on DL 3.10). They load after `tokens.css` and `components/bundle.css` / `bundle.js`. Arabic is the default; `NusukChat.setLang('en')` switches the built-in labels to English. `Chips` and `ErrorMsg` show each follow-up as a DL CTA Primary (SM in Default, XS in Error; `kind` and `size` to change) with a trailing arrow-right-02 that mirrors in RTL, as Figma has had since 23 November 2026; `chip: true` keeps the old White LR chip.
+- **Code:** `chat/nk-chat.js`, `chat/nk-chat.css` and `chat/nk-chat.tokens.css` (NusukChat 2.10.0, on DL 3.10). They load after `tokens.css` and `components/bundle.css` / `bundle.js`. Arabic is the default; `NusukChat.setLang('en')` switches the built-in labels to English. `Chips` and `ErrorMsg` show each follow-up as a DL CTA Primary (SM in Default, XS in Error; `kind` and `size` to change) with a trailing arrow-right-02 that mirrors in RTL, as Figma has had since 23 November 2026; `chip: true` keeps the old White LR chip.
 - **Live gallery:** the *Nusuk Chat UI — preview per state* artifact (gallery, playground, handoff guide).
 - **17 November 2026 (NusukChat 2.8.0, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252)):** 💬 Chat UI still has 7 sets, 54 variants and 3 masters, all mapped. The chat now follows the DL 3.10 library it draws from: SelCard is the DL Select Card (radius 14, white with an Ivory line and `shadow-os`, title 14 over description 16, no radio; a group is a `radiogroup`), suggestion chips take `chip-padding-lr` and `chip-padding-icon-lr`, and the AI Tab Bar input and round buttons are Glass BG (Default, Glass On) with Shadows › OS. Breaking: SelCard's `radio` prop is gone.
 - **17 November 2026, afternoon (NusukChat 2.8.1, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252)):** on a user message, the Nusuk Bot beside the echoed question is now a 12 × 14 mark with no eyes (was the 24 × 27 bot with eyes), 12 from the question; user bubbles are 9 shorter (User/BG 463, User/Transparent 178). Code: `Bot` takes `eyes: false`. Nothing else in the file changed (7 sets, 54 variants, 3 masters).
@@ -1483,6 +1483,7 @@ The chat UI built from Figma 💬 Chat UI is now part of the Nusuk DL as a **Pro
 - **25 November 2026 (NusukChat 2.9.1, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80840-63916)):** a new Badge (success rosette, failure triangle, alert hexagon; light and dark, 50 × 50) sits first in the chat bubble, coded as `NusukChat.Badge` and `Question` `badge`. In Figma the solid variants still carry Color=Light and Status=Faliure, and alert-02 is 38.
 - **26 November 2026 (NusukChat 2.9.2, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80835-63106)):** closing message (Style=Clouser): the answer, a “was this helpful?” card in Ivory with نعم / لا as Primary SM buttons, then follow-ups outside the bubble with a Body 1 lead; no time or actions under it. Coded as `NusukChat.Closure`. thumbs-down is missing from the DL icon set.
 - **1 December 2026 (NusukChat 2.9.3):** the chat loads the DL as `window.NDL`, the library's new name (DL-47); nothing else changed.
+- **6 December 2026 (NusukChat 2.10.0, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821)):** the Companion's bot messages are redesigned (insight: 24 bot, text in an Ivory bubble, Light Body 2; pill: 16 bot, Ivory bubble, Notes 2; no gradient, no tint). New Screen closure (`NusukChat.ScreenClosure`): visit notes under a gradient header, four 44 icons, and an Ask Nusuk card marked Proposed. New Search Country / Search City (`NusukChat.SearchChoose`): Single Choose with a 44 search pill and DL Country Flags. Single Choose cards are Ivory with a Primary XS tick-02. Booking_Ticket Train is removed.
 - **Skill:** the `nusuk-design-language` skill carries this lane in `reference/chat/` (README, component table, code, proposed tokens and icons, manifest, cards, migrations). Load it with this module.
 - **Decided:** 11 November 2026, by the DL Advisor: merge as a Proposed lane, and take every value from a DL file before proposing a new one.
 
@@ -1554,7 +1555,9 @@ The proposed tokens are component sizes (5, 9, 15, 40, 56, 62, 72, 76, 86, 100, 
 | SingleChoose | OptionCard | 💬 Chat UI › AI Chat Messages (`Style=Single Choose`), using 🃏 Cards › Option Cards (Icon with Action) | Edits not published |
 | TabBar | TabBar | 💬 Chat UI › AI Tab Bar (7 statuses) | Edits not published |
 | Bot | new | 💬 Chat UI › Nusuk Bot (and `_Eyes`) | Published |
-| BotNote | new | 💬 Chat UI › Nusuk Bot Messages | Published |
+| BotNote | new | 💬 Chat UI › Nusuk Bot Messages | Edits not published (redesigned 6 Dec 2026) |
+| ScreenClosure | new | 💬 Chat UI › Screen closure (+ Screen closure icons) | Edits not published; Ask Nusuk card is Proposed |
+| SearchChoose | OptionCard | 💬 Chat UI › Search Country, Search City | Edits not published |
 | BookingTicket | new | 💬 Chat UI › Booking_Ticket | Edits not published |
 | HotelCard | new | 🏖️ Travel › Hotel Offer | Not published |
 | FlightTicketFull | FlightTicket | 🏖️ Travel › Flight Ticket (Version=Full) | Published |
@@ -1562,7 +1565,7 @@ The proposed tokens are component sizes (5, 9, 15, 40, 56, 62, 72, 76, 86, 100, 
 | PackageCard, Packages | MediaCard | 🃏 Cards › Media Cards | Edits not published |
 | NafathAnswer, NationalityRow, SkipNafath | new / Button | 💬 Chat UI screen frames, 🕹️ Buttons › CTA | Frames (no set) / Published |
 
-Ready for the DL Manager now (Figma source published): Fld, AddedNationalities, FlightTicketFull, LogosGroup, Bot, BotNote, SkipNafath, NationalityRow. Everything else waits for its Figma publish.
+Ready for the DL Manager now (Figma source published): Fld, AddedNationalities, FlightTicketFull, LogosGroup, Bot, SkipNafath, NationalityRow. Everything else waits for its Figma publish.
 
 #### Files in this folder
 

@@ -1,6 +1,6 @@
 # Nusuk AI chat · a skill aspect of the Nusuk DL
 
-**Version:** NusukChat 2.9.3 on DL 3.10 (1 December 2026, the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (7 sets, 55 variants, 3 masters)
+**Version:** NusukChat 2.10.0 on DL 3.10 (6 December 2026: Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (7 sets, 55 variants, 3 masters)
 
 ## When to open this folder
 Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot, OTP, password, mobile, gender, passport, border number, IBAN, face scan), the AI tab bar (default, text, typing, recording, recorded, responding, limit reached), the Nusuk Bot and its notes, booking tickets, hotel and flight cards, location guides and option lists.
@@ -36,6 +36,14 @@ Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot,
 <script src="components/bundle.js"></script>
 <script src="chat/nk-chat.js"></script>
 ```
+
+## Companion and search (2.10.0, 6 December)
+- **Nusuk Bot Messages (redesign, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80559-28807)):** `BotNote` insight has a 24 bot, gap 12 and the text in a Surface/02 Ivory bubble (padding 8/12, radius 8 with a 4 corner beside the bot, Light/Body/Two, Text/Heading). Pill has a 16 bot, padding 4/18, gap 8 and an Ivory bubble (padding 4/8, radius 18/4/8/18, Regular/Notes/Two). The gradient text and the tinted pill are gone.
+- **New · Screen closure ([Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821), 80852:64821):** `NusukChat.ScreenClosure`, the Companion's visit notes: a gradient header (Surface/shade 2 → Surface/Screen BK, radius 18/18/0/0) with the 38 bot, a Notes 1 lead in Alerts/Text/Reject and a Body 2 title; a white notes card that overlaps it by 30, with four 44 image icons (`assets/closure/*.png`, from Screen closure icons 80852:64844; call `NusukChat.setAssetBase`) and an Ivory line under each item but the last; then the Ask Nusuk card (Proposed in Figma) with three Secondary XS suggestions and a Secondary MD customer-support button.
+- **New · Search Country / Search City ([Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80867-23484), 80867:23484, 80867:23982):** `NusukChat.SearchChoose` (`kind: 'country' | 'city'`), Single Choose with a 44 search pill that filters the list; country cards carry DL Country Flags (Indonesia, Egypt, Pakistan, India, Bangladesh and Turkey are new in `FLAGS`).
+- **Single Choose:** Ivory cards, a Primary XS tick-02 on every card, green when chosen; `search` and `option.flag` are new props.
+- **Booking ticket:** Train is removed in Figma, so `status: 'train'` is gone.
+- **Open:** the chosen Egypt card in Search Country has no fill (the build uses Alerts/Surface/Success); tick style differs between Single Choose (Primary) and the search variants (Secondary until chosen); Buttons/Surface/Reject has no DL token (Surface/02 Ivory has the same value); Ask Nusuk is Proposed; the closure icons are raster. Migration `migrations/2026-12-06-nusuk-chat-companion-closure-search.json`.
 
 ## NDL (2.9.3, 1 December)
 - The chat loads the DL as `window.NDL`, the library's new name (DESIGN.md 3.9.0, DL-47). Nothing else changed: same exports, same props, same look. Load `components/bundle.js` from DESIGN.md 3.9.0 or later before `nk-chat.js`.

@@ -1512,5 +1512,75 @@
    "removed": []
   },
   "breaking": []
+ },
+ "2026-12-06-nusuk-chat-companion-closure-search.json": {
+  "date": "2026-12-06",
+  "name": "NusukChat 2.10.0: Companion bot messages, Screen closure, Search Country and City",
+  "status": "proposed",
+  "figma": "https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821",
+  "source": "The DL Advisor's update to 💬 Chat UI and the Nusuk Companion on 6 December 2026: Nusuk Bot Messages redesign, a new Screen closure (visit notes), Search Country and Search City, Single Choose restyle, and Booking_Ticket Train removed.",
+  "chat": {
+   "version": {
+    "from": "2.9.3",
+    "to": "2.10.0"
+   },
+   "added": [
+    {
+     "component": "ScreenClosure",
+     "figma": {
+      "Screen closure": "80852:64821",
+      "Screen closure icons": "80852:64844"
+     },
+     "what": "Visit notes: header (_NoticeBar Master, gradient Surface/shade 2 → Surface/Screen BK, radius 18/18/0/0, padding 18/18/48/18, bot 38 + Regular/Notes/One in Alerts/Text/Reject + Regular/Body/Two), a white notes card overlapping it by 30 (radius 18, padding 26/18/32/18, gap 18; items gap 12, 44 image icon, Regular/Body/Two Text/Content, 1px Ivory line under all but the last), then the Ask Nusuk card (Proposed: bot 38, Body 1 title, Notes 1 Text/Note subtitle, three Secondary XS suggestions, Secondary MD customer-support button)."
+    },
+    {
+     "component": "SearchChoose",
+     "figma": {
+      "Search Country": "80867:23484",
+      "Search City": "80867:23982"
+     },
+     "what": "Single Choose with a search pill (Buttons/Surface/Reject, radius full, 44 high, padding 0/20, Regular/Body/Two + search-01 20) that filters the list. Country options carry DL Country Flags 24×18. The tick is Secondary XS until the card is chosen, then Primary."
+    }
+   ],
+   "changed": [
+    {
+     "component": "BotNote",
+     "change": "Insight: bot 24 (was 38), gap 12, text in a Surface/02 Ivory bubble (padding 8/12, radius 8 with the bot-side top corner 4), Light/Body/Two in Text/Heading; gradient text removed. Pill: bot 16, padding 4/18, gap 8, Ivory bubble padding 4/8, radius 18/4/8/18, Regular/Notes/Two; tinted pill background removed."
+    },
+    {
+     "component": "SingleChoose",
+     "change": "Option cards are Surface/02 Ivory with no shadow; every card has a Primary XS icon-only tick-02 (was Secondary arrow-back, green tick when chosen); the chosen card keeps Alerts/Surface/Success. New props search and option.flag."
+    },
+    {
+     "component": "Flag",
+     "change": "Adds Indonesia, Egypt, Pakistan, India, Bangladesh and Turkey from DL Country Flags."
+    }
+   ],
+   "removed": [
+    {
+     "component": "BookingTicket",
+     "what": "status train (80632:38121) — removed from Booking_Ticket in Figma."
+    }
+   ]
+  },
+  "openDL": [
+   "Figma: the chosen card in Search Country (مصر) has no fill, while Search City and Single Choose use Alerts/Surface/Success. Code follows the latter.",
+   "Figma: Search Country/City use Secondary ticks on unchosen cards; Single Choose uses Primary on every card. Pick one rule.",
+   "Tokens: Buttons/Surface/Reject (#F5F5F5) is not in the DL token export; the search pill uses Surface/02 Ivory, which has the same value.",
+   "Figma: the Ask Nusuk card is labelled Proposed; it needs DL review before it ships.",
+   "Figma: Screen closure icons are raster image fills (6 variants: permit, clock, Time, Location, calendar, person); vector or Hugeicons versions would scale and theme."
+  ],
+  "native": {
+   "ios": "ScreenClosure: VStack(spacing: -30) { header (LinearGradient shade2→screenBk, radius top 18, padding 18/18/48/18, HStack(spacing 18){ bot 38; VStack(spacing 12){ Text(.notes1).foreground(alertsTextReject); Text(.body2) } }); notes card (white, radius 18, padding 26/18/32/18, VStack(spacing 18) { HStack(spacing 12){ Image 44; Text(.body2) } + Divider(ivory) }) ; askCard }. SearchChoose: TextField in a 44 capsule (ivory) filtering a List of option cards.",
+   "android": "ScreenClosure: Column { Box(Brush.verticalGradient(shade2, screenBk), RoundedCornerShape(18,18,0,0)).padding(18,18,18,48) { Row(spacedBy 18) { Bot(38); Column(spacedBy 12) { Text(notes1, alertsTextReject); Text(body2) } } }; Card(offset y=-30, white, 18) { Column(padding 26/18/32/18, spacedBy 18) { Row(spacedBy 12) { Image(44); Text(body2) } } }; AskCard }. SearchChoose: OutlinedTextField-less pill (ivory, CircleShape, 44dp) + filtered LazyColumn."
+  },
+  "tokens": {
+   "added": [],
+   "changed": [],
+   "removed": []
+  },
+  "breaking": [
+   "BookingTicket status 'train' no longer renders."
+  ]
  }
 }
