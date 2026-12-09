@@ -1,6 +1,6 @@
 # Nusuk DL
 
-The Nusuk Design Language for Claude and for developers. Release 2026-12-09 (DESIGN.md 3.12.0, tokens 3.13), plugin 2026.12.90310, built 2026-12-09T03:10+03:00.
+The Nusuk Design Language for Claude and for developers. Release 2026-12-09 (DESIGN.md 3.12.0, tokens 3.13), plugin 2026.12.90329, built 2026-12-09T03:29+03:00.
 
 Since 17 November 2026 (DL-42) the DL reaches people in two ways only:
 

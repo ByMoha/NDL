@@ -43,6 +43,7 @@ Checked and unchanged: Foundation tokens, Buttons Setup, Chips Setup, Chips, Day
 - **Shell and parts:** the `_Chat` bubble (Body 20 / 18 / 20 / 18, 20 between blocks), Primary SM confirm with tick-02 after the label, the description row with the 42 back button, DL ResendTimer and Hint, the Nafath Number (Hero 48 on #0A9A8F, `--nkc-nafath`). PasswordField and MobileField now share `PwBox` and `DialPicker` with the flows (no visual change); `SkipNafath` takes `size`. Seven Figma icons join `FIG_ICONS`.
 - **Rules kept over Figma:** the confirm CTA stays enabled and shows the error on tap (M10; Figma draws it disabled, F168); Arabic spelling fixed in code (`NusukChat.FLOW_COPY_FIXES`, F169); the travel-document step 2 cards read رقم التأشيرة / رقم الحدود (F164); user answers carry the answer (F166).
 - 66 exports: 4 DL, 26 variants, 36 new. Gallery: 104 cards, one per state, under Flows. Open in Figma: F162–F171, Q-D53–Q-D55.
+- *iOS and Android handoff* › Proposed: Nusuk AI chat now lists the 66 exports and the 19 flows, with how to build a flow natively (it had said 40 exports since 27 November).
 
 ### Changed: skills
 

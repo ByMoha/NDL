@@ -10,7 +10,7 @@
       "name": "nusuk-dl",
       "source": "./plugins/nusuk-dl",
       "description": "Everything Nusuk for Claude: the Nusuk Design Language (DESIGN.md, tokens, components, patterns, template contracts, Nusuk AI chat, native files), the DX and UX practice, Nusuk writing, visual and film skills, feature handoff, and ten general methods (accessibility, critique, UX writing, humanizer, Apple-style motion, gestures, native feel, stress tests, motion review, learning from corrections) and the whole DL library. Release 2026-12-09: DESIGN.md 3.12.0, tokens 3.13, NusukChat 2.12.0.",
-      "version": "2026.12.90310",
+      "version": "2026.12.90329",
       "author": {
         "name": "Nusuk DL"
       },

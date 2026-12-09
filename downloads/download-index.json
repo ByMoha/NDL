@@ -1,9 +1,9 @@
 {
  "release": "2026-12-09",
- "built": "2026-12-09T03:10+03:00",
+ "built": "2026-12-09T03:29+03:00",
  "designMd": "DESIGN.md 3.12.0",
  "tokens": "3.13",
- "plugin": "2026.12.90310",
+ "plugin": "2026.12.90329",
  "checked": 396,
  "files": [
   {
@@ -23,19 +23,19 @@
   },
   {
    "file": "ios-android-handoff.md",
-   "bytes": 36480,
-   "sha256": "2a45a9f476f0ab9e6d66e2eafd9586b438900768706b9fd45c1b49f91cafb0fd"
+   "bytes": 37691,
+   "sha256": "4c046dda2509539e8a78614e7f8205207b233b6260c7d2c46dc98245701b6fb9"
   },
   {
    "file": "nusuk-dl-developer-handoff.zip",
-   "bytes": 1397040,
-   "sha256": "0077bce0f802c8f955130cad7a612b72edb17517b149597b3f5d724b696dcd38",
+   "bytes": 1397617,
+   "sha256": "7710273039412c56905f1324d03ea08ddea97139ae50460dc926ca850561dfe7",
    "files": 391
   },
   {
    "file": "nusuk-dl.plugin",
-   "bytes": 26140283,
-   "sha256": "52aeded6088c4ce398809b09851438e481db09c9fed1cde0da3d0d66bfd0cf16",
+   "bytes": 26141438,
+   "sha256": "3f59a4f6fed1867fd086a9a047c55e31ed13b50d0e428ebe5bb3554a21b15c08",
    "files": 669
   },
   {

@@ -135,9 +135,13 @@ These cards were added after the inventory the iOS report uses (NH10).
 | Media and community | PlaylistCard, PlaylistRow, FaceTile, Leaderboard |
 | Status and ratings (17 November 2026) | SectionError, ReasonSelection, ReviewCard, ReviewSummary |
 
-### Proposed: Nusuk AI chat (40)
+### Proposed: Nusuk AI chat (66)
 
-The chat UI from 💬 Chat UI is in the DL as a Proposed lane (`chat/`, DESIGN.md › M9). It builds on TextField, SelectCard, Chip, TabBar, ChatMessage and FlightTicket and adds 14 components (Bot, BotNote, BookingTicket, LogosGroup, HotelCard and the chat answers). Native teams build these only after the DL Manager accepts them; DESIGN.md › M9C lists the Figma source and status of each.
+The chat UI from 💬 Chat UI is in the DL as a Proposed lane (`chat/`, DESIGN.md › M9C), NusukChat 2.12.0 since 9 December 2026: 66 exports. 4 are compositions of DL components (SkipNafath and NationalityRow on Button, PackageCard and Packages on MediaCard), 26 are variants of 8 DL components (ChatMessage, TextField, SelectCard, OptionCard, Button, TabBar, Chip, FlightTicket) and 36 are new: the bot and its messages (Bot, BotNote, ScreenClosure), the chat parts (Question, GeneralError, Days, Slots, Badge, NafathAnswer, PassportPreview, Liveness, LocationGuide, HotelChoose, HotelCard, FlightsSelection, BookingTicket, LogosGroup) and the 19 conversation flows, one per `_Chat` set in Figma (ChatGeneral, ChatEmail, ChatPassword, ChatMobile, ChatDob, ChatGender, ChatName, ChatGccId, ChatPassportNumber, ChatVisaBorder, ChatTravelDocument, ChatBankDetails, ChatEmailOtp, ChatPhoneOtp, ChatNationality, ChatIdentity, ChatPersonalPhoto, ChatDocumentOcr, ChatNafath).
+
+Build a flow as one view (iOS) or one Composable (Android) per set, with its state as an enum or a sealed class. `NusukChat.FLOW_SETS` maps each state to its Figma variant, because some variant names in Figma say another state (F163). Every `%s` in the Figma copy is a parameter, and the error line is the message the backend returns. The confirm button validates on tap and is never disabled, although Figma draws it disabled (F168). The 9 December 2026 change-log entry has the iOS and Android values.
+
+Native teams build these only after the DL Manager accepts them; DESIGN.md › M9C lists the Figma source and status of each.
 
 ### Android
 
