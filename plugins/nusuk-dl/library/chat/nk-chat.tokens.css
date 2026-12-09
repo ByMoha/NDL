@@ -83,6 +83,9 @@
   --nkc-closure-overlap: -30px;         /* " Visit Notes" vertical gap −30 */
   --nkc-closure-head-shadow: -6px 6px 30px rgba(0, 0, 0, .05); /* _NoticeBar Master drop shadow */
   --nkc-flag-h: 18px;                   /* DL Country Flags 24×18 */
+
+  /* ---- Conversation flows (Figma 9 Dec 2026) ---- */
+  --nkc-nafath: #0A9A8F;                /* Nafath brand teal: the Nafath Number box (_Chat Nafath › Nafath2, 80773:17521). Raw in Figma, no variable; same teal as the Nafath mark. */
 }
 /* Dark themes: effects that sit on surfaces flip to light */
 [data-theme$="-dark"] {

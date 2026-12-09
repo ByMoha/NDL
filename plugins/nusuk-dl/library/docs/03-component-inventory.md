@@ -252,4 +252,13 @@ Read from the library files changed since the 27 November release. Coded today u
 | 📻 Switches › Select Card | Re-read: no change | SelectCard |
 | 🔦 Tracker › Timeline Tracker | A day timeline of prayers with task cards | Figma only (new) |
 | 🎨 Icons | `credit-card` redrawn (22 × 18); `check-list` and `ticket-star` added | Icon |
-
+| 🃏 Cards › Request Card Status (49) | Re-read 7 Dec: Rejected2 replaces Status49; six icons corrected | StatusChip |
+| 🃏 Cards › Nusuk Cards (13), Nusuk ID Master (2) | Re-read 7 Dec: border look removed, XS effect only; 386 × 226 | NusukCard |
+| 🃏 Cards › _Master Card (5) | Mode [Default, Boarder, Transprent, Gray, Error]; every Option Card uses Default, padding 18 | OptionCard (Default only; other modes Figma only) |
+| 🃏 Cards › Request Cards (13) | Re-read 7 Dec: vertical padding 20 | RequestCard |
+| 🪁 Booking Experience › Flight Ticket (4) | Re-read 7 Dec: 233 high, Mini 140 | FlightTicket |
+| 🪁 Booking Experience › Details List Item (2) | Re-read 7 Dec: padding 8 / 18, radius 22, white stripe | DetailsListItem |
+| 🪁 Booking Experience › Seat (6), Seat row | State [Selected, Available, Unavailable] × Disability; a 32 seat and a row of seats | Figma only (new) |
+| 🪁 Booking Experience › Tickets type (2), Offer Box, Ticket Day and Time (2), Mini Actions Master | Ticket-type card 386 × 389 (Selected), a 180 × 186 offer box, day and time header with or without location, the mini actions sheet | Figma only (new) |
+| 🔦 Tracker › Timeline Items (5), Compeleted Section (2) | Items of the day timeline and its completed block | Figma only (new) |
+| 👩🏻‍💻 Avatar › Avatar (Initials) | Re-read 7 Dec: initials 14 / 20 / 28 / 48 / 48 | Avatar |

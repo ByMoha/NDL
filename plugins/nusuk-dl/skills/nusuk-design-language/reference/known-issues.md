@@ -592,3 +592,47 @@ The DL Advisor made 🪁 Booking Experience (the file was 🏖️ Travel) the so
 | Q-D47 | Search Country and Search City use Secondary ticks on unchosen cards; Single Choose uses Primary on every card. Which rule? | Two looks for one control in one chat |
 | Q-D48 | Screen closure's Ask Nusuk card is labelled Proposed in Figma. Accept it, as the Companion's hand-off to the chat? | Until then the card stays behind `ask` and Proposed |
 | Q-D49 | May the Nusuk Companion's eyes move at rest in the app? The chat lane's `Bot` defaults to `motion: "live"` (idle glances and blinks); M8 allows a resting loop only for a wait | A face that never rests is a loop on every screen it sits on. Until answered, `nusuk-motion` › companion.md keeps app screens `static` with one gaze when new content arrives; prototypes and films may keep `live` |
+
+## Figma deep check (8 December 2026, Figma as published 7 December: every DL file against the coded DL)
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F156 | 🧭 Navigation › Group Users draws white avatars and a plain white «+2»; the DL Advisor's rule (19 November) gives a group the Quran colours in turn and an ink ring on «+N» | Code keeps the rule; Figma to follow or the rule to be withdrawn |
+| F157 | 🃏 Cards › Request Card Status › Cancelled reads «ملغاة»; code keeps «مُلغاة» with the damma | Code keeps the vocalised word until the content team decides |
+| F158 | 🃏 Cards › _Master Card has modes Boarder, Transprent, Gray and Error that no public card variant uses | Not coded; OptionCard draws Default only |
+| F159 | 🪁 Booking Experience › Flight Ticket: Skeleton still has the old frame (269 high, padding 26 / 20, radius 22) while Default is 233 high, padding 18, radius 18, so a ticket jumps 36 px when it loads | Code follows both as drawn; align the skeleton in Figma |
+| F160 | 🪁 Booking Experience › Details List Item › Odd/Evn On is white, so the stripe disappears on a white card | Code follows Figma; place the list on a grey or Ivory surface |
+| F161 | Not compared in this round: 💬 Chat UI, 🗺️ Map, 📺 Media, 🎞️ Animation and 🖼️ Visual Assets (structure and render); ⌨️ Inputs, ‼️ Status Handlers, 🔔 Notifications, ⬆️ Modals, ⬇️ Dropdown, 📻 Switches, 🔦 Tracker, 🛍️ Market and Misc (render; their variant structure matched the inventory) | Next round |
+
+### Questions for the DL Manager (8 December 2026)
+
+| # | Question | Why it matters |
+|---|---|---|
+| Q-D50 | Request Cards now use 20 top and bottom; the card padding guideline is 26 / 18. Is 20 the new rule for request cards only, or for every card? | Code follows Figma on RequestCard only; every other card keeps 26 or its own Figma value |
+| Q-D51 | Header Tabs counter at Size 32 uses Regular/Notes/Two (12); Sub Note (10) needs a Size option on `_Number`. Add it? | The counter is the tallest element in a 32 tab |
+| Q-D52 | Dark Header Tabs track is Smoke, about 2.8:1 against the page; Slate passes 3:1. Change it? | WCAG 1.4.11 on the track edge |
+
+## Conversation flows (9 December 2026: 💬 Chat UI `_Chat …` sets, NusukChat 2.12.0)
+
+The 19 `_Chat …` sets (80773:*, 104 variants) are coded in the chat lane as one component per set. F161's «💬 Chat UI not compared» is closed for these sets; AI Chat Messages and the AI Tab Bar had no edits since NusukChat 2.11.0.
+
+| # | Issue | Rule code follows |
+|---|---|---|
+| F162 | 💬 Chat UI › two component sets are both named `_Chat Visa-Border` (80773:7896, two steps, and 80773:8345) | Code calls the first `ChatTravelDocument`; rename one in Figma |
+| F163 | 💬 Chat UI › variant names say another state: GCC ID Filled and Error are swapped; Email OTP Filled is the failure line; Nafath Filled is the ID error; 1-Passport Error has no error; «Faild», «Merged acocunt»; Nafath's Citizen holds the visitor's answer and Visitor the citizen's | Code names each status by what it draws; `NusukChat.FLOW_SETS` maps it to its Figma variant |
+| F164 | 💬 Chat UI › `_Chat Visa-Border` (two steps) step 2: the visa and border cards carry the step-1 labels (هوية خليجية / جواز سفر) on the audit-01 / airplane-landing-02 icons | Code labels them رقم التأشيرة / رقم الحدود, as the question, the icons and `_Chat Visa-Border` (80773:8345) do |
+| F165 | 💬 Chat UI › `_Chat Nationality` Add More and Two Added are hidden variants (hidden on purpose in Figma; developers still see them in the variant list) | Not coded: delete them if they are retired, or show them if they are still in the flow |
+| F166 | 💬 Chat UI › user answers (Submitted, User, Citizen, Visitor) show only «تعديل الإجابة», no answer; the travel-document answer is an empty 296 bubble | Code writes the answer in the bubble |
+| F167 | 💬 Chat UI › carried-over layers: Nationality Submitted echoes the Nafath question; Phone OTP Failed uses the email icon; Nafath2 shows the back button twice; Nafath faild's error title is Text/Heading while Filled's is Alerts/Text/Error; Visa-Border Error and Filled show no error and no value | Code follows each set's own question, icon and state, and shows the error under the field |
+| F168 | 💬 Chat UI › every `_Chat` question draws the confirm CTA State=Disabled until the answer is in | Code keeps it enabled and shows the error on tap (M10: never disable the main action to hide validation), as PasswordField has since 2.8 |
+| F169 | 💬 Chat UI › copy: الإلكترونى, لايوجد, اثناء, الإتصال, ادخل, الإلتزام, ماهى, إختيار, انت, سعودى, من عبر, ابدء, بإستخدام, ارفق, ارفاق, إلتقاط, «بجودة عالية, واضحة» | Code carries the fixes (`NusukChat.FLOW_COPY_FIXES`); fix the Figma text |
+| F170 | 💬 Chat UI › raw values: the Nafath Number teal #0A9A8F has no variable; the bank logo in Bank Details Filled is a local «SPL» component | Proposed token `chat-nafath`; the bank mark is a prop (`bankIcon`, rajhi by default) |
+| F171 | 💬 Chat UI › the DL's `checkmark-badge-02` is the solid badge, while `_Chat General` draws Style=Stroke; six more icons in the flows are not in 🎨 Icons (smart-phone-01, user-id-verification, mail-at-sign-02, sms-code, pencil-edit-02, identity-card) | The chat carries them from Figma (`FIG_ICONS`, `icons.proposed.json`) until the DL icon set has them |
+
+### Questions for the DL Manager (9 December 2026)
+
+| # | Question | Why it matters |
+|---|---|---|
+| Q-D53 | `_Chat Email` › duplicate email draws the no-account line («نعتذر، لا يوجد لديك حساب في نُسك»). Is that the message for an email already used by another account? | The pilgrim is told they have no account when they may have two |
+| Q-D54 | `_Chat Visa-Border`: before a card is chosen, the field reads «رقم %s». What should it say? | A raw placeholder reaches the pilgrim |
+| Q-D55 | `_Chat Bank Details` › Filled swaps the title for «يجب أن يكون مطابقًا لاسم صاحب الحساب البنكي» and keeps the CTA disabled. Is that the review step, and what lets the pilgrim continue? | The verified state has no way forward in Figma |

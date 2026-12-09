@@ -1,5 +1,5 @@
 {
- "tokens": "3.12",
+ "tokens": "3.13",
  "units": "1 Figma px = 1 pt (iOS) = 1 dp (Android); text in sp on Android",
  "names": {
   "space-xxs": {
@@ -1185,6 +1185,24 @@
    "weight": 400,
    "kind": "type",
    "kotlin": "NusukType.Notes2Regular"
+  },
+  "notes-sub-note-light": {
+   "swift": "NusukType.notesSubNoteLight",
+   "value": 10.0,
+   "unit": "pt/sp",
+   "lineHeight": 12.8,
+   "weight": 300,
+   "kind": "type",
+   "kotlin": "NusukType.NotesSubNoteLight"
+  },
+  "notes-sub-note-regular": {
+   "swift": "NusukType.notesSubNoteRegular",
+   "value": 10.0,
+   "unit": "pt/sp",
+   "lineHeight": 12.8,
+   "weight": 400,
+   "kind": "type",
+   "kotlin": "NusukType.NotesSubNoteRegular"
   },
   "shadow-01": {
    "swift": "NusukShadow.s01",

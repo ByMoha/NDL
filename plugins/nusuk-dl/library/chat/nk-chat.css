@@ -437,3 +437,37 @@
 .nkc-gerr-ic { width: var(--nkc-error-mark); height: var(--nkc-error-mark); flex: none; border-radius: var(--radius-full); background: var(--alerts-surface-error); color: var(--alerts-icons-error); display: grid; place-items: center; } /* General Error › Icon: 72 circle, 8 in, Alerts/Surface/Error */
 .nkc-gerr-ic .nk-ico { width: var(--scale-38); height: var(--scale-38); }
 .nkc-gerr-txt { margin: 0; font: var(--nkc-type-body-1-regular); color: var(--text-heading); white-space: pre-line; max-width: var(--nkc-live-copy-width); }
+
+/* ---- Conversation flows (2.12.0 · Figma 💬 Chat UI › the 19 _Chat … sets, 9 Dec 2026) ---------------------------- */
+.nkc-title.nkc-title-err { color: var(--alerts-text-error); }                    /* Nafath › Filled: the error is the title (Alerts/Text/Error) */
+.nkc-desc.pre { white-space: pre-line; }                               /* General › Support: three lines */
+.nkc-descrow { display: flex; align-items: center; gap: calc(var(--space-xs) + var(--scale-02)); } /* Description row: the text, then the 42 back button (Secondary XS icon-only), 10 apart */
+.nkc-descrow .nkc-desc { min-width: 0; overflow-wrap: anywhere; }
+.nkc-descrow .nk-btn { flex: none; }
+.nkc-answers { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-sm); } /* General › Answers: Ghost XS over Primary SM, 12 apart, start edge */
+.nkc-link { display: flex; justify-content: flex-start; }             /* Email: the Ghost XS “لا أتذكر …” under the field (Answers gap 20) */
+.nkc-ghost-ic { width: var(--button-icon-xs); height: var(--button-icon-xs); }
+.nkc-ghost-ic svg { width: 100%; height: 100%; display: block; }
+.nkc-answer-lines { display: flex; flex-direction: column; gap: var(--space-xs); }
+.nkc-answer-lines .nkc-answer { margin: 0; }
+.nkc-dob { position: relative; cursor: pointer; }
+.nkc-dob input { cursor: pointer; }
+.nkc-dob-ic { display: inline-grid; place-items: center; color: var(--icons-black); }
+.nkc-dob-native { position: absolute; inset-inline-start: 0; bottom: 0; width: var(--scale-02); height: var(--scale-02); opacity: 0; pointer-events: none; border: 0; padding: 0; }
+/* Nationality › Answer (1): 44 pill, Buttons/Surface/Reject (= Surface/02 Ivory), radius full, 0 20, gap 8; flag 24 × 18 at the start, cancel-01 or search-01 at the end */
+.nkc-ans.md { height: var(--button-height-md); padding-inline: var(--space-md); gap: var(--space-xs); justify-content: flex-start; }
+.nkc-ans.md .grow { flex: 1; min-width: 0; text-align: start; }
+.nkc-ans.md .nkc-flag { width: var(--dimension-md); height: var(--nkc-flag-h); }
+.nkc-ans.md .nkc-fic { width: var(--dimension-md); height: var(--dimension-md); }
+.nkc-ans.md .nkc-ib { flex: none; }
+.nkc-ans.md.static { cursor: default; }
+.nkc-ans.md.search.open { justify-content: flex-start; padding-inline: var(--space-md); }
+/* Nafath › Default: the Nafath answer (44) over the Ghost XS skip, 20 apart */
+.nkc-nafath-ans { display: flex; flex-direction: column; gap: var(--space-md); }
+.nkc-nafath-ans .nkc-ans { height: var(--button-height-md); }
+/* Nafath › OTP: «يرجى قبول الطلب …», the Nafath Number (100: 18 / 12, Radius/MD, Hero 48) and the CTA, 12 apart, start edge */
+.nkc-nafath-step { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-sm); }
+.nkc-nafath-step > p { margin: 0; font: var(--nkc-type-body-2-regular); color: var(--inputs-text-default); }
+.nkc-nafath-code { align-self: stretch; display: flex; justify-content: center; align-items: center; padding: var(--space-nr) var(--space-sm); border-radius: var(--radius-md); background: var(--nkc-nafath); color: var(--text-inverse); }
+.nkc-nafath-code.off { background: var(--surface-05-smoke); }
+.nkc-otp-box.nkc-otp-err { border-color: var(--inputs-icons-error); color: var(--inputs-text-error); }

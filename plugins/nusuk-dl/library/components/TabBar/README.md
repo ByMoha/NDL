@@ -4,6 +4,8 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 
 **Figma source:** 🧭 Navigation › Tab Bar (18 variants: Active × RTL), Home Item, Marketplace Cart and `_Shop CTA`, read 8 November 2026.
 
+**6 December 2026 ([🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), 22 Active values):** **Landing Today** now reads اليوم · السفر · المحتوى (`madinah-city`) · السوق · نسك AI (`ai-magic`); the old home set (with the Haramain tab and «الكل») is **Landing Haramin** (was Active19). New booleans: Show Text (the title line: leave `title` out), Primary Action on Action & Input and Loading (`primary={false}`), and a Slot on Action & Input in place of the field (`children`).
+
 **5 December 2026 ([🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), 22 Active values):** new **Book Now** (`book-now`): the title over an Ink capsule (52, padding 4) with «ابتداء من» and the price at the start and a white CTA MD «حجز موعد» with `arrow-left-02` at the end. New **Selection** (`selection`, _BottomTab master Mode=Multiple Actions): a `check-list` glass circle at the start and a glass group of four SM icon buttons at the end (back, back, approve Green, reject Fate solid). Payment's label is «متابعة الدفع». Figma dropped Landing (Landing Today stays); `landing` still renders the home bar.
 
 **19 November 2026 (the DL Advisor's comments on the design system page):** no solid background, only the two-layer progressive blur; the bar's children draw no background of their own (only the container is glass); a white-fill button takes black text and icon; buttons follow the bar's dark mode.
@@ -20,11 +22,13 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 
 **18 November 2026 (Moha): no solid fill behind the bar.** What scrolls under it is blurred progressively, strongest at the screen's bottom edge and fading to nothing toward the content: two stacked backdrop layers, a 4 px blur masked over most of the band and a 16 px blur on the outer half, reaching 24 past the bar. The bar's own glass is unchanged. Native: a progressive (variable) blur material behind the bar, not a tinted fill.
 
+**7 December 2026 (Figma re-read):** on the full-size bar the glass sits 4 outside the 18 side margin (x 14 to 388 on a 402 screen) and 11 from the top, so five tabs are 81 wide from 18 to 384, as in Figma. Small and inner-page bars are unchanged.
+
 ## Props
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'book-now' \| 'selection' \| 'landing' \| 'travel' \| 'content' \| 'market' \| 'inner-pages' \| 'actions' \| 'action-input' \| 'loading' \| 'filters' \| 'content-share' \| 'floating-cart-empty' \| 'with-price' \| 'cart-with-count' \| 'payment' \| 'floating-profile' \| 'empty'` | Figma Active. The first five render BottomNav (`journey` = `travel`); `habits` is deprecated |
+| `type` | `'landing-today' \| 'landing-haramin' \| 'book-now' \| 'selection' \| 'landing' \| 'travel' \| 'content' \| 'market' \| 'inner-pages' \| 'actions' \| 'action-input' \| 'loading' \| 'filters' \| 'content-share' \| 'floating-cart-empty' \| 'with-price' \| 'cart-with-count' \| 'payment' \| 'floating-profile' \| 'empty'` | Figma Active. The first five render BottomNav (`journey` = `travel`); `habits` is deprecated |
 | `items` | `{ icon, label }[]` | Home tabs. Default: اليوم, رحلتي, المحتوى, المتجر with the Nusuk icons |
 | `active` | `number` | Current home tab |
 | `title` | `string` | Line above the actions, `notes-1-regular` |
@@ -35,7 +39,8 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 | `side` | `string \| {icon, label, onClick}` | `actions`: Secondary LR icon button (74 × 48) beside the primary. Pass `label` |
 | `onPrimary` | `() => void` | |
 | `onSecondary` | `() => void` | |
-| `primary, secondary` | `string` | CTA labels |
+| `primary, secondary` | `string \| false` | CTA labels; `primary={false}` hides the CTA on Action & Input and Loading (Figma Primary Action, 6 Dec 2026) |
+| `children` | `node` | Action & Input: the Slot, in place of the field (6 Dec 2026) |
 | `total, people, more, action` | `…` | Cart and floating bars |
 | `price, fromLabel, quantity, progress` | `…` | with Price, Cart and Habits |
 | `actions, onList, listLabel` | `{icon,label,tone?,fate?,onClick}[], fn, string` | Selection (5 Dec 2026): the end group and the check-list button |

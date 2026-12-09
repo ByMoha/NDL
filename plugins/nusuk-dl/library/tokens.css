@@ -1024,6 +1024,26 @@
 --glass-sheen:linear-gradient(0deg, rgba(255,255,255,0.5) 12.2%, rgba(255,255,255,0) 152.2%);
 --font-sans:"IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
 --font-english:"Ping AR + LT", "IBM Plex Sans", system-ui, sans-serif;
+--text-hero-light:300 48px/1.28 var(--font-sans);
+--text-hero-regular:400 48px/1.28 var(--font-sans);
+--text-display-1-light:300 32px/1.28 var(--font-sans);
+--text-display-1-regular:400 32px/1.28 var(--font-sans);
+--text-display-2-light:300 28px/1.28 var(--font-sans);
+--text-display-2-regular:400 28px/1.28 var(--font-sans);
+--text-headline-1-light:300 24px/1.28 var(--font-sans);
+--text-headline-1-regular:400 24px/1.28 var(--font-sans);
+--text-headline-2-light:300 20px/1.28 var(--font-sans);
+--text-headline-2-regular:400 20px/1.28 var(--font-sans);
+--text-body-1-light:300 18px/1.28 var(--font-sans);
+--text-body-1-regular:400 18px/1.28 var(--font-sans);
+--text-body-2-light:300 16px/1.28 var(--font-sans);
+--text-body-2-regular:400 16px/1.28 var(--font-sans);
+--text-notes-1-light:300 14px/1.28 var(--font-sans);
+--text-notes-1-regular:400 14px/1.28 var(--font-sans);
+--text-notes-2-light:300 12px/1.28 var(--font-sans);
+--text-notes-2-regular:400 12px/1.28 var(--font-sans);
+--text-notes-sub-note-light:300 10px/1.28 var(--font-sans);
+--text-notes-sub-note-regular:400 10px/1.28 var(--font-sans);
 }
 .hero-light{font-family:var(--font-sans);font-size:48px;line-height:1.28;font-weight:300}
 .hero-regular{font-family:var(--font-sans);font-size:48px;line-height:1.28;font-weight:400}
@@ -1043,3 +1063,5 @@
 .notes-1-regular{font-family:var(--font-sans);font-size:14px;line-height:1.28;font-weight:400}
 .notes-2-light{font-family:var(--font-sans);font-size:12px;line-height:1.28;font-weight:300}
 .notes-2-regular{font-family:var(--font-sans);font-size:12px;line-height:1.28;font-weight:400}
+.notes-sub-note-light{font-family:var(--font-sans);font-size:10px;line-height:1.28;font-weight:300}
+.notes-sub-note-regular{font-family:var(--font-sans);font-size:10px;line-height:1.28;font-weight:400}

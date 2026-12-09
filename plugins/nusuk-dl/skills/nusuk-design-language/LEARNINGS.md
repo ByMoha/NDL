@@ -350,3 +350,10 @@ From this account only (RELEASE.md › 1.7): the DL Advisor's Patterns chat, fol
 - **A lane's push can break the guide's download.** The chat lane uploaded a handoff zip and trashed the one the guide linked (as on 26 November). Every release checks the linked file first (RELEASE.md › 1.8) and ships a fresh one.
 - **Hand-kept copies drift.** The guide's Figma library list was typed in November and still showed 📅 Date & Time and 🏖️ Travel two releases after both changed; it is now generated from `02-library.md` at every build.
 - **A hash link must name its tab.** The guide routes by an anchor's prefix (`ds-`, `cl-`, `nh-`…); the 3.10.1 link `#dsPlT` matched none and sent readers to the start page. Anchors inside a tab take that tab's prefix.
+
+## Figma swaps, tabs and the chat flows (7–9 December 2026, 3.12.0)
+
+- **A swap keeps everything, width included.** Swapping instances to a local master (the Chat UI chat, Conversation Components, 7–8 December): the DL Advisor asked that text, buttons and their settings stay identical to the old versions. The first pass compared text and buttons only, so 56 containers collapsed to 1 px wide unseen. Check width (Fill, not a fixed value) with the content, every time.
+- **Hidden variants are not broken ones.** Figma does not load the layers inside instances in hidden variants, so a read shows them empty. Nationality's Add More and Two Added were hidden on purpose; ask before coding, documenting or deleting a hidden state.
+- **A Figma state name is a label, not a spec.** In the 19 `_Chat` sets, several names say another state (GCC ID Filled / Error swapped, Email OTP Filled = the failure line, Nafath Citizen / Visitor holding each other's answers). Code by what each variant draws, map the name in one table (`NusukChat.FLOW_SETS`) and log the mismatch for Figma.
+- **A gallery class can collide with a component class.** `.err` styled the chat's error title as a pink box in the gallery; component classes keep their prefix (`nkc-title-err`, `nkc-otp-err`).

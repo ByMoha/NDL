@@ -15,6 +15,8 @@ The person's Nusuk identity and payment cards: Nusuk ID (seven sub-categories), 
 | Card | 386 × 226 black mada card, left to right: Nusuk and bank logos, •••• + last four and mada, NAME and EXPIRY DATE, Mastercard. Small: white, mada and Mastercard, «الرصيد الحالي» and the balance with the riyal sign |
 | Wallet | small: the card illustration and «أكمل بياناتك لتفعيل محفظة نُسك» with the arrow |
 
+**7 December 2026 (Figma re-read):** 🃏 Cards removed the border look and kept only the XS effect. Nusuk ID: 386 × 226 (the person block is 144 high, bottom-aligned), `shadow-xs` plus the variant's −6 6 30 −12 at 5%, the white body casts `shadow-up` under the coloured header, no `glass-full`. QR box 95 with radius 8 and a soft −3.3 3.3 16.5 shadow at 5%, QR 75, sitting at the card's left edge with the Nusuk ID number under it and the copy icon to the number's right. The Hajj tag overlaps the photo's edge by 15. Mini cards: radius 12 and one 0 0.9 1.8 shadow at 3% (Rawdah keeps radius 18); the mini Hajj tag is 39 × 49, 10 from the corner.
+
 ## Props
 
 | Prop | Type | Notes |

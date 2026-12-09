@@ -4,6 +4,8 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 
 **Figma source:** 🧭 Navigation › Toolbar (40 variants: Type [16] × Status × Light), read 8 November 2026. Built from `_Icon Block`, `_Search-bar`, `_DatePicker`, `_Profile`, `_Nusuk AI` and `Glass BG` (Foundation).
 
+**6 December 2026 ([🧭 Navigation › _Progress Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70242-10727) on .Building Blocks):** the progress bar has **6 steps** in 64 (was 3 in 90): each step done adds one half wave (3 Longing, round caps) from the reading start, alternating arch and dip, then 8 after it a straight 3 Pearl track (none on dark). Process uses it as drawn; Connected Shorts draws it at 1.5 (4.5 strokes), so «4 من 8» shows three half waves.
+
 **5 December 2026 ([🧭 Navigation › Toolbar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-24950), 24 types):** Landings / LoggedIn shows the account status under the greeting, a Default XS chip «حساب غير موثق» (`accountStatus`, `false` hides it). Landings / Search cycles suggestions after «ابحث عن» (Figma's Cycling-Text: «التمور»، «مياه زمزم»، «إحرام»… one at a time, moving up; held still with Reduce Motion; `suggestions`). Modal / Default draws no chip. Connected Shorts still has two forward arrows in Figma (F142).
 
 **24 November 2026 (Figma re-read):** new type **Connected Shorts** (`type="Connected Shorts"`, also `connected-shorts`): the stepper widget at the start, «4 من 8» in Headline 2 over the `_Progress Bar` (`step`, `steps`), and a glass group at the end with `cancel-01` and two `arrow-right-01`, as Figma draws them (`icons`, `labels` to override). Toolbar is now 24 types. Figma note: the two arrows are the same glyph; the DL Manager should say which is previous and which is next ([Figma](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70356-11383)).
@@ -41,7 +43,7 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 | `backLabel, leadLabel, trailLabel, actionLabels, cartLabel` | `string, string[]` | Names for the icon buttons. Back, close, menu, support and cart are named already (Arabic; English with `lang="en"`); action icons read "إجراء 1", so pass `actionLabels` |
 | `tabs, activeTab` | `string[], number` | Glass tabs (`with-tabs`, `top-tabs`) |
 | `statusBar` | `boolean` | Draws the 62px iOS status bar, for mockups and decks only |
-| `step, steps` | `number` | Process: steps done, of `steps` (default 3) |
+| `step, steps` | `number` | Process: steps done, of `steps` (default 6 since 6 Dec 2026; was 3) |
 | `wallet, avatar, chip, timer, date, progress, people, nusukId, cartCount` | `…` | Content for the type that uses it |
 | `accountLabel` | `string` |  |
 | `categories` | `string[]` |  |

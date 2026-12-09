@@ -1,6 +1,6 @@
 # nusuk-dl · the Nusuk plugin
 
-Version 2026.12.62134, built 2026-12-06T21:34+03:00. Release 2026-12-06: DESIGN.md 3.11.0, tokens 3.12, NusukChat 2.11.0.
+Version 2026.12.90310, built 2026-12-09T03:10+03:00. Release 2026-12-09: DESIGN.md 3.12.0, tokens 3.13, NusukChat 2.12.0.
 
 The one way the Nusuk DL reaches Claude (DL-42). The developer handoff (`nusuk-dl-developer-handoff.zip`) is the only other download.
 

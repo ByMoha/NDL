@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-09",
+ "name": "NusukChat 2.12.0: the conversation flows (19 _Chat sets)",
+ "status": "proposed",
+ "figma": "https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252",
+ "source": "The 19 `_Chat …` component sets on 💬 Chat UI (80773:*, 104 variants), read on 9 December 2026 and coded on Moha's request (\"Code the flows in this release\"). One component per set; `status` picks the state; FLOW_SETS maps each status to its Figma variant.",
+ "chat": {
+  "version": {
+   "from": "2.11.0",
+   "to": "2.12.0"
+  },
+  "added": [
+   {
+    "component": "ChatGeneral",
+    "figma": {
+     "_Chat General": "80773:8432"
+    },
+    "what": "Opening and closing lines: update needed (pencil-edit-02), updated with «المتابعة إلى %s», directional (Ghost XS edit + Primary SM «المتابعة دون تعديل», 12 apart), support (three-line message + «مركز الدعم والمساعدة»), no account (Ghost XS «تعديل رقم الهوية» + Primary SM «إنشاء حساب جديد»). Every flow's Conv. closure is its Directional state."
+   },
+   {
+    "component": "ChatEmail",
+    "figma": {
+     "_Chat Email": "80773:8020"
+    },
+    "what": "Email field, Ghost XS «لا أتذكر البريد الإلكتروني المسجل لدى نسك», Primary SM; error, filled, the user's forgot answer, confirmed (with «تعديل الإجابة»), closure, duplicate (no-account line)."
+   },
+   {
+    "component": "ChatPassword",
+    "figma": {
+     "_Chat Password": "80773:8059"
+    },
+    "what": "PwBox (field + three criteria); Error adds «يرجى الالتزام بالمعايير التالية:»; Submitted «تم تأكيد كلمة المرور بنجاح.»."
+   },
+   {
+    "component": "ChatMobile",
+    "figma": {
+     "_Chat Mobile Number": "80773:8082"
+    },
+    "what": "Country code 115 + number (type icon smart-phone-01); error; the user's answer."
+   },
+   {
+    "component": "ChatDob",
+    "figma": {
+     "_Chat DOB": "80773:8098"
+    },
+    "what": "Input Type=Select with calendar-04 and a floating label, on the platform date picker."
+   },
+   {
+    "component": "ChatGender",
+    "figma": {
+     "_Chat Gender": "80773:8248"
+    },
+    "what": "Two Select Cards (haji ذكر, hijab أنثى); title «يُرجى تحديد الجنس»."
+   },
+   {
+    "component": "ChatName",
+    "figma": {
+     "_Chat Name": "80773:8270"
+    },
+    "what": "«أدخل اسمك الكامل» with one Input."
+   },
+   {
+    "component": "ChatGccId",
+    "figma": {
+     "_Chat GCC ID": "80773:8295"
+    },
+    "what": "«أدخل رقم الهوية الوطنية», digits, LTR. Figma's Filled and Error are swapped."
+   },
+   {
+    "component": "ChatPassportNumber",
+    "figma": {
+     "_Chat Passport Number": "80773:8320"
+    },
+    "what": "Input Type=Action with the camera (CTA Secondary SM icon-only camera-02)."
+   },
+   {
+    "component": "ChatVisaBorder",
+    "figma": {
+     "_Chat Visa-Border": "80773:8345"
+    },
+    "what": "Select Cards رقم التأشيرة (audit-01) / رقم الحدود (airplane-landing-02), then «رقم %s»."
+   },
+   {
+    "component": "ChatTravelDocument",
+    "figma": {
+     "_Chat Visa-Border (two steps)": "80773:7896"
+    },
+    "what": "Step 1 جواز سفر (passport-01) / هوية خليجية (identity-card) and the number with the camera; step 2 the document on a description row with the 42 back button, the visa / border cards and the number; failed; the user's answer; merged account; no account."
+   },
+   {
+    "component": "ChatBankDetails",
+    "figma": {
+     "_Chat Bank Details": "80773:8376"
+    },
+    "what": "Holder name, IBAN with «تحقّق» (Fate on error), the bank row (Type=with logo, disabled); Filled swaps title and description for the name-match lines."
+   },
+   {
+    "component": "ChatEmailOtp",
+    "figma": {
+     "_Chat Email OTP": "80773:8179"
+    },
+    "what": "«إضافة رمز التأكيد» (mail-at-sign-02), the address with Secondary XS «تعديل», four 62 boxes, DL ResendTimer Off/On, DL Hint error; failed and confirmed lines."
+   },
+   {
+    "component": "ChatPhoneOtp",
+    "figma": {
+     "_Chat Phone OTP": "80773:8210"
+    },
+    "what": "As ChatEmailOtp with sms-code and the SMS copy; Filled (code typed, resend on)."
+   },
+   {
+    "component": "ChatNationality",
+    "figma": {
+     "_Chat Nationality": "80773:8121"
+    },
+    "what": "44 pill (earth, «اختيار الجنسية», search-01) that opens the search; the chosen country with flag 24 × 18 and cancel-01; the user's answer."
+   },
+   {
+    "component": "ChatIdentity",
+    "figma": {
+     "_Chat Identity": "80773:8405"
+    },
+    "what": "Live face scan (Scan Photo, copy, DL Hint warning, Primary SM arrow-right-02); retry after a failed scan; confirmed; no account; support."
+   },
+   {
+    "component": "ChatPersonalPhoto",
+    "figma": {
+     "_Chat Personal Photo": "80773:8509"
+    },
+    "what": "Personal photo upload with the same frame and states; the CTA opens the picker."
+   },
+   {
+    "component": "ChatDocumentOcr",
+    "figma": {
+     "_Chat Document OCR": "80773:8466"
+    },
+    "what": "Capture (camera-02) or attach (image-02), DL Hint error, the preview with Secondary SM «تعديل» / Primary SM, the not-found line."
+   },
+   {
+    "component": "ChatNafath",
+    "figma": {
+     "_Chat Nafath": "80773:17498"
+    },
+    "what": "The Nafath answer (44) and Ghost XS skip, the ID, the request (Nafath Number 100: 18 / 12, Radius/MD, Hero 48 white on #0A9A8F, Surface/05 Smoke after a failure) with Primary MD «فتح تطبيق نفاذ» and the Nafath mark or Primary SM «إعادة إرسال الطلب», verified."
+   }
+  ],
+  "changed": [
+   {
+    "component": "PasswordField",
+    "change": "Its field and criteria are PwBox, shared with ChatPassword. No visual change; the criteria list id is unique per instance."
+   },
+   {
+    "component": "MobileField",
+    "change": "Its country-code picker is DialPicker, shared with ChatMobile. No visual change."
+   },
+   {
+    "component": "SkipNafath",
+    "change": "Takes size (default sm; ChatNafath uses xs as in Figma)."
+   },
+   {
+    "component": "FIG_ICONS",
+    "change": "Adds smart-phone-01, user-id-verification, mail-at-sign-02, sms-code, pencil-edit-02, identity-card and checkmark-badge-02-stroke (the DL checkmark-badge-02 is the solid badge)."
+   }
+  ],
+  "removed": []
+ },
+ "openDL": [
+  "Figma: two sets are named _Chat Visa-Border (80773:7896, two steps, and 80773:8345). Code calls the first ChatTravelDocument. Rename one in Figma.",
+  "Figma: _Chat GCC ID names Filled and Error the other way round; _Chat Email OTP's Filled is the failure line; _Chat Nafath's Filled is the ID error; _Chat Visa-Border (two steps) 1-Passport Error has no error in it; Merged acocunt and Faild are misspelt; Nafath's Citizen holds the visitor's answer and Visitor the citizen's.",
+  "Figma: the travel-document step 2 cards repeat the step-1 labels (هوية خليجية / جواز سفر) on the visa and border icons; code uses رقم التأشيرة / رقم الحدود as the other Visa-Border set does.",
+  "Figma: _Chat Nationality Add More and Two Added are hidden variants; not coded. Delete them if retired, or show them if they are still in the flow.",
+  "Figma: the user answer bubbles (Submitted, User, Citizen, Visitor) have no answer text, only «تعديل الإجابة»; code writes the answer. _Chat Visa-Border (two steps) Submitted is an empty 296 bubble.",
+  "Figma: _Chat Nationality Submitted echoes the Nafath question; _Chat Phone OTP Failed uses the email icon; _Chat Nafath Nafath2 shows the back button twice; Nafath faild draws its error title in Text/Heading while Filled uses Alerts/Text/Error.",
+  "Figma: _Chat Email's duplicate email draws the no-account line; _Chat Bank Details Filled keeps the CTA disabled and swaps the title for «يجب أن يكون مطابقًا لاسم صاحب الحساب البنكي».",
+  "Rule: Figma draws the confirm CTA disabled until the answer is in; code keeps it enabled and shows the error on tap (DESIGN.md: never disable the main action to hide validation), as PasswordField does.",
+  "Copy: spelling fixed in code, see NusukChat.FLOW_COPY_FIXES (الإلكترونى, لايوجد, اثناء, الإتصال, ادخل, الإلتزام, ماهى, إختيار, انت, سعودى, من عبر, ابدء, بإستخدام, ارفق, ارفاق, إلتقاط). Fix in Figma.",
+  "Tokens: the Nafath teal (#0A9A8F) is raw in Figma; proposed as chat-nafath.",
+  "Icons: seven Figma icons are not in the DL set (FIG_ICONS); the bank logo in Bank Details Filled is a component named SPL in Figma, while code shows the rajhi mark (bankIcon prop)."
+ ],
+ "native": {
+  "ios": "Each flow is a SwiftUI view on the chat bubble (Body padding 20/18/20/18, VStack spacing 20; question block spacing 8). status is an enum per flow (e.g. enum EmailStatus { case default, error, filled, forgot, submitted, closure, duplicate }). Description row: HStack(spacing 10) { Text(.notes1Light).foreground(textNote); Button(secondary, xs, iconOnly: arrow-left-02) }. Nafath Number: Text(code).font(.hero) white on Color(hex: 0x0A9A8F) (Surface05Smoke when failed), padding(.vertical 18, .horizontal 12), cornerRadius 18. OTP: 4 × 62 fields + ResendTimer; Primary SM confirm stays enabled and validates on tap.",
+  "android": "Each flow is a Composable on the chat bubble (Body padding 20/18/20/18, Column spacedBy 20; question block spacedBy 8). status is a sealed class per flow. Description row: Row(horizontalArrangement = spacedBy(10.dp)) { Text(notes1Light, textNote); SecondaryButton(xs, iconOnly arrow-left-02) }. Nafath Number: Box(Modifier.background(Color(0xFF0A9A8F) or Surface05Smoke, RoundedCornerShape(18.dp)).padding(vertical = 18.dp, horizontal = 12.dp)) { Text(code, hero, white) }. OTP: 4 × 62 dp fields + ResendTimer; the confirm Button stays enabled and validates on click."
+ },
+ "tokens": {
+  "added": [
+   {
+    "name": "chat-nafath",
+    "value": "#0A9A8F",
+    "figma": "80773:17521",
+    "usage": "Nafath brand teal: the Nafath Number box in _Chat Nafath › Nafath2 (raw in Figma)."
+   }
+  ]
+ },
+ "breaking": []
+}

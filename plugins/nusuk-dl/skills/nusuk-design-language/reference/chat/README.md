@@ -1,27 +1,27 @@
 # Nusuk AI chat · a skill aspect of the Nusuk DL
 
-**Version:** NusukChat 2.11.0 on DL 3.10 (6 December 2026: the Nusuk Companion DL file — Muslim bot and 16 expressions; Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (7 sets, 55 variants, 3 masters)
+**Version:** NusukChat 2.12.0 on DL 3.12 (9 December 2026: the 19 conversation flows; 6 December: the Nusuk Companion DL file — Muslim bot and 16 expressions; Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (26 sets, 159 variants, 3 masters)
 
 ## When to open this folder
-Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot, OTP, password, mobile, gender, passport, border number, IBAN, face scan), the AI tab bar (default, text, typing, recording, recorded, responding, limit reached), the Nusuk Bot and its notes, booking tickets, hotel and flight cards, location guides and option lists.
+Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot, OTP, password, mobile, gender, passport, border number, IBAN, face scan), the conversation flows that update a pilgrim's data (Nafath, email and phone codes, name, ID, date of birth, nationality, travel document, bank details, identity and photo, document OCR), the AI tab bar (default, text, typing, recording, recorded, responding, limit reached), the Nusuk Bot and its notes, booking tickets, hotel and flight cards, location guides and option lists.
 
 ## Files
 | File | What it is |
 |---|---|
-| `components.md` | The 41 exports: status (dl / variant / new), DL parent, Figma set and node ids, props |
+| `components.md` | The 66 exports: status (dl / variant / new), DL parent, Figma set and node ids, props |
 | `nk-chat.js`, `nk-chat.css`, `nk-chat.tokens.css` | The code (`window.NusukChat`), built on `window.NDL` |
-| `manifest.proposed.json` | Machine-readable list of the same 41 exports |
-| `tokens.proposed.json` | The 43 proposed `chat-*` values (12 are type aliases); everything else is a DL token |
-| `icons.proposed.json` | 18 Figma icons the chat needs that the DL icon set does not have yet |
+| `manifest.proposed.json` | Machine-readable list of the same 66 exports |
+| `tokens.proposed.json` | The 63 proposed `chat-*` values (13 are type aliases); everything else is a DL token |
+| `icons.proposed.json` | 28 Figma icons the chat needs that the DL icon set does not have yet |
 | `cards/<Name>.md` (in the skill: `cards.md`, one file) | One card per export, in the DL card format, ready for the DL Manager |
 | `migrations/` (in the skill: `migrations.json`, keyed by file name) | What changed in each round, newest last (2026-11-17: SelCard, chip padding, tab-bar glass) |
 
 ## Rules that matter most
 1. **Figma wins.** Chat UI is the source; a chat export becomes DL only when its Figma set is published and the DL Manager accepts its card.
-2. **DL first.** 27 of 41 exports are DL components or their variants. Configure them; never restyle (DL rules 2–3).
+2. **DL first.** 30 of 66 exports are DL components or their variants; the 19 conversation flows compose them. Configure them; never restyle (DL rules 2–3).
 3. **Tokens only.** No raw values. Proposed chat values live in `tokens.proposed.json` and are named `chat-*`.
 4. **Answers are logistics, not rulings.** The bot guides, links and books; it never issues a fatwa, never adds urgency to a spiritual decision, and never streaks or scores worship (M4).
-5. **One primary per question.** Each Question container has one primary Button MD ("Confirm and continue"); secondary actions are Ghost or Secondary.
+5. **One primary per question.** Each Question container has one primary Button ("Confirm and continue": MD in AI Chat Messages, SM in the `_Chat` flows, as Figma draws them); secondary actions are Ghost or Secondary. It stays enabled: a tap with a missing answer shows the error (DESIGN.md › never disable the main action to hide validation).
 6. **Arabic first, English mirrored.** `NusukChat.setLang('en')` switches built-in labels; directional icons swap by language (`arrow-left-02` in Arabic, `arrow-right-02` in English).
 7. **One bubble per answered question.** Once a question is answered, its bubble is dismissed and the answer becomes one user bubble with the question as its header row (12 × 14 Nusuk mark, Notes 14) and "Edit answer": pass the question as `question` on the answer. Replies to suggestions after a result stay plain user bubbles (DESIGN.md › M9C, 17 November 2026).
 
@@ -36,6 +36,16 @@ Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot,
 <script src="components/bundle.js"></script>
 <script src="chat/nk-chat.js"></script>
 ```
+
+## Conversation flows (2.12.0, 9 December)
+- **Source:** the 19 `_Chat …` sets on [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (80773:*, 104 variants), read on 9 December 2026 and coded on Moha's request.
+- **New · one component per set:** `ChatGeneral` ([80773:8432](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80773-8432)), `ChatEmail` (80773:8020), `ChatPassword` (80773:8059), `ChatMobile` (80773:8082), `ChatDob` (80773:8098), `ChatGender` (80773:8248), `ChatName` (80773:8270), `ChatGccId` (80773:8295), `ChatPassportNumber` (80773:8320), `ChatVisaBorder` (80773:8345), `ChatTravelDocument` (80773:7896, the second set named `_Chat Visa-Border`), `ChatBankDetails` (80773:8376), `ChatEmailOtp` (80773:8179), `ChatPhoneOtp` (80773:8210), `ChatNationality` (80773:8121), `ChatIdentity` (80773:8405), `ChatPersonalPhoto` (80773:8509), `ChatDocumentOcr` (80773:8466) and `ChatNafath` ([80773:17498](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80773-17498)).
+- **How to use:** `status` picks the state (`default`, `error`, `filled`, `answered`, `submitted`, `failed`, `closure`, and the flow's own: `forgot`, `duplicate`, `no-account`, `support`, `citizen`, `visitor`, `id`, `code`, `verified` …). The status names say what the state is; `NusukChat.FLOW_SETS` maps each to the Figma variant it draws, because some Figma names say otherwise (GCC ID's Filled and Error are swapped, Email OTP's Filled is the failure line, Nafath's Filled is the ID error). Every `%s` in Figma is a prop (`name`, `service`, `value`, `to`, `id`, `code` …); `error` is the backend message (Figma's stand-in «هنا الرسالة باللغة العربية» shows without it); `invalid` opens a state with the error.
+- **Shell:** the `_Chat` bubble is Body 20 / 18 / 20 / 18 with 20 between blocks, the question block 8 apart, CTAs Primary SM with the icon after the label (tick-02; forward arrows mirror by language). A description can carry the 42 back button (Secondary XS icon-only arrow-left-02, 10 apart). Every flow's Conv. closure is `ChatGeneral` Directional; answers are the user bubble with the question as its header and «تعديل الإجابة».
+- **Shared parts:** `PwBox` (PasswordField and ChatPassword), `DialPicker` (MobileField and ChatMobile); `SkipNafath` takes `size`. No visual change to the 2.11 components.
+- **Icons and tokens:** smart-phone-01, user-id-verification, mail-at-sign-02, sms-code, pencil-edit-02, identity-card and checkmark-badge-02 Stroke join `FIG_ICONS` (the DL's checkmark-badge-02 is the solid badge); `--nkc-nafath` (#0A9A8F, raw in Figma) is the Nafath Number box.
+- **Copy:** spelling fixed in code and listed in `NusukChat.FLOW_COPY_FIXES` (الإلكترونى, لايوجد, ادخل, الإلتزام, ماهى, إختيار, انت, من عبر, ابدء, بإستخدام, ارفق, ارفاق, إلتقاط …).
+- **Open in Figma:** two sets share the name `_Chat Visa-Border`; the travel-document step 2 cards repeat the step-1 labels on the visa and border icons; Nationality's Add More and Two Added are hidden (not coded); user answers have no answer text; Nationality's answer echoes the Nafath question; Phone OTP's Failed uses the email icon; Nafath2 shows the back button twice; duplicate email draws the no-account line; Bank Details Filled keeps the CTA disabled; the confirm CTA is drawn disabled until the answer is in (code keeps it enabled). Migration `migrations/2026-12-09-nusuk-chat-conversation-flows.json`.
 
 ## Nusuk Companion DL file (2.11.0, 6 December)
 - **Source:** the Companion's components live in the DL file [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=72465-49) (page 👾 Companion Details): Nusuk Bot (72465:49), _Eyes (72465:56, 16 expressions), _Eye (72492:65, 15 shapes), Nusuk Bot Messages (72526:538), Companion BG (72494:1237) and a Use Cases section of 16 screens. 💬 Chat UI holds local copies (80559:*). The Companion file's Nusuk Bot Messages match 2.10.0, so the bubbles don't change.

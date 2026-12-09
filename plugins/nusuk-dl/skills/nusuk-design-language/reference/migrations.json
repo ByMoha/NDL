@@ -4425,5 +4425,72 @@
   },
   "skillsCount": 18,
   "repository": "https://github.com/ByMoha/NDL"
+ },
+ "2026-12-09-tabs-deep-check-chat-flows.json": {
+  "id": "2026-12-09-tabs-deep-check-chat-flows",
+  "date": "2026-12-09",
+  "designMd": "3.12.0",
+  "tokens": "3.13",
+  "figma": [
+   "https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68837-1272",
+   "https://www.figma.com/design/avzbRTP9CgpbbO8NgU5Ymo/?node-id=54556-12056",
+   "https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296",
+   "https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70242-10727",
+   "https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70838-7738",
+   "https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281",
+   "https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-18670",
+   "https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=71220-3733",
+   "https://www.figma.com/design/doe7J5GzfjwD9ysWHZuVIG/",
+   "https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252"
+  ],
+  "breaking": true,
+  "breakingNotes": [
+   "HeaderTabs: sizes are 32 and 44 (tracks 40 / 52, were 38 / 48); size names follow Figma",
+   "RequestCard: vertical padding 20 (was 26); cards are 177 / 179 high",
+   "FlightTicket: 233 high (Mini 140)",
+   "NusukCard: no border; 386 × 226"
+  ],
+  "added": [
+   "tokens: notes-sub-note-light, notes-sub-note-regular (10px, 1.28)",
+   "HeaderTabs props desc, info, disabled, countStatus",
+   "TabBar landing-haramin; booleans Show Text, Primary Action, Slot",
+   "DetailsListItem trailingIconName",
+   "StatusChip rejected2; icons package-delivered, ai-magic, madinah-city",
+   "NusukChat 2.12.0: ChatGeneral, ChatEmail, ChatPassword, ChatMobile, ChatDob, ChatGender, ChatName, ChatGccId, ChatPassportNumber, ChatVisaBorder, ChatTravelDocument, ChatBankDetails, ChatEmailOtp, ChatPhoneOtp, ChatNationality, ChatIdentity, ChatPersonalPhoto, ChatDocumentOcr, ChatNafath (Proposed)",
+   "chat token chat-nafath; seven chat icons (FIG_ICONS)"
+  ],
+  "changed": [
+   "HeaderTabs rebuilt on 🎹 Tabs › Tabs — Final (32 / 44)",
+   "TabBar landing-today items; full-size glass 14 → 388, tabs 81",
+   "Toolbar _Progress Bar: 6 steps in 64",
+   "NusukCard, Avatar, StatusChip, RequestCard, MemberCard, OptionCard (top-icon), FlightTicket, DetailsListItem, PaymentDetails and HotelCard (glass-full), from the 8 December deep check",
+   "NusukChat: PasswordField and MobileField share PwBox and DialPicker; SkipNafath takes size",
+   "gestures re-vendored (emilkowalski/skills f2a50de): Base UI Drawer by default"
+  ],
+  "library": [],
+  "modules": [
+   "M8",
+   "M9",
+   "M9C",
+   "M11",
+   "M12",
+   "10-known-issues",
+   "03-component-inventory"
+  ],
+  "process": [
+   "Three UNRELEASED rounds of the DL sync chat (6, 7 and 8 December) folded in; tokens.css on the page reconciled with tokens.json (Sub Note, glass-full 2%)"
+  ],
+  "knownIssues": [
+   "F156–F171",
+   "Q-D50–Q-D55",
+   "TR-06"
+  ],
+  "chat": {
+   "from": "2.11.0",
+   "to": "2.12.0",
+   "migration": "chat/migrations/2026-12-09-nusuk-chat-conversation-flows.json"
+  },
+  "skillsCount": "unchanged",
+  "repository": "ByMoha/NDL"
  }
 }

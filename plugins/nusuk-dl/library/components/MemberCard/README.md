@@ -6,6 +6,8 @@ A person in a booking: the main pilgrim or a companion. Full width with an actio
 
 **5 December 2026 ([🃏 Cards › Member Card](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68400-9755)):** Member Card / Default gains **Gray BG** (`gray`): Ivory with no shadow, Full and Horizontal. Member Card / Selection now draws Selected=On as a **Primary XS Green** tick and Off as a Secondary XS tick, so the old swap (K1) is fixed in Figma and the code follows it.
 
+**7 December 2026 (Figma re-read):** the full card is 110 high: the meta row under the name is a 24-high chip with 12px text and a 14 icon (was 18 high, 10px, 12).
+
 ## Props
 
 | Prop | Type | Notes |

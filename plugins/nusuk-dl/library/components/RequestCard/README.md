@@ -8,6 +8,8 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 
 **10 November 2026:** 11 types. `sim` left Figma and is deprecated.
 
+**7 December 2026 (Figma re-read):** an active card's vertical padding is 20 (was 26); sides 18, gap 18. Heights now match Figma: 179 (Hajj 177, Umrah Package 221, Marketplace 170 to 171). The empty state keeps 26. This differs from the general card padding rule (26 / 18): open question Q-D50.
+
 ## Props
 
 | Prop | Type | Notes |

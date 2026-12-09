@@ -2,18 +2,20 @@
 <html data-theme="gold-light" lang="ar">
 <head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400&display=swap"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../../components/bundle.css"><script src="../../vendor/react.production.min.js"></script><script src="../../vendor/react-dom.production.min.js"></script><script src="../../components/bundle.js"></script><meta charset="utf-8"><title>HeaderTabs — preview</title></head>
 <body style="margin:0">
-<div id="root" class="nk nk-stage col" dir="rtl"></div>
+<div id="root" class="nk nk-stage col" dir="rtl" style="max-width:375px"></div>
 <script>
   var N = window.NDL, h = React.createElement;
-  var three = [{label:'الحالية',count:2},{label:'السابقة'},{label:'الملغاة'}];
   ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
-    h(N.HeaderTabs,{tabs:three}),
-    h(N.HeaderTabs,{size:'lr',tabs:['اليوم','غدًا','بعد غد'],active:1}),
-    h(N.HeaderTabs,{background:false,tabs:['الكل','الحج','العمرة']}),
-    h(N.HeaderTabs,{tabs:['عربات كهربائية','عربات يدوية']}),
-    h(N.HeaderTabs,{tabs:[{label:'الإنجازات',icon:'award-04',count:1,updates:true},{label:'السجل',icon:'time-02'},{label:'المفضلة',icon:'award-04',iconOnly:true}]}),
-    h('div',{style:{display:'flex',justifyContent:'center'}},h(N.HeaderTabs,{fill:false,tabs:['البريد الإلكتروني','رقم الجوال']})),
-    h('div',{style:{background:'#303336',padding:'12px',borderRadius:'18px'}},h(N.HeaderTabs,{darkmode:true,size:'lr',tabs:[{label:'الصور',count:4},'الفيديو','الصوتيات'],active:0}))));
+    h(N.HeaderTabs,{size:'44',tabs:['البريد الإلكتروني','رقم الجوال']}),
+    h(N.HeaderTabs,{size:'44',tabs:[{label:'العمرة',desc:'3 طلبات',icon:'award-04'},{label:'الحج',desc:'مغلق',icon:'award-04',count:2},{label:'الزيارة',desc:'متاح',icon:'award-04',updates:true}]}),
+    h(N.HeaderTabs,{tabs:[{label:'الكل'},{label:'النشطة',count:5,countStatus:'alert'},{label:'المكتملة'},{label:'الملغاة',updates:true}]}),
+    h(N.HeaderTabs,{tabs:[{label:'اليوم',desc:'12 رجب'},{label:'غداً',desc:'13 رجب'},{label:'بعد غد',desc:'14 رجب'}]}),
+    h(N.HeaderTabs,{size:'44',background:false,tabs:[{label:'الكل'},{label:'الخدمات',icon:'award-04'},{label:'العروض',info:true}]}),
+    h(N.HeaderTabs,{background:false,tabs:['الكل','مكة','المدينة',{label:'جدة',disabled:true}]}),
+    h(N.HeaderTabs,{size:'44',tabs:[{icon:'award-04',iconOnly:true,ariaLabel:'الإنجازات'},{icon:'award-04',iconOnly:true,updates:true,ariaLabel:'الجديد'},{icon:'award-04',iconOnly:true,ariaLabel:'المفضلة'},{icon:'award-04',iconOnly:true,ariaLabel:'السجل'}]}),
+    h('div',{style:{background:'#070808',padding:'16px',borderRadius:'24px',display:'flex',flexDirection:'column',gap:'12px'}},
+      h(N.HeaderTabs,{darkmode:true,size:'44',tabs:[{label:'العمرة',desc:'3 طلبات',icon:'award-04'},{label:'الحج',desc:'مغلق',icon:'award-04',count:2},{label:'الزيارة',desc:'متاح',icon:'award-04',updates:true}]}),
+      h(N.HeaderTabs,{darkmode:true,background:false,tabs:['الكل','مكة','المدينة',{label:'جدة',disabled:true}]}))));
 </script>
 </body>
 </html>

@@ -8,6 +8,8 @@ A flight option as a two-part ticket: route and times, a notched dashed tear lin
 
 **17 November 2026, rebuilt from the Travel file:** 386 wide. Top: padding 26/20/4, radius 18 18 0 0, white rising from `rgba(255,255,255,.3)`, Glass/Top. Departure country (Notes 1), time (20 Light) and code (Notes 1 Light) on the start side, arrival on the end side; between them a 94 column with the duration, a dashed arc with the airplane-02 pill (Ivory, 3 white ring) and «رحلة مباشرة»; under it Default XS chips. Then a 28 tear line: transparent semicircle notches at both edges and a 6/6 dashed Pearl rule. Bottom: airline logos (28 circles overlapping 7.6), airline and «تدار بواسطة» on the start side; seats (warning), riyal 20 + price (20) and «لكل مسافر» on the end side; Glass/Bottom. Selected: Shade 4 gradient, Longing line that follows the notches. Skeleton: Ivory bars in the same layout. Mini: the top part alone, bottom corners 22. Ribbon: «الارخص» on the start corner, 7 above the card.
 
+**7 December 2026 (Figma re-read):** tighter ticket in 🪁 Booking Experience. Full: 233 high (was 266): top panel padding 18 / 18 / 0, gap 12; bottom panel 4 / 18 / 18; radius 18. Mini: 140 high (padding 18 / 18 / 26). The plane pill is 42 × 27.6. Selected draws a 1.5 stroke. The ribbon sits 13 above the top edge and is #288A42. Skeleton keeps the older, larger frame (269 high, padding 26 / 20, radius 22), as Figma does.
+
 ## Props
 
 | Prop | Type | Notes |

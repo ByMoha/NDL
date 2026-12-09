@@ -1,6 +1,6 @@
 # DESIGN.md — Nusuk Design Language
 
-Version 3.11.0 · 6 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
+Version 3.12.0 · 9 December 2026 · Owner: DL Manager (Sara), DL Advisor (Mohamed Auf).
 
 You are designing for Nusuk, the faith companion for every Muslim: Hajj, Umrah, Rawdah visits, permits and bookings, and the daily practice around them (prayer, Quran, thikr, charity). Nusuk is a trust instrument, not a consumer app.
 
@@ -316,7 +316,7 @@ Never raw hex in product UI. The `--buttons-*` tokens were removed on 5 November
 
 ### Type
 
-IBM Plex Sans Arabic (Arabic and Latin; English mode in Figma uses Ping AR + LT). Each style in Light 300 and Regular 400, line height 1.28: Hero 48 · Display 1 32 · Display 2 28 · Headline 1 24 · Headline 2 20 · Body 1 18 · Body 2 16 · Notes 1 14 · Notes 2 12. Light for display, Regular at 20 and below. Pick a style, never a size; if copy doesn't fit, shorten it. No SemiBold (UX, 14 November 2026: Light and Regular only). Text sits centred vertically in chips, inputs and buttons.
+IBM Plex Sans Arabic (Arabic and Latin; English mode in Figma uses Ping AR + LT). Each style in Light 300 and Regular 400, line height 1.28: Hero 48 · Display 1 32 · Display 2 28 · Headline 1 24 · Headline 2 20 · Body 1 18 · Body 2 16 · Notes 1 14 · Notes 2 12 · Sub Note 10 (`notes-sub-note-light` / `-regular`, tokens 3.13: ⚙️ Foundation › Font-Size/Note/Sub Note, added 7 December 2026 for the Header Tabs description at Size 32; nothing smaller, and never for body copy). Light for display, Regular at 20 and below. Pick a style, never a size; if copy doesn't fit, shorten it. No SemiBold (UX, 14 November 2026: Light and Regular only). Text sits centred vertically in chips, inputs and buttons.
 
 **Hero** (48; UX answer to the iOS review, 14 November 2026): both weights stay. Build the weight that the Figma layer's style names, `Light/Hero` or `Regular/Hero`; with no layer to follow, the display rule above gives Light. One Hero per screen, for the number or title that is the screen's point (a countdown, a total, a counter). No library component uses Hero today (Known issues F28), so it appears only in screens.
 
@@ -429,7 +429,7 @@ Load when: choosing or configuring a component. Each component card in the desig
 - **Prototype chrome:** StatusBar (02:22 with the battery percentage), HomeIndicator and **Device**, the iPhone frame every coded prototype sits in (27 Nov, DL-45). Native apps draw none of them.
 - **Features:** PaymentDetails, SoundPlayer, ChatMessage, StepCard, QRCodeStatus, DetailsListItem, StartJourney, PrayerLiveActivity, MapPin.
 - **Market (🛍️ Market library, new 10 November):** 15 public sets and 5 private in Figma on 17 November (was 17 public: Breathing Effect left the file and Select Location became a set); not coded yet apart from the shared parts above (see Market below).
-- **Nusuk AI chat (Proposed lane, 11 November 2026; counts of 6 December):** 47 exports from 💬 Chat UI in `chat/` (NusukChat 2.11.0, 6 December: 🧑‍🚀 Nusuk Companion as the bot's DL source, with the Muslim bot and 16 expressions; 2.10.0: Companion bot messages, Screen closure, Search Country and City; 2.9.3, 1 December: loads `window.NDL`; 2.9.2, 26 November: eight container states with Mixed, follow-ups as DL CTA Primary, General Error, Loading Text, tab bar Actions, Badge and Closure): 4 DL, 26 variants of ChatMessage, TextField, SelectCard, Chip, TabBar, FlightTicket and OptionCard (SearchChoose is the newest), and 17 new (Bot, BotNote, Badge, GeneralError, BookingTicket, LogosGroup, HotelCard, ScreenClosure and the chat answers). Every value comes from a DL token except the 54 proposed `chat-*` values in `tokens.proposed.json`. A chat component becomes DL when its Figma set is published and the DL Manager accepts its card; M9C lists the Figma source and status of each.
+- **Nusuk AI chat (Proposed lane, 11 November 2026; counts of 9 December):** 66 exports from 💬 Chat UI in `chat/` (NusukChat 2.12.0, 9 December: the 19 conversation flows from the `_Chat …` sets, one component per set with `status` for its states; 2.11.0, 6 December: 🧑‍🚀 Nusuk Companion as the bot's DL source, with the Muslim bot and 16 expressions; 2.10.0: Companion bot messages, Screen closure, Search Country and City; 2.9.3, 1 December: loads `window.NDL`; 2.9.2, 26 November: eight container states with Mixed, follow-ups as DL CTA Primary, General Error, Loading Text, tab bar Actions, Badge and Closure): 4 DL, 26 variants of ChatMessage, TextField, SelectCard, Chip, TabBar, FlightTicket and OptionCard (SearchChoose is the newest), and 36 new (Bot, BotNote, Badge, GeneralError, BookingTicket, LogosGroup, HotelCard, ScreenClosure, the chat answers and the 19 flows `ChatGeneral` … `ChatNafath`). Every value comes from a DL token except the 63 proposed `chat-*` values in `tokens.proposed.json`. A chat component becomes DL when its Figma set is published and the DL Manager accepts its card; M9C lists the Figma source and status of each.
 - **Patterns and templates:** see M9P.
 
 ### Cross-cutting logic
@@ -588,6 +588,7 @@ Figma (10 November): 🧭 Navigation › Buttom Navigation. A glass capsule that
 
 - Box 402 × 106: padding 18 top and sides, 26 bottom, gap 12. Behind it a progressive blur and no fill (18 November 2026; earlier a 24 background blur with an Ink-to-clear haze at 40%).
 - **Bar:** Glass BG capsule, 62 high (Size NR), padding 4, tabs overlap by 10. Primary keeps OS shadows + the Glass Effect only (`bar`, no fill); Primary/Small, Marketplace, Filters and Inner Pages bars are `field` glass (17 Nov). Size SM: 44 high, icons only. Size XS: 44 high, hugging, tabs overlap by 30.
+- **TabBar (6–8 December 2026, [🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296)):** `landing-today` reads اليوم · السفر · المحتوى (`madinah-city`) · السوق · نسك AI (`ai-magic`, a new icon); the earlier home set with the Haramain tab and «الكل» is `landing-haramin`. New booleans: Show Text (leave `title` out), Primary Action on Action & Input and Loading (`primary={false}`), and the Slot on Action & Input (`children`). Full size: the glass runs from x 14 to 388, 11 from the top, tabs 81 wide.
 - **NavTab:** 65 × 54, padding 8, gap 4, icon 24, label 12 Regular in `text-subtle` (no text style in Figma: N15). Current: Glass BG as a capsule (Figma radius 54 on the 54-high tab; corrected 11 November 2026, was written as 18), a white glow under the icon, the solid icon; the label does not change colour. Standalone: round glass 62 (44 at SM and XS), icon 28. Special (الحرمين): the icon in `icons-longing` with a soft gold glow.
 - **Screens** (reading order):
 
@@ -626,12 +627,14 @@ Figma: 🧭 Navigation › Nudges (Expand On 316 × 58, Off 279 × 58). One anno
 - Pagination: every dot `icons-gray` at full opacity, gap 8 (4 vertical); new small size (3); progress version.
 - **ProgressRing (rebuilt 17 November 2026,** 🧭 Navigation › Progress on `_Form Progress Indicator` P20–P100**):** 44 square; a 1.14 Pearl ring; a 7.4 `surface-illumination` band from 6 o'clock, clockwise, round ends, with a 5 `surface-shade-3` dot in its start cap; the count in `notes-2-regular` `text-content`. At 100% the circle fills and a 28 `tick-02` in `surface-shade-6` replaces the count (Show Check Mark). `Progress` (RTL=On) puts a `body-2-regular` `text-heading` title over a `notes-2-light` `text-note` subtitle at the reading start, 4 in, and the ring 12 after it at the end (re-read 20:55; code had the ring first). Code drew a 3 stroke from 12 o'clock until this release.
 - **Toolbar Process (17 November 2026):** `_Progress Bar` counts steps (Step 01, 02, 03 × Darkmode). One 30 × 12 wave block per step done (`.Building Blocks`, 3 `surface-longing`, round) from the reading start, then 8 apart a straight 3 track to the end (Pearl; white in Darkmode); 90 × 28 (8 above and below; was coded 20 high). Code: `step` and `steps` (default 3); `progress` rounds up to a step. The wave is drawn in Figma as straight segments with rounded corners; code draws the same curve. The variant names are still broken, now with a five-value Darkmode property (Off, On, Darkmode3, Darkmode5, Darkmode6), and Step 03 light pads its blocks 8 at each side where Step 03 dark doesn't (F91, F105).
+- **Toolbar `_Progress Bar` (6 December 2026, [🧭 Navigation](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70242-10727)):** 6 steps in 64 (was 3 in 90): each step adds one half wave from the reading start (arch, dip, …), then a straight Pearl track 8 after it (none on dark). Process uses it as drawn; Connected Shorts draws it at 1.5, «4 من 8» = three half waves.
 - **CircularProgress (new 17 November 2026,** 🧭 Navigation › Circular progress indicator, Progress × Darkmode**):** a determinate ring for a measurable process (upload, download, sync). 44, 3 stroke inside, round caps. Re-read 17 November, 20:55: 0 is a whole Pearl ring; otherwise the active arc (`surface-longing`) runs clockwise from 15° after 12 o'clock to 360° × value, and after a 15° gap the track (Pearl; white in Darkmode) runs back to 12 o'clock (the 20% and 75% variants; the 50% variant is turned 15°, F106). The value sits in the middle in `notes-2-regular` `text-content` (`text-inverse` in Darkmode); done is a `surface-longing` disc with a white 24 `tick-02` (new in this read). The variant labels (0, 10, 30, 50, 80) still don't match the drawn values (0%, 20%, 50%, 75%, done) (F92); code is Proposed until it is published. Do not use it for steps (ProgressRing) or for an unknown duration.
 - **Photo Scan and Upload** (17 November 2026): a 402 × 874 example screen in 🧭 Navigation (Camera Widget, a Primary LR and a Ghost MD CTA, Tab Bar Empty, Toolbar Secondary Pages / Default in Darkmode). It is a frame, not a component.
 - **HeaderTabs (rebuilt as a replica 17 November 2026,** 🎹 Tabs › Header Tabs, Size SM / LR × Background On / Off, on `_Header Tabs` (Darkmode, Show Item 3–8) and `_Tab_Master_Status` (Status × Icon Off / On / Icon Only × Show Number × White × Updates)**):** the track is 38 high (LR 48), padding 4 / 8, tabs 8 apart; its Ivory fill (Glass BG Default, Glass Off; Smoke `surface-05-smoke` in Darkmode) reaches 2 outside the track. A tab is 30 high (LR 40), padding 8 / 20 (18 on the icon side), label `notes-1-regular` `text-heading` (`text-inverse` in Darkmode) 2 above the bottom, an optional 20 icon at the start, a Number Notification 12 after the label (Smoke; white with a shadow in Darkmode) and Updates, a 6 `alerts-surface-solid-error` dot 8 from the end and 4 from the top. The chosen tab is `surface-01-white` with −6 6 30 −12 Ink 5%: Tabs uses a remote style named Shadow/XS that is not Foundation's Shadow/XS (F104). 2 to 8 tabs. Background Off drops the track. **On a page (18 November 2026, GC-R11):** the tabs span the full width and share it equally (two tabs 50/50), grey track and white pill: `fill`. Code: `darkmode`, `fill`, and per tab `icon`, `iconOnly`, `count`, `updates`; `light` stays the glass toolbar tabs. Until this release code padded the track 4 all round, drew LR tabs 38 high and used Foundation's `shadow-xs`.
 - Toolbar `Secondary Pages / Full Search` (15 November): back, search and one action in one row (84, 32 below); `Secondary Pages / Search` is a title row over a full-width search row (142, 18 below).
 - BottomNav `inner-pages` (15 November): a 40 glass pill with four 44 × 38 icon actions and the 40 Nusuk AI circle; no bar shadow (only Glass BG's).
 - **HeaderTabs (24 November 2026, [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880)):** fills its container by default, each tab an equal share (`fill={false}` hugs); the track padding is 4 all round (was 4 / 8). Breaking: HeaderTabs fill by default.
+- **HeaderTabs (7 December 2026, [🎹 Tabs › 🧩 Tabs — Final](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68837-1272)):** rebuilt on `_Number`, `_Tab_Master` (every element on / off) and `_Tab_Master_Status` (Status On / Off / Disabled × Style Ghost / Gray) with local Tabs Setup and Tabs Colors variables that alias Foundation only. Two sizes, 32 and 44 (track 40 / 52, was 38 / 48), side padding 12 / 18, gap 4, label Notes 2 / Notes 1, description Sub Note 10 / Notes 2 Light (always shown when set), icon 16 / 20, dot 6 / 8; new `desc`, `info`, `disabled` and `countStatus`; off-tabs are Gray when `background={false}`. Every DL file moved to the new bars with its text and icons; the old sets are «Deprecated / …». Open: Q-D51 (the counter at 32), Q-D52 (the dark track's contrast).
 - **SectionHeader (19 November 2026, [🔌 Misc › Headers](https://www.figma.com/design/ZpduRx4IDZO8eLHTq9nXbj/?node-id=2402-18252)):** the end slot shows the **NusukBot** (Makkah or Madina, `location`) unless `right` replaces or hides it; new levels `complex-headline` (headline with a `count` chip) and `family` (people with a user-edit avatar at the end); `cta`, `separator` and `actions` switch the parts Figma switches. SectionTitle sends its hero, legend, complex, complex-headline and family variants to SectionHeader.
 - New parts: DirectionSheet, HomeItem, IconBlock, SearchBar, Glass; SupportSheet (24 November), NusukBot (19 November), Device (27 November).
 
@@ -642,6 +645,7 @@ Figma: 🧭 Navigation › Nudges (Expand On 316 × 58, Off 279 × 58). One anno
 `surface-01-white`, radius 18, effect `Glass/Full` (M8). Cards sit on `surface-screen-bk`.
 
 #### MemberCard
+- **8 December 2026 (deep check):** the meta chip is 24 high with 12 text and a 14 icon; the card is 110 high.
 
 - Full: padding 18, gap 12. Avatar 42 (`_Card Avatar`), two people overlap by 15. Badge 16 at the avatar's top leading corner: Absher (#288A42) or Contact (`surface-longing`); Mist when disabled. Name `body-2-regular` `text-heading`; details `notes-1-light` `text-content`; meta chip (Figma Chips MD with Background Off, rendered XS: 18 high, text 10, icon 12, no padding); trailing CTA Primary XS with an icon.
 - **Avatar shadow (8 November):** x −6, y 6, blur 30, spread −12, Ink 5% (K6).
@@ -651,6 +655,7 @@ Figma: 🧭 Navigation › Nudges (Expand On 316 × 58, Off 279 × 58). One anno
 - Selection: trailing Secondary XS icon-only `tick-02`; since 6 December, Selected is a Primary XS Green tick (the old swap, K1, is fixed in Figma). Gray BG (`gray`): Ivory with no shadow.
 
 #### RequestCard (11 types; Figma has 13 since 5 Dec)
+- **8 December 2026 (deep check):** vertical padding 20 (was 26), as Figma draws it (Q-D50 asks whether 20 is a request-card rule or a card rule); Hajj 177 high, the others 179.
 
 **6 December 2026 ([🃏 Cards › Request Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281)):** every type opens with one header row: the service as a Default MD chip without a background at the start and the status chip at the end. The «upcoming» line and the service line are gone (breaking: `upcoming` is no longer drawn); new `hateem`. The rows below are as before.
 
@@ -662,6 +667,7 @@ Figma: 🧭 Navigation › Nudges (Expand On 316 × 58, Off 279 × 58). One anno
 - **24 November 2026 ([Figma](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281)):** 12 types again with the new preset `message` (alias `wellness`): «موعد استجمامك», tag «الاستجمام» with the `wellness` icon. Figma names the type Message but draws a wellness booking (known issue).
 
 #### NusukCard (new 24 November 2026)
+- **8 December 2026 (deep check, [🃏 Cards › Nusuk Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70838-7738)):** no border look, the XS effect only; 386 × 226; the body casts `shadow-up`; the QR box has radius 8 and a soft shadow at the left edge, with the copy icon right of the number; the Hajj tag overlaps the photo by 15; mini cards radius 12 with one light shadow.
 
 Figma: [🃏 Cards › Nusuk Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70838-7738) (13 variants). The person's own credentials and cards; nothing in them is an offer.
 
@@ -679,6 +685,7 @@ Figma: [🃏 Cards › Quote Widget](https://www.figma.com/design/mg7egvNbr2ciMP
 Figma: [🃏 Cards › Hints Widget](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70306-7523). The examples use the Amethyst shade; Direction4 (`direction="logo"`) is Emerald with a white fade from 59% and a 44 logo (was 48). Figma: Direction3 and Direction4 are placeholder names and Direction3 duplicates Horizontal (known issue).
 
 #### OptionCard (14 types)
+- **8 December 2026 (deep check):** `top-icon` is 88 high, padding 12 / 18, gap 20.
 
 **6 December 2026:** new type **Select**: a 16 ring at the start (filled Illumination with a tick when chosen), the description with an ID chip and a link chip, and approve (Green) and reject (Fate) XS buttons at the end.
 
@@ -754,6 +761,7 @@ Rules for Market screens:
 - **Udhiya details** (17 November): one collapsible card per sacrifice: the name of the person it is offered for ("[اسم المُضحى عنه]") and its type ("نوع الأضحية"); open, it asks for the name and, behind a switch, contact details other than the buyer's. The name is the person's own wording and is never edited for them. The copy and the chevrons need fixing before it ships (F100).
 
 #### StatusChip (Request Card Status, 49 since 24 November)
+- **8 December 2026 (deep check):** six icons corrected, a second rejected status `rejected2`, and the new icon `package-delivered`. Cancelled keeps «مُلغاة» (F157).
 
 Chips XS: 18 high, text 10, icon 12, padding 8 (6 on the icon side, since 15 November), gap 4. Colours from the Chip state: success, pending, error, default, gold.
 
@@ -828,11 +836,15 @@ Chips XS: 18 high, text 10, icon 12, padding 8 (6 on the icon side, since 15 Nov
 Read from [🏖️ Travel › Travel](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (node 70393:25450) at the DL Advisor's request.
 
 - **FlightTicket:** a two-part ticket 386 wide. Top: padding 26 / 20 / 4, radius 18 18 0 0, white rising from 30%. Departure country (`notes-1-regular`), time (20 Light) and code on the start side, arrival on the end side; between them a 94 column with the duration, a dashed arc with the airplane-02 pill (Ivory, 3 white ring) and «رحلة مباشرة»; Default XS chips under it. A 28 tear line with transparent semicircle notches at both edges and a 6 / 6 dashed Pearl rule. Bottom: airline logos (28 circles overlapping 7.6), airline and «تديرها …», seats in the warning colour, riyal and price, «لكل مسافر». Selected: `surface-shade-4` with a Longing line around the notches. Skeleton and Mini; Ribbon/On on top.
+- **FlightTicket (8 December 2026, [🪁 Booking Experience › Flight Ticket](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-18670)):** 233 high, Mini 140, plane pill 42 × 27.6, selected stroke 1.5, the ribbon 13 above the edge in #288A42; the skeleton keeps its 269 frame (F159).
+- **DetailsListItem (8 December 2026, [Details List Item](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=71220-3733)):** padding 8 / 18, radius 22, `body-2-light`, a white stripe (F160) and the new `trailingIconName`. **PaymentDetails** and **HotelCard** use `glass-full`, as Figma draws them.
 - **18 November 2026 (review comments):** FromTo and DateRange line every row up on its field's own edge, so Latin codes and dates sit under their Arabic labels; Visa User Block is RTL (name at the start, check at the top end corner); FeaturedAirport and FeatureBox default to Arabic text.
 - **Ribbon** («الارخص»), **FromTo** (Destination: trip tabs, two fields and the swap), **DateRange** (Duration: Default, Active, Disabled), **FeaturedAirport** (Off, On), **FeatureBox**, **VisaUserBlock** (name as on the passport, gender, flag, Selected) and **HotelCard** (photo with dots, specs, favourite, distance, rating, features, nights, price with an optional old price and discount).
 - Rules: routes read from the start side; times and codes stay left to right. The ribbon only when true for the current results, never for paid placement. Seat counts only from live inventory. The airline logo group in the preview is a 1x export; use the brand files.
 
-#### Icons (195 in the coded set, 27 November 2026)
+#### Icons (206 in the coded set, 9 December 2026)
+
+Added 6–8 December: `ai-magic` and `madinah-city` (TabBar `landing-today`), `package-delivered` (StatusChip).
 
 Use the Figma names as asset names. Export each from Figma (🧭 Navigation, 🃏 Cards and the icon library) as vector (PDF or SVG for iOS asset catalogs, Vector Drawable for Android), single colour, tinted with the icon token (`icons-black`, `icons-gray`, `icons-white` or the text colour of the component). Directional icons mirror in RTL.
 
@@ -912,6 +924,7 @@ Until 14 November code drew the chosen checkbox and radio in Ink, the MD switch 
 - **Steps** (🔦 Tracker › Steps, replica 14 November, night): columns hug their labels; a 20 point 18 in from the start (Previous Ink dot 12, Current the stage icon 20 in `icons-illumination` over the Breathing Effect glow, Next a 1 px `surface-05-smoke` ring 12), 18, then a 1 px line to the end of the step (`surface-07-slate` behind; on the current step Slate fading to clear, ahead `surface-04-mist` fading the same way; none on the final step); label 12 below, 18 in from the start and 32 at the end, `notes-1-regular`, Next at 40%; details `notes-2-light` (`text-note`) on the current step. The glow breathes once (4 s) and rests. The bar scrolls sideways.
 - **StartJourney** (🎫 Widgets › Start Journey): SM card 80 tall (padding 18, gap 12, radius 18, `surface-01-white` to `surface-white-shine`, `shadow-xs`; «ابدأ رحلة» + the journey word and icon in `headline-2-light`; Secondary SM icon button), XS three 80 × 80 tiles (icon 24 in a 60 square, `body-2-light`), LR section title over three 92-tall cards (`body-1-light`; Umrah icon in `icons-longing`).
 - **AvatarGroup, Travel** (🏖️ Travel › User Group): Active Off 42 · 42 · 42 · 56 · 42 · 42 · 42, Active On 24 · 42 · 56 · 72 · 56 · 42 · 24, overlap 9, 1.5 white ring, the middle on top; caption `body-2-regular` with the XS icon avatar, 8 apart.
+- **Avatar (8 December 2026, [👤 Avatar](https://www.figma.com/design/doe7J5GzfjwD9ysWHZuVIG/)):** initials 14 / 20 / 28 / 48 / 48 from XS to XL; a 38 avatar takes 18. Group Users keeps the Quran colours and the ink ring on «+N» (F156).
 
 
 #### CSAT and NPS: FeedbackEmojis, NpsScale, CustomerFeedback (read 16 November 2026)
@@ -1468,7 +1481,7 @@ Load when: designing, reviewing or building anything in the Nusuk AI chat: answe
 The chat UI built from Figma 💬 Chat UI is now part of the Nusuk DL as a **Proposed lane**. Figma stays the source of truth (DL-01). A chat component moves from Proposed to DL when its Figma set is published and the DL Manager accepts its card.
 
 - **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR), plus the DL files it draws from (table below).
-- **Code:** `chat/nk-chat.js`, `chat/nk-chat.css` and `chat/nk-chat.tokens.css` (NusukChat 2.11.0, on DL 3.10). They load after `tokens.css` and `components/bundle.css` / `bundle.js`. Arabic is the default; `NusukChat.setLang('en')` switches the built-in labels to English. `Chips` and `ErrorMsg` show each follow-up as a DL CTA Primary (SM in Default, XS in Error; `kind` and `size` to change) with a trailing arrow-right-02 that mirrors in RTL, as Figma has had since 23 November 2026; `chip: true` keeps the old White LR chip.
+- **Code:** `chat/nk-chat.js`, `chat/nk-chat.css` and `chat/nk-chat.tokens.css` (NusukChat 2.12.0, on DL 3.12). They load after `tokens.css` and `components/bundle.css` / `bundle.js`. Arabic is the default; `NusukChat.setLang('en')` switches the built-in labels to English. `Chips` and `ErrorMsg` show each follow-up as a DL CTA Primary (SM in Default, XS in Error; `kind` and `size` to change) with a trailing arrow-right-02 that mirrors in RTL, as Figma has had since 23 November 2026; `chip: true` keeps the old White LR chip.
 - **Live gallery:** the *Nusuk Chat UI — preview per state* artifact (gallery, playground, handoff guide).
 - **17 November 2026 (NusukChat 2.8.0, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252)):** 💬 Chat UI still has 7 sets, 54 variants and 3 masters, all mapped. The chat now follows the DL 3.10 library it draws from: SelCard is the DL Select Card (radius 14, white with an Ivory line and `shadow-os`, title 14 over description 16, no radio; a group is a `radiogroup`), suggestion chips take `chip-padding-lr` and `chip-padding-icon-lr`, and the AI Tab Bar input and round buttons are Glass BG (Default, Glass On) with Shadows › OS. Breaking: SelCard's `radio` prop is gone.
 - **17 November 2026, afternoon (NusukChat 2.8.1, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252)):** on a user message, the Nusuk Bot beside the echoed question is now a 12 × 14 mark with no eyes (was the 24 × 27 bot with eyes), 12 from the question; user bubbles are 9 shorter (User/BG 463, User/Transparent 178). Code: `Bot` takes `eyes: false`. Nothing else in the file changed (7 sets, 54 variants, 3 masters).
@@ -1485,6 +1498,7 @@ The chat UI built from Figma 💬 Chat UI is now part of the Nusuk DL as a **Pro
 - **1 December 2026 (NusukChat 2.9.3):** the chat loads the DL as `window.NDL`, the library's new name (DL-47); nothing else changed.
 - **6 December 2026 (NusukChat 2.10.0, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821)):** the Companion's bot messages are redesigned (insight: 24 bot, text in an Ivory bubble, Light Body 2; pill: 16 bot, Ivory bubble, Notes 2; no gradient, no tint). New Screen closure (`NusukChat.ScreenClosure`): visit notes under a gradient header, four 44 icons, and an Ask Nusuk card marked Proposed. New Search Country / Search City (`NusukChat.SearchChoose`): Single Choose with a 44 search pill and DL Country Flags. Single Choose cards are Ivory with a Primary XS tick-02. Booking_Ticket Train is removed.
 - **6 December 2026 (NusukChat 2.11.0, [Figma](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=72465-49)):** the Companion's DL source is 🧑‍🚀 Nusuk Companion (Nusuk Bot, _Eyes, _Eye, Nusuk Bot Messages, Companion BG, Use Cases); 💬 Chat UI holds copies. New Type=Muslim bot (8-point star, Court Fabrics lavender) and the 16 _Eyes expressions as `Bot` `expression`.
+- **9 December 2026 (NusukChat 2.12.0, [Figma](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252)):** the 19 `_Chat …` sets (80773:*, 104 variants) are coded as conversation flows, one component per set: `ChatGeneral`, `ChatEmail`, `ChatPassword`, `ChatMobile`, `ChatDob`, `ChatGender`, `ChatName`, `ChatGccId`, `ChatPassportNumber`, `ChatVisaBorder`, `ChatTravelDocument` (the second set named `_Chat Visa-Border`), `ChatBankDetails`, `ChatEmailOtp`, `ChatPhoneOtp`, `ChatNationality`, `ChatIdentity`, `ChatPersonalPhoto`, `ChatDocumentOcr` and `ChatNafath`. `status` picks the state and says what it is; `NusukChat.FLOW_SETS` maps it to the Figma variant (some Figma names say otherwise, F163). The bubble is Body 20 / 18 / 20 / 18 with 20 between blocks; the confirm is Primary SM with tick-02 after the label and stays enabled (F168); a description can carry the 42 back button; every Conv. closure is `ChatGeneral` Directional; answers are the user bubble with the question as its header. `PwBox` and `DialPicker` are shared with PasswordField and MobileField; the Nafath Number uses `--nkc-nafath` (#0A9A8F, raw in Figma). Spelling fixes in `NusukChat.FLOW_COPY_FIXES` (F169). Open: F162–F171, Q-D53–Q-D55; Nationality's Add More and Two Added are hidden in Figma and not coded.
 - **Skill:** the `nusuk-design-language` skill carries this lane in `reference/chat/` (README, component table, code, proposed tokens and icons, manifest, cards, migrations). Load it with this module.
 - **Decided:** 11 November 2026, by the DL Advisor: merge as a Proposed lane, and take every value from a DL file before proposing a new one.
 
@@ -1515,10 +1529,10 @@ Confirmed by the DL Advisor on 17 November 2026, as 💬 Chat UI › AI Chat Mes
 | Check | Result |
 |---|---|
 | Raw values in `nk-chat.css` (px, hex, rgba) | 0 |
-| Values from DL tokens | 80 |
-| Values still proposed (`chat-*`) | 35 in the stylesheet (43 in `tokens.proposed.json`), 12 of them type aliases (below) |
-| Icons | 17 of 18 are DL icons (🎨 Icons) and are now in the DL `Icon` set; `nusuk-mark` stays proposed |
-| Components | 41: 4 DL, 23 variants of 7 DL components, 14 new |
+| Values from DL tokens | 96 (9 December 2026) |
+| Values still proposed (`chat-*`) | 55 in the stylesheet (63 in `tokens.proposed.json`), 13 of them type aliases (below) |
+| Icons | 28 Figma icons the DL icon set does not have yet (`FIG_ICONS`, `icons.proposed.json`); 17 earlier ones are in the DL `Icon` set |
+| Components | 66: 4 DL, 26 variants of 7 DL components, 36 new (19 of them the conversation flows) |
 
 #### Where each value comes from
 
@@ -1551,6 +1565,7 @@ The proposed tokens are component sizes (5, 9, 15, 40, 56, 62, 72, 76, 86, 100, 
 | Chips | Button | 💬 Chat UI › AI Chat Messages (Default, Error), using 🕹️ Buttons › CTA (Primary SM / XS, Icon=Right) | Edits not published |
 | AddedNationalities | Chip | 🍟 Chips › Chips | Published |
 | Message, Loading, Question | ChatMessage / new | 💬 Chat UI › `_Chat Container Master`, `_Chat Container` | Master |
+| ChatGeneral, ChatEmail, ChatPassword, ChatMobile, ChatDob, ChatGender, ChatName, ChatGccId, ChatPassportNumber, ChatVisaBorder, ChatTravelDocument, ChatBankDetails, ChatEmailOtp, ChatPhoneOtp, ChatNationality, ChatIdentity, ChatPersonalPhoto, ChatDocumentOcr, ChatNafath | new (conversation flows on Question, Fld, SelCard, DL Button, Hint, ResendTimer) | 💬 Chat UI › the 19 `_Chat …` sets (80773:*) | Master |
 | Text, Voice, ErrorMsg, DaysAnswer, SlotsAnswer, Mixed, Closure, Loading | ChatMessage | 💬 Chat UI › AI Chat Messages (38 variants) | Edits not published |
 | Days, Slots, PassportPreview, Liveness, LocationGuide, HotelChoose, FlightsSelection | new | 💬 Chat UI › AI Chat Messages, using 📅 Date & Time, ⌨️ Inputs and 🏖️ Travel | Edits not published |
 | SingleChoose | OptionCard | 💬 Chat UI › AI Chat Messages (`Style=Single Choose`), using 🃏 Cards › Option Cards (Icon with Action) | Edits not published |
@@ -1573,11 +1588,11 @@ Ready for the DL Manager now (Figma source published): Fld, AddedNationalities, 
 | File | What it is |
 |---|---|
 | `nk-chat.js`, `nk-chat.css`, `nk-chat.tokens.css` | The code, after the remap above |
-| `tokens.proposed.json` | The 43 values with no DL variable (12 are type aliases), with their Figma node |
-| `icons.proposed.json` | The 18 chat icons; 17 are now in the DL `Icon` set |
-| `manifest.proposed.json` | All 41 exports with status, DL target, Figma library, file and nodes, and props (links checked against the live files on 14 November 2026) |
-| `cards/<Name>.md` | The 37 Proposed component cards |
-| `migrations/` | The chat team's proposals of 11 and 12 November, as they were made |
+| `tokens.proposed.json` | The 63 values with no DL variable (13 are type aliases), with their Figma node |
+| `icons.proposed.json` | The 28 Figma icons the chat carries (`FIG_ICONS`) |
+| `manifest.proposed.json` | All 66 exports with status, DL target, Figma library, file and nodes (for the flows: the set and every variant, with the code status where the Figma name differs), and props |
+| `cards/<Name>.md` | The 62 Proposed component cards |
+| `migrations/` | Every chat round, newest last (2026-12-09: the conversation flows) |
 
 #### Open before the merge is clean
 
@@ -1807,6 +1822,13 @@ Where two padded controls sit closer than their targets, each keeps its own half
 - Prototypes draw the iOS status bar (time 02:22, signal, Wi-Fi, battery with its percentage) and simulate the system transitions: push and back swipe, sheets with detents, full-screen covers, alerts, large titles. Native builds use the system status bar and the system transitions themselves; the prototype only shows the intent (M13 › Prototypes, DL-44).
 - Option Card rows are 60 pt/dp (18 all round; 66 with a small action). Header Tabs on a page span the width with equal tabs (`fill`).
 
+### Tabs, the deep check and the chat flows (6–9 December 2026, DESIGN.md 3.12.0, tokens 3.13)
+
+- **Type:** Sub Note 10 (Light and Regular, line height 1.28) is new in `NusukTokens.swift` / `NusukTokens.kt`; use it only for the Header Tabs description at Size 32.
+- **iOS:** segmented Header Tabs 32 / 44 pt (contentShape 44 at 32), label 12 / 14, description 10 / 12 Light, counter Capsule 16 / 20, a disabled state, RTL order icon › text › counter › info. Landing Today tab items change (content tab `madinah-city`, Nusuk AI `ai-magic`); the progress bar is a Path of `steps` quadratic half waves, stroke 3 round, mirrored for LTR, plus a Capsule track (Connected Shorts at 1.5). Avatar initials 14 / 20 / 28 / 48 / 48; request card vertical inset 20; flight ticket insets 18 / 18 / 0 and 4 / 18 / 18, spacing 12, corner 18, selected border 1.5; Nusuk ID card 226 high with a shadow instead of a border, QR container corner 8; member card meta chip 24 high, 12 pt; details row insets 8 / 18, corner 22; tab bar glass inset 14 from the screen sides; top-icon option card insets 12 / 18, spacing 20; six status icons change and `package-delivered` is new.
+- **Android:** the same values in dp / sp, with a 44 dp touch target at 32 (`Modifier.minimumInteractiveComponentSize`); the progress bar as a Canvas path (`StrokeCap.Round`) mirrored with `LocalLayoutDirection`; the `package-delivered` vector; elevation replaces the border on the Nusuk ID card (keep the two drop shadows as a custom shadow where the elevation tint differs).
+- **Chat flows (NusukChat 2.12.0):** each `_Chat …` set is one screen-level view with a status enum (iOS) or sealed class (Android): bubble padding 20 / 18 / 20 / 18, blocks 20 apart, the question block 8 apart; the description row is the text plus a 42 Secondary XS back button, 10 apart; the Nafath Number is the code in Hero 48 white on #0A9A8F (Surface/05 Smoke after a failure), padding 18 / 12, corner 18; OTP is 4 × 62 fields with the resend timer. The confirm button stays enabled and validates on tap, on both platforms.
+
 ### Handoff checklist
 
 Specs (sizes, spacing, tokens) · every state (default, pressed, disabled, loading, empty, error) · RTL and LTR · six themes · largest text size · VoiceOver/TalkBack names · analytics events for meaningful actions (M5) · open Known issues and the rule chosen.
@@ -1910,6 +1932,7 @@ Recorded in the 9 November 2026 review; owner the DL Manager, to confirm or clos
 | TR-03 | Category chips sit 8 apart (38 high), so neighbouring targets overlap and one measures 46 | 48 (OR-04) | Figma gap 8 | Category Chips pattern | Next pattern revision: gap 10 |
 | TR-04 | Selection controls stacked 12 apart share their padding (45 and 33) | 48 (OR-04) | Composition, not the control (DS3) | Any list of bare radios or checkboxes | Use 48 rows; close when the Bottom Sheet examples do |
 | TR-05 | Android draws everything at 0.9 (type, line height, spacing, radius, sizes) | 1:1 on every platform; 48 dp targets (DL-20, M10) | UX request until UX decides (Android audit S1, S2, 10 November 2026) | Every Android screen | When Q-D16 is answered. Meanwhile hit areas stay 48 dp and text 12 sp (Q-X17) |
+| TR-06 | The Header Tabs description at Size 32 uses Sub Note, 10 px | 12 px minimum (TR-01) | ⚙️ Foundation › Font-Size/Note/Sub Note and the Tabs rebuild (7 December 2026) | Header Tabs Size 32 with `desc` | When Q-D51 is answered, or the next Tabs revision: use Size 44 where the description must be read |
 
 ---
 

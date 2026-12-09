@@ -2,7 +2,7 @@
 
 Every chat card in one file; search `# <Name>`. One file per card in the GitHub repo (chat/cards/) and the developer package.
 
-Contents: AddedNationalities · Badge · BookingTicket · BorderNumber · Bot · BotNote · Chips · Closure · Days · DaysAnswer · ErrorMsg · Fld · FlightTicketFull · FlightsSelection · GenderField · GeneralError · HotelCard · HotelChoose · IbanField · Liveness · Loading · LocationGuide · LogosGroup · Message · Mixed · MobileField · NafathAnswer · NationalitySearch · Otp · PassportAttach · PassportNumber · PassportPreview · PasswordField · Question · ScreenClosure · SearchChoose · SelCard · SingleChoose · Slots · SlotsAnswer · TabBar · Text · Voice
+Contents: AddedNationalities · Badge · BookingTicket · BorderNumber · Bot · BotNote · ChatBankDetails · ChatDob · ChatDocumentOcr · ChatEmail · ChatEmailOtp · ChatGccId · ChatGender · ChatGeneral · ChatIdentity · ChatMobile · ChatNafath · ChatName · ChatNationality · ChatPassportNumber · ChatPassword · ChatPersonalPhoto · ChatPhoneOtp · ChatTravelDocument · ChatVisaBorder · Chips · Closure · Days · DaysAnswer · ErrorMsg · Fld · FlightTicketFull · FlightsSelection · GenderField · GeneralError · HotelCard · HotelChoose · IbanField · Liveness · Loading · LocationGuide · LogosGroup · Message · Mixed · MobileField · NafathAnswer · NationalitySearch · Otp · PassportAttach · PassportNumber · PassportPreview · PasswordField · Question · ScreenClosure · SearchChoose · SelCard · SingleChoose · Slots · SlotsAnswer · TabBar · Text · Voice
 
 
 ---
@@ -212,6 +212,787 @@ Nusuk Bot message (Companion): insight (bot 24, Ivory bubble, Light Body 2) or p
 | `motion` |  |
 | `expression` | optional  |
 | `bot` | optional false (drops the bot when a Nusuk message follows) |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatBankDetails  ·  *Proposed*
+
+Conversation flow · Refund bank details: holder, IBAN with verify, then the bank.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Bank Details — _Chat Bank Details `80773:8376` · Status=Default `80773:8377` · Status=Error `80773:8383` · Status=Filled `80773:8389` · Status=Submitted (code: answered) `80773:8396` · Status=Conv. closure (code: closure) `80773:8403`.  
+**Code today:** `NusukChat.ChatBankDetails` in nk-chat.js (built with: Question shell · Fld ×2 (Input, Input Type=Action with DL CTA Secondary SM «تحقّق», Fate on error) · Fld Type=with logo (disabled) · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "closure" |
+| `name` |  |
+| `iban` |  |
+| `bank` | optional  |
+| `bankIcon` | optional  |
+| `verified` | optional  |
+| `error` | (holder name) |
+| `ibanError` |  |
+| `onConfirm` | ({name, iban, text}) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatDob  ·  *Proposed*
+
+Conversation flow · Date of birth question; the platform date picker fills a Select field.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat DOB — _Chat DOB `80773:8098` · Status=Default `80773:8099` · Status=Error `80773:8104` · Status=Filled `80773:8109` · Status=User (code: answered) `80773:8114` · Status=Conv. closure (code: closure) `80773:8119`.  
+**Code today:** `NusukChat.ChatDob` in nk-chat.js (built with: Question shell · Fld (Input Type=Select, floating label, calendar-04) on the platform date picker · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "closure" |
+| `value` | (YYYY-MM-DD) |
+| `error` |  |
+| `onConfirm` | (iso, text) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatDocumentOcr  ·  *Proposed*
+
+Conversation flow · Passport photo for OCR: capture or attach, the preview, and the not-found line.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Document OCR — _Chat Document OCR `80773:8466` · Status=Default `80773:8467` · Status=Error `80773:8473` · Status=Filled `80773:8480` · Status=Submitted (code: answered) `80773:8488` · Status=Failed `80773:8492` · Status=Conv. closure (code: closure) `80773:8498`.  
+**Code today:** `NusukChat.ChatDocumentOcr` in nk-chat.js (built with: Question shell · SelCard ×2 (camera-02, image-02) · DL Hint error · preview + DL CTA Secondary SM «تعديل» / Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "failed" \| "closure" |
+| `src` |  |
+| `value` | optional (answer text) |
+| `error` |  |
+| `onPick` | (file) |
+| `onConfirm` | (src) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatEmail  ·  *Proposed*
+
+Conversation flow · Email question: the field, “لا أتذكر البريد الإلكتروني المسجل لدى نسك”, the confirmation and the user's “I don't remember” answer. Figma's duplicate email draws the no-account line.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Email — _Chat Email `80773:8020` · Status=Default `80773:8021` · Status=Error `80773:8027` · Status=Filled `80773:8033` · Status=User - forget email (code: forgot) `80773:8039` · Status=Submitted `80773:8044` · Status=Conv. closure (code: closure) `80773:8051` · Status=duplicate email (code: duplicate) `80773:8053`.  
+**Code today:** `NusukChat.ChatEmail` in nk-chat.js (built with: Question shell · Fld (Input) · DL CTA Ghost XS · DL CTA Primary SM · EditAnswer · mail-01 (Figma icon)).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "forgot" \| "submitted" \| "closure" \| "duplicate" |
+| `value` |  |
+| `error` | (the backend message) |
+| `onConfirm` | (email) |
+| `onForgot` |  |
+| `onEdit` |  |
+| `closure` | and duplicate take the ChatGeneral props |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatEmailOtp  ·  *Proposed*
+
+Conversation flow · Email code: the address with edit, four boxes, the resend timer; failed and confirmed lines. Figma's Filled variant is the failure line.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Email OTP — _Chat Email OTP `80773:8179` · Status=Default `80773:8180` · Status=Error `80773:8187` · Status=Filled (code: failed) `80773:8194` · Status=Submitted `80773:8201` · Status=Conv. closure (code: closure) `80773:8208`.  
+**Code today:** `NusukChat.ChatEmailOtp` in nk-chat.js (built with: Question shell · DL CTA Secondary XS «تعديل» · OTP boxes (62) · DL Hint · DL ResendTimer (Off / On) · DL CTA Primary SM · mail-at-sign-02 (Figma icon)).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "failed" \| "submitted" \| "closure" |
+| `to` |  |
+| `code` |  |
+| `seconds` | (59) |
+| `resendSeconds` |  |
+| `length` | (4) |
+| `error` |  |
+| `onConfirm` | (code) |
+| `onEditTo` |  |
+| `onResend` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatGccId  ·  *Proposed*
+
+Conversation flow · National ID question (Figma set _Chat GCC ID; its Filled and Error variants are swapped).
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat GCC ID — _Chat GCC ID `80773:8295` · Status=Default `80773:8296` · Status=Filled (code: error) `80773:8301` · Status=Error (code: filled) `80773:8306` · Status=Submitted (code: answered) `80773:8311` · Status=Conv. closure (code: closure) `80773:8318`.  
+**Code today:** `NusukChat.ChatGccId` in nk-chat.js (built with: Question shell · Fld (Input, digits, LTR) · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "closure" |
+| `value` |  |
+| `error` |  |
+| `onConfirm` | (id) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatGender  ·  *Proposed*
+
+Conversation flow · Gender question on two Select Cards.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Gender — _Chat Gender `80773:8248` · Status=Default `80773:8249` · Status=Filled `80773:8255` · Status=Submitted (code: answered) `80773:8261` · Status=Conv. closure (code: closure) `80773:8268`.  
+**Code today:** `NusukChat.ChatGender` in nk-chat.js (built with: Question shell · SelCard ×2 (haji, hijab) · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "filled" \| "answered" \| "closure" |
+| `value` | ("ذكر" \| "أنثى") |
+| `error` |  |
+| `onConfirm` | (value) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatGeneral  ·  *Proposed*
+
+Conversation flow · The conversation's opening and closing lines: data update needed, updated (continue to the service), directional (edit or continue), support, no account. Every flow's Conv. closure is this set.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat General — _Chat General `80773:8432` · Status=Default `80773:8433` · Status=Updated `80773:8440` · Status=Directional `80773:8447` · Status=Support `80773:8453` · Status=create account (code: no-account) `80773:8460`.  
+**Code today:** `NusukChat.ChatGeneral` in nk-chat.js (built with: Question shell (Body 20/18/20/18) · DL CTA Primary SM (tick-02, arrow-right-02 mirrored in Arabic, arrow-left-02) · DL CTA Ghost XS + edit-02 · pencil-edit-02 and checkmark-badge-02 Stroke (Figma icons), alert-02).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "updated" \| "directional" \| "support" \| "no-account" |
+| `name` |  |
+| `service` |  |
+| `detail` |  |
+| `fields` | string[] (support) |
+| `editLabel` | optional  |
+| `continueLabel` | optional  |
+| `type` | optional  |
+| `onContinue` |  |
+| `onEdit` |  |
+| `onSupport` |  |
+| `onEditId` |  |
+| `onCreate` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatIdentity  ·  *Proposed*
+
+Conversation flow · Live face scan: start, retry after a failed scan, confirmed; no account and support lines.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Identity — _Chat Identity `80773:8405` · Status=Default `80773:8406` · Status=Submitted `80773:8414` · Status=Error `80773:8419` · Status=Conv. closure (code: no-account) `80773:8424` · Status=Faild (code: support) `80773:8430`.  
+**Code today:** `NusukChat.ChatIdentity` in nk-chat.js (built with: Question shell · Scan Photo (86 in 134) · Body 1 · DL Hint Warning · DL CTA Primary SM arrow-right-02 · user-id-verification (Figma icon)).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "submitted" \| "no-account" \| "support" |
+| `error` |  |
+| `onDone` |  |
+| `no` | -account and support take the ChatGeneral props |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatMobile  ·  *Proposed*
+
+Conversation flow · Mobile question (country code and number) and the user's answer.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Mobile Number — _Chat Mobile Number `80773:8082` · Status=Default `80773:8083` · Status=Error `80773:8088` · Status=User (code: answered) `80773:8093`.  
+**Code today:** `NusukChat.ChatMobile` in nk-chat.js (built with: Question shell · DialPicker (country code 115) + Fld · DL CTA Primary SM · smart-phone-01 (Figma icon)).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "answered" |
+| `value` |  |
+| `error` |  |
+| `onConfirm` | (number) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatNafath  ·  *Proposed*
+
+Conversation flow · Nafath: citizen or resident, the ID, the request code with “open Nafath”, a failed request with resend, verified.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Nafath — _Chat Nafath `80773:17498` · Status=Default `80773:17499` · Status=Citizen `80773:20638` · Status=Visitor `80773:17509` · Status=Nafath1 (code: id) `80773:17511` · Status=Filled (code: id-error) `80773:17516` · Status=Nafath2 (code: code) `80773:17521` · Status=Nafath faild (code: code-failed) `80773:17530` · Status=Submitted Nafath (code: verified) `80773:17539` · Status=Submitted email (code: verified-edit) `80773:17544` · Status=Conv. closure (code: closure) `80773:17549`.  
+**Code today:** `NusukChat.ChatNafath` in nk-chat.js (built with: Question shell (type row with the Saudi flag) · NafathAnswer · SkipNafath (Ghost XS) · Fld · Nafath Number (Radius/MD, 18 / 12, Hero 48, --nkc-nafath / Surface/05 Smoke) · DL CTA Primary MD with the Nafath mark · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "citizen" \| "visitor" \| "id" \| "id-error" \| "code" \| "code-failed" \| "verified" \| "verified-edit" \| "closure" |
+| `id` |  |
+| `code` |  |
+| `error` |  |
+| `onNafath` |  |
+| `onSkip` |  |
+| `onConfirm` | (id) |
+| `onBack` |  |
+| `onEditId` |  |
+| `onOpenApp` |  |
+| `onResend` |  |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatName  ·  *Proposed*
+
+Conversation flow · Full-name question.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Name — _Chat Name `80773:8270` · Status=Default `80773:8271` · Status=Error `80773:8276` · Status=Filled `80773:8281` · Status=Submitted (code: answered) `80773:8286` · Status=Conv. closure (code: closure) `80773:8293`.  
+**Code today:** `NusukChat.ChatName` in nk-chat.js (built with: Question shell · Fld (Input) · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "closure" |
+| `value` |  |
+| `error` |  |
+| `onConfirm` | (name) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatNationality  ·  *Proposed*
+
+Conversation flow · Nationality: the pill opens the search; the chosen country shows its flag with remove. Figma's Add More and Two Added are hidden variants, not coded.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Nationality — _Chat Nationality `80773:8121` · Status=Default `80773:8122` · Status=Single (code: filled) `80773:8130` · Status=Submitted (code: answered) `80773:8166`.  
+**Code today:** `NusukChat.ChatNationality` in nk-chat.js (built with: Question shell · 44 pill (Buttons/Surface/Reject = Surface/02 Ivory, radius full) with earth (Figma icon), DL Country Flags 24 × 18, search-01, cancel-01 · search list · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "filled" \| "answered" |
+| `value` | (a FLAGS code, e.g. "ma") |
+| `error` |  |
+| `onConfirm` | (code, name) |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatPassportNumber  ·  *Proposed*
+
+Conversation flow · Passport number with the camera scan.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Passport Number — _Chat Passport Number `80773:8320` · Status=Default `80773:8321` · Status=Error `80773:8326` · Status=Filled `80773:8331` · Status=Submitted (code: answered) `80773:8336` · Status=Conv. closure (code: closure) `80773:8343`.  
+**Code today:** `NusukChat.ChatPassportNumber` in nk-chat.js (built with: Question shell · Fld (Input Type=Action) + DL CTA Secondary SM icon-only camera-02 · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "closure" |
+| `value` |  |
+| `error` |  |
+| `onConfirm` | (number) |
+| `onScan` |  |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatPassword  ·  *Proposed*
+
+Conversation flow · New-password question with the three criteria; Error adds the criteria heading; Submitted confirms.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Password — _Chat Password `80773:8059` · Status=Default `80773:8060` · Status=Filled `80773:8065` · Status=Error `80773:8070` · Status=Submitted `80773:8075` · Status=Conv. closure (code: closure) `80773:8080`.  
+**Code today:** `NusukChat.ChatPassword` in nk-chat.js (built with: Question shell · PwBox (Input Type=Password + Strength Meter, DL Checkbox SM, DL Hint) · DL CTA Primary SM · security-password).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "filled" \| "error" \| "submitted" \| "closure" |
+| `value` |  |
+| `onConfirm` | (password) |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatPersonalPhoto  ·  *Proposed*
+
+Conversation flow · Personal photo upload with the same frame and states as ChatIdentity.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Personal Photo — _Chat Personal Photo `80773:8509` · Status=Default `80773:8510` · Status=Submitted `80773:8518` · Status=Error `80773:8523` · Status=Conv. closure (code: no-account) `80773:8528` · Status=Faild (code: support) `80773:8534`.  
+**Code today:** `NusukChat.ChatPersonalPhoto` in nk-chat.js (built with: Question shell · Scan Photo · Body 1 · DL Hint Warning · DL CTA Primary SM arrow-right-02 (opens the picker) · user-id-verification (Figma icon)).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "submitted" \| "no-account" \| "support" |
+| `error` |  |
+| `onPick` | (url) |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatPhoneOtp  ·  *Proposed*
+
+Conversation flow · SMS code, as ChatEmailOtp; Figma draws its Failed line with the email icon.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Phone OTP — _Chat Phone OTP `80773:8210` · Status=Default `80773:8211` · Status=Error `80773:8218` · Status=Filled `80773:8225` · Status=Failed `80773:8232` · Status=Submitted `80773:8239` · Status=Conv. closure (code: closure) `80773:8246`.  
+**Code today:** `NusukChat.ChatPhoneOtp` in nk-chat.js (built with: Question shell · DL CTA Secondary XS «تعديل» · OTP boxes (62) · DL Hint · DL ResendTimer (Off / On) · DL CTA Primary SM · sms-code (Figma icon)).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "failed" \| "submitted" \| "closure" |
+| `to` |  |
+| `code` |  |
+| `seconds` | (59) |
+| `resendSeconds` |  |
+| `length` | (4) |
+| `error` |  |
+| `onConfirm` | (code) |
+| `onEditTo` |  |
+| `onResend` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatTravelDocument  ·  *Proposed*
+
+Conversation flow · Travel document in two steps (Figma: the second set named _Chat Visa-Border): the document and its number, then the visa or border number; failed, merged account and no account.
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Visa-Border (two steps) — _Chat Visa-Border (two steps) `80773:7896` · Status=1-Passport Empty (code: document) `80773:7897` · Status=1-Passport Error (code: document-chosen) `80773:7905` · Status=1-Passport Filled (code: document-filled) `80773:7913` · Status=2-Border Number Empty (code: number) `80773:7921` · Status=2-Border Number Error (code: number-error) `80773:7928` · Status=2-Border Number Filled (code: number-filled) `80773:7935` · Status=Faild (code: failed) `80773:7942` · Status=Submitted (code: answered) `80773:7949` · Status=Merged acocunt (code: verified) `80773:7956` · Status=No account (code: no-account) `80773:7961`.  
+**Code today:** `NusukChat.ChatTravelDocument` in nk-chat.js (built with: Question shell · SelCard ×2 (passport-01, identity-card Figma icon; then audit-01, airplane-landing-02) · Fld + camera · description row with DL CTA Secondary XS icon-only arrow-left-02 · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "document" \| "number" \| "failed" \| "answered" \| "verified" \| "no-account" |
+| `invalid` | optional (open with the error) |
+| `variant` | optional (the Figma variant for data-figma: "document-chosen", "document-filled", "number-error", "number-filled") |
+| `doc` | ("passport" \| "gcc") |
+| `docNumber` |  |
+| `kind` | ("visa" \| "border") |
+| `value` |  |
+| `lock` | optional  |
+| `error` |  |
+| `onConfirm` |  |
+| `onBack` |  |
+| `onScan` |  |
+| `onEdit` |  |
+
+## Use
+
+- Inside Nusuk AI chat answers, in the bubble or question card it is shown in today.
+
+## Don't
+
+- Do not restyle: colour, type, radius and spacing come from DL tokens and the proposed `chat-*` tokens.
+- Do not use outside chat until the DL review confirms the scope.
+
+## Accessibility
+
+- Arabic first, mirrored with logical properties; numbers isolated in RTL.
+- Focus ring: border-thick ink with the proposed focus offset; targets ≥ 44 px (48 for primary actions).
+
+## You provide
+
+The content (labels, values, images from the CMS) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+
+
+---
+
+# ChatVisaBorder  ·  *Proposed*
+
+Conversation flow · Visa or border number: two cards, then «رقم %s».
+
+**Status:** Proposed as a new DL component.  
+**Figma source:** 💬 Chat UI › _Chat Visa-Border — _Chat Visa-Border `80773:8345` · Status=Default `80773:8346` · Status=Error `80773:8353` · Status=Filled `80773:8360` · Status=Submitted (code: answered) `80773:8367` · Status=Conv. closure (code: closure) `80773:8374`.  
+**Code today:** `NusukChat.ChatVisaBorder` in nk-chat.js (built with: Question shell · SelCard ×2 (audit-01, airplane-landing-02) · Fld · DL CTA Primary SM).
+
+## Props
+
+| Prop | Notes |
+|---|---|
+| `status` | "default" \| "error" \| "filled" \| "answered" \| "closure" |
+| `kind` | ("visa" \| "border") |
+| `value` |  |
+| `lock` | optional (the other card disabled) |
+| `error` |  |
+| `onConfirm` | ({kind, number, text}) |
+| `onEdit` |  |
 
 ## Use
 

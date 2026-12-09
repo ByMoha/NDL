@@ -4,6 +4,65 @@ For developers and coding agents. Newest first. Figma is the source of truth; re
 
 Sizes are pt on iOS and dp on Android: 1 Figma px = 1 pt = 1 dp; text is sp on Android. The values are also shipped as code: `native/NusukTokens.swift` and `native/NusukTokens.kt`. How to use them: *iOS and Android handoff*.
 
+## 9 December 2026, 03:10 (Tabs rebuilt with Foundation's Sub Note, the 8 December deep check of every DL file, Navigation's Landing Today tabs and progress bar, Chat UI 2.12.0 conversation flows, gestures re-vendored) · DESIGN.md 3.12.0 · tokens 3.12 → 3.13
+
+**Figma:** [🎹 Tabs › 🧩 Tabs — Final](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68837-1272) · [⚙️ Foundation › 📝 Typography](https://www.figma.com/design/avzbRTP9CgpbbO8NgU5Ymo/?node-id=54556-12056) · [🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), [_Progress Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70242-10727), [Toolbar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-24950) · [🃏 Cards › Nusuk Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=70838-7738), [Request Card Status](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68492-1271), [Request Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=69244-4281), [Member Card](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68400-9755), [Option Cards](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68435-974) · [🪁 Booking Experience › Flight Ticket](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-18670), [Details List Item](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=71220-3733) · [👤 Avatar](https://www.figma.com/design/doe7J5GzfjwD9ysWHZuVIG/) · [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (the 19 `_Chat …` sets, 80773:*: [_Chat General](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80773-8432), [_Chat Nafath](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80773-17498), [_Chat Visa-Border](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80773-7896) …).
+
+The DL sync chat published three rounds to the design system page between releases (`UNRELEASED.md`: 6 December 23:20, 7 December 15:30, 8 December 02:40) and handed the release over. The DL Advisor asked for every bundled skill to be checked against its source, for the Chat UI and design-language updates and the patterns to be included, and for the plugin, the change log and GitHub to be updated; then for the Chat UI conversation flows to be coded in this release. This release ships all of it to every output.
+
+### Changed: tabs and type (7 December, the DL sync chat)
+
+- **HeaderTabs** rebuilt on `_Number`, `_Tab_Master` and `_Tab_Master_Status` (local Tabs Setup and Tabs Colors aliasing Foundation only): sizes 32 / 44 (tracks 40 / 52, were 38 / 48), side padding 12 / 18, gap 4, label Notes 2 / Notes 1, description Sub Note 10 / Notes 2 Light, icon 16 / 20, dot 6 / 8; new `desc`, `info`, `disabled`, `countStatus`; Gray off-tabs with `background={false}`. Navigation, Booking Experience, Payment, Inputs, Market, App Assets and Templates-Patterns moved to the new bars with their text and icons; the old sets are «Deprecated / …».
+- **Foundation:** `Font-Size/Note/Sub Note` and the text styles Regular / Light Notes Sub Note (10, 128%); every Typography card reads 128%. Tokens 3.13: `notes-sub-note-light`, `notes-sub-note-regular`. `glass-full` keeps its 2% inner shadow: the page's CSS had drifted to 3%, `tokens.json` always said 2%.
+
+### Changed: navigation (6 December, the DL sync chat)
+
+- **TabBar:** `landing-today` reads اليوم · السفر · المحتوى (`madinah-city`) · السوق · نسك AI (`ai-magic`, new icon); the earlier home set is `landing-haramin`. New booleans: Show Text (leave out `title`), Primary Action (`primary={false}`), the Slot on Action & Input (`children`).
+- **Toolbar › `_Progress Bar`:** 6 steps in 64 (was 3 in 90), one half wave per step from the reading start, then a Pearl track 8 (none on dark); Connected Shorts draws it at 1.5.
+
+### Changed: deep check of every DL file (8 December, the DL sync chat)
+
+| Component | Change |
+|---|---|
+| NusukCard | No border look, XS effect only, 386 × 226; body casts `shadow-up`; QR box radius 8 at the left edge; mini cards radius 12 |
+| Avatar | Initials 14 / 20 / 28 / 48 / 48 (XS to XL); a 38 avatar takes 18 |
+| StatusChip | 49 statuses; six icons corrected; `rejected2`; new icon `package-delivered` |
+| RequestCard | Vertical padding 20 (was 26); Hajj 177 high, others 179 |
+| MemberCard | Meta chip 24 high, 12 text, 14 icon; card 110 |
+| OptionCard | `top-icon` 88 high, padding 12 / 18, gap 20 |
+| FlightTicket | 233 high, Mini 140, plane pill 42 × 27.6, selected stroke 1.5, ribbon #288A42; skeleton unchanged |
+| DetailsListItem | Padding 8 / 18, radius 22, white stripe, `body-2-light`, new `trailingIconName` |
+| TabBar, full size | Glass from x 14 to 388, 11 from the top; tabs 81 wide |
+| PaymentDetails, HotelCard | `glass-full` |
+
+Checked and unchanged: Foundation tokens, Buttons Setup, Chips Setup, Chips, DayTab, Payment paddings, review cards, Option Card types, Member Card compact, Media Cards. Not compared in that round: F161 (💬 Chat UI is now covered for its `_Chat` sets, below).
+
+### Changed: Nusuk AI chat (NusukChat 2.11.0 → 2.12.0; Proposed lane)
+
+- **New · the conversation flows:** the 19 `_Chat …` sets (104 variants) as one component per set: `ChatGeneral`, `ChatEmail`, `ChatPassword`, `ChatMobile`, `ChatDob`, `ChatGender`, `ChatName`, `ChatGccId`, `ChatPassportNumber`, `ChatVisaBorder`, `ChatTravelDocument` (the second `_Chat Visa-Border`), `ChatBankDetails`, `ChatEmailOtp`, `ChatPhoneOtp`, `ChatNationality`, `ChatIdentity`, `ChatPersonalPhoto`, `ChatDocumentOcr`, `ChatNafath`. `status` picks the state and says what it is; `NusukChat.FLOW_SETS` maps it to the Figma variant. Every `%s` is a prop; `error` carries the backend message.
+- **Shell and parts:** the `_Chat` bubble (Body 20 / 18 / 20 / 18, 20 between blocks), Primary SM confirm with tick-02 after the label, the description row with the 42 back button, DL ResendTimer and Hint, the Nafath Number (Hero 48 on #0A9A8F, `--nkc-nafath`). PasswordField and MobileField now share `PwBox` and `DialPicker` with the flows (no visual change); `SkipNafath` takes `size`. Seven Figma icons join `FIG_ICONS`.
+- **Rules kept over Figma:** the confirm CTA stays enabled and shows the error on tap (M10; Figma draws it disabled, F168); Arabic spelling fixed in code (`NusukChat.FLOW_COPY_FIXES`, F169); the travel-document step 2 cards read رقم التأشيرة / رقم الحدود (F164); user answers carry the answer (F166).
+- 66 exports: 4 DL, 26 variants, 36 new. Gallery: 104 cards, one per state, under Flows. Open in Figma: F162–F171, Q-D53–Q-D55.
+
+### Changed: skills
+
+- **gestures** from emilkowalski/skills `f2a50de` (the file last changed in `3fea8f7`, 29 November): drawers and bottom sheets default to Base UI's Drawer (keep Vaul where a project already uses it); no transition while the finger is down (`[data-swiping]`); inner controls are marked `data-base-ui-swipe-ignore`. The Nusuk section is unchanged.
+- Every other vendored skill is unchanged upstream (emilkowalski/skills `fba220c`, cuellarfr/design-skills `7e25e66`, humanizer 3.0.0). Upstream added `fix-layout-shift` (2 December) and `interrupt-ui` (8 December); not added without the DL Advisor's word.
+- **Patterns:** no Figma pattern changed after Hateem Flow (6 December, shipped in 3.10.0). The cards in ⠏ Patterns still read «not yet in patterns/index.json», which is stale; this chat reads Figma only.
+
+### iOS
+
+- Header Tabs 32 / 44 pt (contentShape 44 at 32), label 12 / 14, description 10 / 12 Light, counter Capsule 16 / 20, disabled state, RTL order icon › text › counter › info. Sub Note 10 in `NusukTokens.swift`.
+- Landing Today tab items (content `madinah-city`, Nusuk AI `ai-magic`); progress bar as a Path of `steps` half waves, stroke 3 round, mirrored for LTR, plus a Capsule track.
+- Deep-check values: avatar initials 14 / 20 / 28 / 48 / 48; request card vertical inset 20; flight ticket insets 18 / 18 / 0 and 4 / 18 / 18, spacing 12, corner 18, selected border 1.5; Nusuk ID card 226 high with a shadow, QR corner 8; member chip 24, 12 pt; details row insets 8 / 18, corner 22; tab bar glass inset 14; top-icon option card 12 / 18, spacing 20; six status icons and `package-delivered`.
+- Chat flows: one view per `_Chat` set with a status enum; bubble 20 / 18 / 20 / 18, blocks 20 apart; Nafath Number in Hero 48 on #0A9A8F, padding 18 / 12, corner 18; OTP 4 × 62 with the resend timer; the confirm button validates on tap and is never disabled.
+
+### Android
+
+- The same Header Tabs values in dp / sp with a 44 dp touch target at 32 (`Modifier.minimumInteractiveComponentSize`); labels 12 / 14 sp, descriptions 10 / 12 sp, line height 1.28em. Sub Note in `NusukTokens.kt`.
+- Progress bar as a Canvas path (`StrokeCap.Round`) mirrored with `LocalLayoutDirection`; the `package-delivered` vector; elevation replaces the border on the Nusuk ID card (keep the two drop shadows as a custom shadow where the tint differs).
+- Chat flows: one Composable per `_Chat` set with a sealed status class; the same paddings and the Nafath Number; the confirm Button validates on click and is never disabled.
+
 ## 6 December 2026, 21:45 (Chat UI 2.10.0 and 2.11.0: the Companion's bot messages, Screen closure, Search Country and City, the Muslim bot and 16 faces; the Nusuk Companion across the plugin) · DESIGN.md 3.11.0 · tokens 3.12 unchanged
 
 **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=80852-64821) (Screen closure 80852:64821 and its icons 80852:64844; Nusuk Bot Messages 80559:28807, 28810, 28813, 28816; Search Country 80867:23484; Search City 80867:23982; Single Choose 80626:36740) · [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/?node-id=2402-18252) (Nusuk Bot 72465:49 with Type=Muslim 72465:97, _Eyes 72465:56, Companion BG 72494:1237, Nusuk Bot Messages 72526:538, Use Cases 72538:113408).

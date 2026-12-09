@@ -152,6 +152,8 @@ A person or account: initials, icon, picture or emoji, five sizes.
 
 **19 November 2026 (the DL Advisor's comments on the design system page):** Kind × Size × State as Figma has it: initials, icon (`kind: 'icon'`, `iconName`), picture (`src`) and emojis (`emoji`). An avatar without a picture can take a Quran colour (`color`: mint, sky, sand, rose, peach, orchid, citrine, fog, lavender). Previews use real photos wherever Figma has one.
 
+**7 December 2026 (Figma re-read):** initials follow the Avatar set again: XS `notes-1-regular` 14, SM `headline-2-regular` 20, MD `display-2-regular` 28, LG and XL `hero-regular` 48 (were 12 / 20 / 20 / 20 / 20). A resized SM scales with it (`px={38}` gives 18). The fit rule stays: the size shrinks so long initials never clip.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -1076,6 +1078,8 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 A label–value row for booking details, zebra-striped.
 
+**7 December 2026 (Figma re-read):** 36 high, padding 8 / 18, radius 22; the striped row is `surface-01-white` (was Ivory, radius 8, padding 8 / 12); label and value are `body-2-light` in `text-heading`, the value aligned to the end; a 20 icon can sit at each end (`iconName`, `trailingIconName`).
+
 **Figma source:** 🪁 Booking Experience › 🏖️ Tickets and Reservation › Details List Item (Icon × Availability × Value × Odd/Even), Description Master. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
 **5 December 2026:** the 🏖️ Travel file is now [🪁 Booking Experience](https://www.figma.com/design/ozi4A2gUbVXbzbUJ3MF4uU/?node-id=70393-17066) (same file, renamed); its parts live on the 🏖️ Tickets and Reservation page. No change to this component.
@@ -1087,7 +1091,8 @@ A label–value row for booking details, zebra-striped.
 | `label` | `string` |  |
 | `value` | `string` |  |
 | `iconName` | `string` |  |
-| `odd` | `boolean` |  |
+| `trailingIconName` | `string` | 20 icon after the value (Figma: `checkmark-circle-02`) |
+| `odd` | `boolean` | White fill; use on a grey or Ivory surface |
 
 ## Use
 
@@ -1552,6 +1557,8 @@ A flight option as a two-part ticket: route and times, a notched dashed tear lin
 
 **17 November 2026, rebuilt from the Travel file:** 386 wide. Top: padding 26/20/4, radius 18 18 0 0, white rising from `rgba(255,255,255,.3)`, Glass/Top. Departure country (Notes 1), time (20 Light) and code (Notes 1 Light) on the start side, arrival on the end side; between them a 94 column with the duration, a dashed arc with the airplane-02 pill (Ivory, 3 white ring) and «رحلة مباشرة»; under it Default XS chips. Then a 28 tear line: transparent semicircle notches at both edges and a 6/6 dashed Pearl rule. Bottom: airline logos (28 circles overlapping 7.6), airline and «تدار بواسطة» on the start side; seats (warning), riyal 20 + price (20) and «لكل مسافر» on the end side; Glass/Bottom. Selected: Shade 4 gradient, Longing line that follows the notches. Skeleton: Ivory bars in the same layout. Mini: the top part alone, bottom corners 22. Ribbon: «الارخص» on the start corner, 7 above the card.
 
+**7 December 2026 (Figma re-read):** tighter ticket in 🪁 Booking Experience. Full: 233 high (was 266): top panel padding 18 / 18 / 0, gap 12; bottom panel 4 / 18 / 18; radius 18. Mini: 140 high (padding 18 / 18 / 26). The plane pill is 42 × 27.6. Selected draws a 1.5 stroke. The ribbon sits 13 above the top edge and is #288A42. Skeleton keeps the older, larger frame (269 high, padding 26 / 20, radius 22), as Figma does.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -1827,40 +1834,46 @@ The content (labels, values, images from Visual Assets) and the container. Colou
 
 # HeaderTabs
 
-Segmented tabs for switching views inside one screen, with optional icons, counts and an updates dot.
+Segmented tabs for switching views inside one screen. Each tab can carry an icon, a description, a counter, an information icon and an updates dot.
 
-**Figma source:** [🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2883) (Size SM, LR × Background On, Off), on `_Header Tabs` (Darkmode, Show Item 3–8) and `_Tab_Master_Status` (Status × Icon Off, On, Icon Only × Show Number × White × Updates), with Number Notification. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
+**Figma source:** [🎹 Tabs › 🧩 Tabs — Final](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68837-1272) — `Header Tabs` (Size 32 / 44 × Background On / Off × Darkmode, Show Item 3–8) on `_Tab_Master_Status` (Size × Type Default / Icon Only × Status On / Off / Disabled × Style Ghost / Gray) on the super master `_Tab_Master` (every element on / off), with `_Number` for the counter. Insert the component from the library in Figma; this card mirrors it for concepts, decks and code.
 
-**5 December 2026 ([🎹 Tabs › Header Tabs](https://www.figma.com/design/t4vGzLmqSgIwWuQPrsRyFY/?node-id=68411-2880), Size SM / LR × Background On / Off):** the set now runs on `_Header Tabs`: a Glass BG track (Glass Off, padding 4), tabs from `_Tab_Master_Status` (Text, with Icon, with Counter × Default, Gray, Ghost) 8 apart. Figma's sample hugs eight tabs; the code keeps your rule that the tabs fill the width in equal shares (`fill={false}` hugs, as Figma draws), now with the 8 gap. Background Off is `background={false}`.
+**7 December 2026 (rebuilt):** the tabs are 32 or 44 high (44 is Apple's minimum touch target; at 32 the hit area is extended to 44 in code). Every size aliases the Foundation scale through the local `Tabs Setup` collection, every colour a Foundation colour through `Tabs Colors` (Light / Dark). Type is the Foundation styles with their own line heights; the description under a 32 tab uses the new `Light/Notes/Sub Note` (10). Label and description are always shown in full. The old Header Tabs, `_Header Tabs` and `_Tab_Master_Status` sets are deprecated; every DL file was moved to the new ones on 7 Dec, keeping each tab's text and icons.
 
-**18 November 2026 (Golf Carts review, GC-R11):** on a page the tabs span the full width and share it equally (two tabs 50/50), grey track and white pill: pass `fill`. Keep the track on white cards; `background={false}` is for tabs over the page background only.
-
-**17 November 2026, 21:00 (rebuilt as a replica):** the track is padded 4 / 8 (code had 4 all round); its fill reaches 2 outside the track, as Glass BG does in Figma; LR tabs are 40 high (code had 38); the chosen tab's shadow is −6 6 30 −12 Ink 5%, the style Tabs uses (F104); new `darkmode` (Smoke track, white labels), and per tab `icon`, `iconOnly` and `updates`. The count stays Smoke on the chosen tab, as Figma draws it (code turned it white).
+**18 November 2026 (Golf Carts review, GC-R11):** on a page the tabs span the full width and share it equally (two tabs 50/50): `fill` (default). `fill={false}` hugs.
 
 ## Anatomy
 
-| Part | SM | LR | Token |
+| Part | 32 | 44 | Token |
 |---|---|---|---|
-| Track | 38 high, padding 4 / 8, tabs 8 apart | 48 high | `space-xxs`, `space-xs` |
-| Track fill (2 outside the track) | Ivory; Darkmode Smoke | same | `surface-02-ivory`, `surface-05-smoke` |
-| Tab | 30 high, padding 8 / 20, 18 on the icon side | 40 high | `space-xs`, `space-md`, `radius-full` |
-| Label | Notes 1 Regular, 2 above the bottom | same | `text-heading` (Darkmode `text-inverse`) |
-| Icon | 20, at the start, 4 before the label | same | `icons-black` (as Figma, also in Darkmode: F107) |
-| Count | Number Notification 16 high, 12 after the label | same | Smoke with `text-inverse`; Darkmode white with `text-heading` and a soft shadow |
-| Updates | 6 dot, 8 from the end, 4 from the top | same | `alerts-surface-solid-error` |
-| Chosen tab | white, −6 6 30 −12 Ink 5% | same | `surface-01-white` |
+| Track (Background On) | 40 high: padding 4, tabs 4 apart | 52 high | `space-xxs`, `surface-02-ivory` (Darkmode `surface-05-smoke`) |
+| Tab | 32 high, side padding 12 | 44 high, side padding 18 | `scale-32` / `scale-44`, `space-sm` / `space-nr`, `radius-full` |
+| Icon-only tab | 32 square, padding 8 | 44 square, padding 12 | `space-xs` / `space-sm` |
+| Gap inside a tab | 4 | 4 | `space-xxs` |
+| Icon | 16 | 20 | `dimension-sm` / `dimension-nr` |
+| Information icon | 12 | 16 | `dimension-xs` / `dimension-sm` |
+| Label | Regular Notes 2 (12 / 128%) | Regular Notes 1 (14 / 128%) | `text-heading`; Off in Darkmode `text-inverse` |
+| Description | Light Notes Sub Note (10 / 128%) | Light Notes 2 (12 / 128%) | `text-note`; Off in Darkmode `text-inverse` |
+| Counter (`_Number`) | 16 high, padding 4, Regular Notes 2 | 20 high, padding 6 | Default `surface-05-smoke` + `text-inverse`; Darkmode white + `text-heading`; Alert, Success, Gold, White |
+| Updates dot | 6, 8 from the end, 4 from the top | 8 | `scale-06` / `scale-08`, `alerts-surface-solid-error` |
+| On | white, −6 6 30 −12 Ink 5% (Shadow/XS) | same | `surface-01-white` |
+| Off, Style Ghost (track) | no fill | same | — |
+| Off, Style Gray (no track) | Ivory pill; Darkmode Slate | same | `surface-02-ivory`, `surface-07-slate` |
+| Disabled | content Smoke; Darkmode Ash | same | `surface-05-smoke`, `surface-06-ash` |
+
+Order (RTL, from the start): icon › label and description › counter › information. Label and description fit: 15.4 + 12.8 = 28.2 in 32; 17.9 + 15.4 = 33.3 in 44.
 
 ## Props
 
 | Prop | Type | Notes |
 |---|---|---|
-| `tabs` | `(string \| { label, icon?, iconOnly?, count?, updates?, ariaLabel? })[]` | 2 to 8 tabs (Show Item 3–8) |
+| `tabs` | `(string \| { label?, desc?, icon?, iconOnly?, count?, countStatus?, info?, updates?, disabled?, ariaLabel? })[]` | 2 to 8 tabs (Show Item 3–8) |
 | `active` | `number` | The starting tab; the tabs keep their own state |
-| `size` | `'sm' \| 'lr'` | |
-| `background` | `boolean` | `false` = Background Off: no track |
-| `darkmode` | `boolean` | `_Header Tabs` Darkmode On, for imagery |
-| `light` | `boolean` | The glass toolbar tabs (GlassBG `field`, Dark On), not this set |
-| `fill` | `boolean` | Span the container, every tab an equal share (two tabs 50/50). Use on a page (18 Nov 2026) |
+| `size` | `'32' \| '44'` (`'sm'`, `'lr'`) | Tab height |
+| `background` | `boolean` | `false` = Background Off: no track, Gray tabs |
+| `darkmode` | `boolean` | Darkmode On, for imagery |
+| `fill` | `boolean` | Span the container, every tab an equal share (default) |
+| `light` | `boolean` | The glass toolbar tabs (GlassBG `field`), not this set |
 | `onChange` | `(index) => void` | Called when the person picks a tab |
 | `ariaLabel` | `string` | Names the tab list |
 | `dark` | `boolean` | Older name for `darkmode` |
@@ -1868,16 +1881,19 @@ Segmented tabs for switching views inside one screen, with optional icons, count
 ## Use
 
 - Two to four short labels on a phone; up to eight where the screen is wide.
-- An icon-only tab takes its label as its accessible name.
+- Use 44 where the tabs are the main control on the screen; 32 inside cards and toolbars.
+- A description is a short fact about that view (a count, a date, a state), shown in full.
+- An icon-only tab takes its label or `ariaLabel` as its accessible name.
 
 ## Don't
 
 - Do not use for navigation between sections of the app.
 - Do not use Updates as a nudge to come back: it marks a real change in that view.
+- Do not shrink the type or the height to fit more tabs: drop to fewer tabs or hug.
 
 ## You provide
 
-The content (labels, counts, icons from the DL set) and the container. Colour, type, radius and spacing come from the tokens and are not props.
+The content (labels, descriptions, counts, icons from the DL set) and the container. Colour, type, radius and spacing come from the tokens and are not props.
 
 
 ---
@@ -2347,6 +2363,8 @@ A person in a booking: the main pilgrim or a companion. Full width with an actio
 
 **5 December 2026 ([🃏 Cards › Member Card](https://www.figma.com/design/mg7egvNbr2ciMP04Ig2XDl/?node-id=68400-9755)):** Member Card / Default gains **Gray BG** (`gray`): Ivory with no shadow, Full and Horizontal. Member Card / Selection now draws Selected=On as a **Primary XS Green** tick and Off as a Secondary XS tick, so the old swap (K1) is fixed in Figma and the code follows it.
 
+**7 December 2026 (Figma re-read):** the full card is 110 high: the meta row under the name is a 24-high chip with 12px text and a 14 icon (was 18 high, 10px, 12).
+
 ## Props
 
 | Prop | Type | Notes |
@@ -2513,6 +2531,8 @@ The person's Nusuk identity and payment cards: Nusuk ID (seven sub-categories), 
 | Card | 386 × 226 black mada card, left to right: Nusuk and bank logos, •••• + last four and mada, NAME and EXPIRY DATE, Mastercard. Small: white, mada and Mastercard, «الرصيد الحالي» and the balance with the riyal sign |
 | Wallet | small: the card illustration and «أكمل بياناتك لتفعيل محفظة نُسك» with the arrow |
 
+**7 December 2026 (Figma re-read):** 🃏 Cards removed the border look and kept only the XS effect. Nusuk ID: 386 × 226 (the person block is 144 high, bottom-aligned), `shadow-xs` plus the variant's −6 6 30 −12 at 5%, the white body casts `shadow-up` under the coloured header, no `glass-full`. QR box 95 with radius 8 and a soft −3.3 3.3 16.5 shadow at 5%, QR 75, sitting at the card's left edge with the Nusuk ID number under it and the copy icon to the number's right. The Hajj tag overlaps the photo's edge by 15. Mini cards: radius 12 and one 0 0.9 1.8 shadow at 3% (Rawdah keeps radius 18); the mini Hajj tag is 39 × 49, 10 from the corner.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -2568,6 +2588,8 @@ A choice or setting in a list: with an action, a counter, an icon on top, or a r
 **15 November 2026, evening:** 13 types. New: `simple-list`, `lr-icon` (the flag tile without an action — **use `lr-icon-with-action` for the one with the button**) and `2-actions-on` (the card slides to reveal a Secondary action (star) and a Fate action (delete-03), each the full card height; `open` on `2-actions` does the same). `_Master Card` is published with modes Default (white, radius 18, shadow), Transparent (Ivory line) and Gray (Ivory fill, radius 14).
 
 **10 November 2026:** new type `product` (picture, name, quantity).
+
+**7 December 2026 (Figma re-read):** `top-icon` is 88 high: padding 12 / 18 and gap 20 between the icon and the text (was 92, padding 18, gap 12). Every other type re-measured and unchanged (78, Counter 80, Select 112, Requirement Item and Product 66).
 
 ## Props
 
@@ -3203,6 +3225,8 @@ A booking in "My bookings": what it is, its status, when, and who it is for. Eve
 
 **10 November 2026:** 11 types. `sim` left Figma and is deprecated.
 
+**7 December 2026 (Figma re-read):** an active card's vertical padding is 20 (was 26); sides 18, gap 18. Heights now match Figma: 179 (Hajj 177, Umrah Package 221, Marketplace 170 to 171). The empty state keeps 26. This differs from the general card padding rule (26 / 18): open question Q-D50.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -3654,6 +3678,8 @@ The status of a request. 48 statuses with their colour and icon, exactly as Figm
 
 **24 November 2026 (Figma re-read, 49 variants):** `rejected` is «مرفوض» with `alert-02` (code had «مرفوضة» with `cancel-circle`). Figma added `Status49`, «مرفوضة» with `alert-02`; code accepts `status49` and `rejected-f` until the DL Manager names it.
 
+**7 December 2026 (Figma re-read):** Request Card Status has 49 statuses. Icons corrected to Figma: `past` → `calendar-remove-02`, `refund-failed` → `alert-02`, `rejected` and `rejected2` → `cancel-01`, `issuing-permits` → `hourglass`, `order-received` → `package-delivered` (new icon). `rejected2` («مرفوضة») is the Figma name for what was Status49; `rejected-f` and `status49` still work.
+
 ## Props
 
 | Prop | Type | Notes |
@@ -3944,6 +3970,8 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 
 **Figma source:** 🧭 Navigation › Tab Bar (18 variants: Active × RTL), Home Item, Marketplace Cart and `_Shop CTA`, read 8 November 2026.
 
+**6 December 2026 ([🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), 22 Active values):** **Landing Today** now reads اليوم · السفر · المحتوى (`madinah-city`) · السوق · نسك AI (`ai-magic`); the old home set (with the Haramain tab and «الكل») is **Landing Haramin** (was Active19). New booleans: Show Text (the title line: leave `title` out), Primary Action on Action & Input and Loading (`primary={false}`), and a Slot on Action & Input in place of the field (`children`).
+
 **5 December 2026 ([🧭 Navigation › Tab Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-25296), 22 Active values):** new **Book Now** (`book-now`): the title over an Ink capsule (52, padding 4) with «ابتداء من» and the price at the start and a white CTA MD «حجز موعد» with `arrow-left-02` at the end. New **Selection** (`selection`, _BottomTab master Mode=Multiple Actions): a `check-list` glass circle at the start and a glass group of four SM icon buttons at the end (back, back, approve Green, reject Fate solid). Payment's label is «متابعة الدفع». Figma dropped Landing (Landing Today stays); `landing` still renders the home bar.
 
 **19 November 2026 (the DL Advisor's comments on the design system page):** no solid background, only the two-layer progressive blur; the bar's children draw no background of their own (only the container is glass); a white-fill button takes black text and icon; buttons follow the bar's dark mode.
@@ -3960,11 +3988,13 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 
 **18 November 2026 (Moha): no solid fill behind the bar.** What scrolls under it is blurred progressively, strongest at the screen's bottom edge and fading to nothing toward the content: two stacked backdrop layers, a 4 px blur masked over most of the band and a 16 px blur on the outer half, reaching 24 past the bar. The bar's own glass is unchanged. Native: a progressive (variable) blur material behind the bar, not a tinted fill.
 
+**7 December 2026 (Figma re-read):** on the full-size bar the glass sits 4 outside the 18 side margin (x 14 to 388 on a 402 screen) and 11 from the top, so five tabs are 81 wide from 18 to 384, as in Figma. Small and inner-page bars are unchanged.
+
 ## Props
 
 | Prop | Type | Notes |
 |---|---|---|
-| `type` | `'book-now' \| 'selection' \| 'landing' \| 'travel' \| 'content' \| 'market' \| 'inner-pages' \| 'actions' \| 'action-input' \| 'loading' \| 'filters' \| 'content-share' \| 'floating-cart-empty' \| 'with-price' \| 'cart-with-count' \| 'payment' \| 'floating-profile' \| 'empty'` | Figma Active. The first five render BottomNav (`journey` = `travel`); `habits` is deprecated |
+| `type` | `'landing-today' \| 'landing-haramin' \| 'book-now' \| 'selection' \| 'landing' \| 'travel' \| 'content' \| 'market' \| 'inner-pages' \| 'actions' \| 'action-input' \| 'loading' \| 'filters' \| 'content-share' \| 'floating-cart-empty' \| 'with-price' \| 'cart-with-count' \| 'payment' \| 'floating-profile' \| 'empty'` | Figma Active. The first five render BottomNav (`journey` = `travel`); `habits` is deprecated |
 | `items` | `{ icon, label }[]` | Home tabs. Default: اليوم, رحلتي, المحتوى, المتجر with the Nusuk icons |
 | `active` | `number` | Current home tab |
 | `title` | `string` | Line above the actions, `notes-1-regular` |
@@ -3975,7 +4005,8 @@ Everything that sits at the bottom of a phone screen: the home tab bar with Nusu
 | `side` | `string \| {icon, label, onClick}` | `actions`: Secondary LR icon button (74 × 48) beside the primary. Pass `label` |
 | `onPrimary` | `() => void` | |
 | `onSecondary` | `() => void` | |
-| `primary, secondary` | `string` | CTA labels |
+| `primary, secondary` | `string \| false` | CTA labels; `primary={false}` hides the CTA on Action & Input and Loading (Figma Primary Action, 6 Dec 2026) |
+| `children` | `node` | Action & Input: the Slot, in place of the field (6 Dec 2026) |
 | `total, people, more, action` | `…` | Cart and floating bars |
 | `price, fromLabel, quantity, progress` | `…` | with Price, Cart and Habits |
 | `actions, onList, listLabel` | `{icon,label,tone?,fate?,onClick}[], fn, string` | Selection (5 Dec 2026): the end group and the check-list button |
@@ -4158,6 +4189,8 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 
 **Figma source:** 🧭 Navigation › Toolbar (40 variants: Type [16] × Status × Light), read 8 November 2026. Built from `_Icon Block`, `_Search-bar`, `_DatePicker`, `_Profile`, `_Nusuk AI` and `Glass BG` (Foundation).
 
+**6 December 2026 ([🧭 Navigation › _Progress Bar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70242-10727) on .Building Blocks):** the progress bar has **6 steps** in 64 (was 3 in 90): each step done adds one half wave (3 Longing, round caps) from the reading start, alternating arch and dip, then 8 after it a straight 3 Pearl track (none on dark). Process uses it as drawn; Connected Shorts draws it at 1.5 (4.5 strokes), so «4 من 8» shows three half waves.
+
 **5 December 2026 ([🧭 Navigation › Toolbar](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=68392-24950), 24 types):** Landings / LoggedIn shows the account status under the greeting, a Default XS chip «حساب غير موثق» (`accountStatus`, `false` hides it). Landings / Search cycles suggestions after «ابحث عن» (Figma's Cycling-Text: «التمور»، «مياه زمزم»، «إحرام»… one at a time, moving up; held still with Reduce Motion; `suggestions`). Modal / Default draws no chip. Connected Shorts still has two forward arrows in Figma (F142).
 
 **24 November 2026 (Figma re-read):** new type **Connected Shorts** (`type="Connected Shorts"`, also `connected-shorts`): the stepper widget at the start, «4 من 8» in Headline 2 over the `_Progress Bar` (`step`, `steps`), and a glass group at the end with `cancel-01` and two `arrow-right-01`, as Figma draws them (`icons`, `labels` to override). Toolbar is now 24 types. Figma note: the two arrows are the same glyph; the DL Manager should say which is previous and which is next ([Figma](https://www.figma.com/design/7qHX6LqdotAU59Jr5UIsfw/?node-id=70356-11383)).
@@ -4195,7 +4228,7 @@ The top app bar. It is transparent and floats over the screen; controls sit on g
 | `backLabel, leadLabel, trailLabel, actionLabels, cartLabel` | `string, string[]` | Names for the icon buttons. Back, close, menu, support and cart are named already (Arabic; English with `lang="en"`); action icons read "إجراء 1", so pass `actionLabels` |
 | `tabs, activeTab` | `string[], number` | Glass tabs (`with-tabs`, `top-tabs`) |
 | `statusBar` | `boolean` | Draws the 62px iOS status bar, for mockups and decks only |
-| `step, steps` | `number` | Process: steps done, of `steps` (default 3) |
+| `step, steps` | `number` | Process: steps done, of `steps` (default 6 since 6 Dec 2026; was 3) |
 | `wallet, avatar, chip, timer, date, progress, people, nusukId, cartCount` | `…` | Content for the type that uses it |
 | `accountLabel` | `string` |  |
 | `categories` | `string[]` |  |

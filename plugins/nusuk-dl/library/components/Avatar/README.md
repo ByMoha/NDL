@@ -6,6 +6,8 @@ A person or account: initials, icon, picture or emoji, five sizes.
 
 **19 November 2026 (the DL Advisor's comments on the design system page):** Kind × Size × State as Figma has it: initials, icon (`kind: 'icon'`, `iconName`), picture (`src`) and emojis (`emoji`). An avatar without a picture can take a Quran colour (`color`: mint, sky, sand, rose, peach, orchid, citrine, fog, lavender). Previews use real photos wherever Figma has one.
 
+**7 December 2026 (Figma re-read):** initials follow the Avatar set again: XS `notes-1-regular` 14, SM `headline-2-regular` 20, MD `display-2-regular` 28, LG and XL `hero-regular` 48 (were 12 / 20 / 20 / 20 / 20). A resized SM scales with it (`px={38}` gives 18). The fit rule stays: the size shrinks so long initials never clip.
+
 ## Props
 
 | Prop | Type | Notes |

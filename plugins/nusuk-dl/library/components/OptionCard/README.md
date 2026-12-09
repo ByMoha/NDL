@@ -14,6 +14,8 @@ A choice or setting in a list: with an action, a counter, an icon on top, or a r
 
 **10 November 2026:** new type `product` (picture, name, quantity).
 
+**7 December 2026 (Figma re-read):** `top-icon` is 88 high: padding 12 / 18 and gap 20 between the icon and the text (was 92, padding 18, gap 12). Every other type re-measured and unchanged (78, Counter 80, Select 112, Requirement Item and Product 66).
+
 ## Props
 
 | Prop | Type | Notes |

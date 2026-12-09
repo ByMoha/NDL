@@ -1,5 +1,5 @@
 // NusukTokens.swift
-// Generated from tokens.json 3.12. Do not edit: change Figma, then the tokens, then run the release.
+// Generated from tokens.json 3.13. Do not edit: change Figma, then the tokens, then run the release.
 // Units: 1 Figma px = 1 pt. Lay out with leading and trailing, never left and right.
 // Drop shadows: NusukShadow. Glass BG and inset glass: DESIGN.md, module M8. Fonts: IBM Plex Sans Arabic, Light and Regular.
 
@@ -226,6 +226,8 @@ public enum NusukType {
     public static let notes1Regular = NusukTextStyle(size: 14, lineHeight: 17.92, weight: .regular)  // notes-1-regular
     public static let notes2Light = NusukTextStyle(size: 12, lineHeight: 15.36, weight: .light)  // notes-2-light
     public static let notes2Regular = NusukTextStyle(size: 12, lineHeight: 15.36, weight: .regular)  // notes-2-regular
+    public static let notesSubNoteLight = NusukTextStyle(size: 10, lineHeight: 12.8, weight: .light)  // notes-sub-note-light
+    public static let notesSubNoteRegular = NusukTextStyle(size: 10, lineHeight: 12.8, weight: .regular)  // notes-sub-note-regular
 }
 
 /// A drop-shadow layer as Figma draws it (Effects): offset, blur and spread in pt, colour with its alpha.

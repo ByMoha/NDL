@@ -6,6 +6,8 @@ The status of a request. 48 statuses with their colour and icon, exactly as Figm
 
 **24 November 2026 (Figma re-read, 49 variants):** `rejected` is «مرفوض» with `alert-02` (code had «مرفوضة» with `cancel-circle`). Figma added `Status49`, «مرفوضة» with `alert-02`; code accepts `status49` and `rejected-f` until the DL Manager names it.
 
+**7 December 2026 (Figma re-read):** Request Card Status has 49 statuses. Icons corrected to Figma: `past` → `calendar-remove-02`, `refund-failed` → `alert-02`, `rejected` and `rejected2` → `cancel-01`, `issuing-permits` → `hourglass`, `order-received` → `package-delivered` (new icon). `rejected2` («مرفوضة») is the Figma name for what was Status49; `rejected-f` and `status49` still work.
+
 ## Props
 
 | Prop | Type | Notes |

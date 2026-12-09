@@ -85,7 +85,8 @@
     "Foundation",
     "Media",
     "Misc",
-    "Payment"
+    "Payment",
+    "Tabs"
    ],
    "usedBy": [],
    "publishedLibrary": false
@@ -398,7 +399,8 @@
     "Foundation",
     "Icons",
     "Navigation",
-    "Switches"
+    "Switches",
+    "Tabs"
    ],
    "usedBy": [
     "Chat UI",
@@ -673,14 +675,21 @@
     "Icons"
    ],
    "usedBy": [
+    "App Assets",
     "Booking Experience",
     "Date & Time",
+    "Inputs",
     "Market",
     "Misc",
     "Navigation",
     "Payment"
    ],
-   "publishedLibrary": true
+   "publishedLibrary": true,
+   "pages": {
+    "Tabs (deprecated sets)": "2402:18252",
+    "Tabs — Final": "68837:1272"
+   },
+   "note": "7 Dec 2026: rebuilt on 🧩 Tabs — Final (Header Tabs, _Tab_Master_Status, _Tab_Master, _Number; local Tabs Setup / Tabs Colors aliasing Foundation). Old sets renamed «Deprecated / …»; every DL file moved to the new tabs."
   },
   "Templates-Patterns": {
    "key": "fIjmiUpwy5UE9KJ9aXfhrn",
@@ -764,6 +773,6 @@
    "publishedLibrary": true
   }
  },
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "inclusionRule": "Only the files listed here are DL files. A Figma file outside the Design System folder is not part of the DL until it is listed (DL Advisor, 5 Dec 2026)."
 }

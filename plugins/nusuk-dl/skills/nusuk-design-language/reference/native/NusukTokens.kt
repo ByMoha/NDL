@@ -1,5 +1,5 @@
 // NusukTokens.kt
-// Generated from tokens.json 3.12. Do not edit: change Figma, then the tokens, then run the release.
+// Generated from tokens.json 3.13. Do not edit: change Figma, then the tokens, then run the release.
 // Units: 1 Figma px = 1 dp; text sizes are sp. Lay out with start and end, never left and right.
 // Drop shadows: NusukShadow. Glass BG and inset glass: DESIGN.md, module M8. Fonts: IBM Plex Sans Arabic, Light and Regular.
 
@@ -228,6 +228,8 @@ object NusukType {
     val Notes1Regular = TextStyle(fontSize = 14.sp, lineHeight = 17.92.sp, fontWeight = FontWeight.Normal)  // notes-1-regular
     val Notes2Light = TextStyle(fontSize = 12.sp, lineHeight = 15.36.sp, fontWeight = FontWeight.Light)  // notes-2-light
     val Notes2Regular = TextStyle(fontSize = 12.sp, lineHeight = 15.36.sp, fontWeight = FontWeight.Normal)  // notes-2-regular
+    val NotesSubNoteLight = TextStyle(fontSize = 10.sp, lineHeight = 12.8.sp, fontWeight = FontWeight.Light)  // notes-sub-note-light
+    val NotesSubNoteRegular = TextStyle(fontSize = 10.sp, lineHeight = 12.8.sp, fontWeight = FontWeight.Normal)  // notes-sub-note-regular
 }
 
 /** A drop-shadow layer as Figma draws it: offset, blur and spread in dp, colour with its alpha.
