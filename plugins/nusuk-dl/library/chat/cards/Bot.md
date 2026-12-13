@@ -1,9 +1,9 @@
 # Bot  ·  *Proposed*
 
-Nusuk Bot avatar: Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 Nusuk Companion), live eyes or one of 16 _Eyes expressions. DL source: 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ); 💬 Chat UI keeps local copies.
+Bilal, the Nusuk companion (was Nusuk Bot; NusukChat.Bilal): Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 Nusuk Companion), live eyes or one of 16 _Eyes expressions. DL source: 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ); 💬 Chat UI keeps local copies.
 
 **Status:** Proposed as a new DL component.  
-**Figma source:** 🧑‍🚀 Nusuk Companion › Nusuk Bot · _Eyes · _Eye (DL source); 💬 Chat UI keeps local copies (Location=Makkah 80559:28820, Madina 80559:28823, _Eyes 80559:28826) — Type=Makkah (DL) `72465:50` · Type=Madina (DL) `72465:53` · Type=Muslim (DL) `72465:97` · _Eyes (DL, 16 expressions) `72465:56` · _Eye (DL, 15 shapes) `72492:65`.  
+**Figma source:** 🧑‍🚀 Nusuk Companion › Bilal (was Nusuk Bot) · _Eyes · _Eye (DL source); 💬 Chat UI keeps local copies named Nusuk Bot (Location=Makkah 80559:28820, Madina 80559:28823, _Eyes 80559:28826) — Type=Makkah (DL) `72465:50` · Type=Madina (DL) `72465:53` · Type=Muslim (DL) `72465:97` · _Eyes (DL, 16 expressions) `72465:56` · _Eye (DL, 15 shapes) `72492:65`.  
 **Code today:** `NusukChat.Bot` in nk-chat.js (built with: Gold body = surface-longing → surface-shade-4 (gold) · green body #288A42 → #E0FAD1 (not DL tokens) · glow + 4px layer blur · ⚠ section "Beta – Do Not Use").
 
 ## Props

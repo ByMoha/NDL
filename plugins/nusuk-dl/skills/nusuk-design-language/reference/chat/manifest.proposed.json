@@ -4,7 +4,7 @@
  "namespace": "NusukChat",
  "status": "proposed",
  "date": "2026-11-12",
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "counts": {
   "variant": 26,
   "new": 36,
@@ -484,11 +484,11 @@
    "status": "new",
    "dlTarget": null,
    "group": "Nusuk AI",
-   "summary": "Nusuk Bot message (Companion): insight (bot 24, Ivory bubble, Light Body 2) or pill (bot 16, Ivory bubble, Notes 2). Gradient text and pill tint removed in Figma 6 Dec 2026.",
+   "summary": "Bilal message (Bilal Messages; NusukChat.BilalNote): insight (bot 24, Ivory bubble, Light Body 2) or pill (bot 16, Ivory bubble, Notes 2). Gradient text and pill tint removed in Figma 6 Dec 2026.",
    "figma": {
     "file": "b2JRq5iuFo8rvl354ggpjR",
     "library": "💬 Chat UI",
-    "component": "Nusuk Bot Messages (DL: 🧑‍🚀 Nusuk Companion 72526:538)",
+    "component": "Bilal Messages (was Nusuk Bot Messages; DL: 🧑‍🚀 Nusuk Companion 72526:538)",
     "nodes": {
      "DL · Makkah insight": "72526:539",
      "DL · Madina insight": "72526:543",
@@ -509,11 +509,11 @@
    "status": "new",
    "dlTarget": null,
    "group": "Nusuk AI",
-   "summary": "Nusuk Bot avatar: Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 Nusuk Companion), live eyes or one of 16 _Eyes expressions. DL source: 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ); 💬 Chat UI keeps local copies.",
+   "summary": "Bilal, the Nusuk companion (was Nusuk Bot; NusukChat.Bilal): Makkah, Madinah and Muslim (8-point star, new in 🧑‍🚀 Nusuk Companion), live eyes or one of 16 _Eyes expressions. DL source: 🧑‍🚀 Nusuk Companion (YGxfKOOJZt2WjLGE0AaAnZ); 💬 Chat UI keeps local copies.",
    "figma": {
     "file": "YGxfKOOJZt2WjLGE0AaAnZ",
     "library": "🧑‍🚀 Nusuk Companion",
-    "component": "Nusuk Bot · _Eyes · _Eye (DL source); 💬 Chat UI keeps local copies (Location=Makkah 80559:28820, Madina 80559:28823, _Eyes 80559:28826)",
+    "component": "Bilal (was Nusuk Bot) · _Eyes · _Eye (DL source); 💬 Chat UI keeps local copies named Nusuk Bot (Location=Makkah 80559:28820, Madina 80559:28823, _Eyes 80559:28826)",
     "nodes": {
      "Type=Makkah (DL)": "72465:50",
      "Type=Madina (DL)": "72465:53",

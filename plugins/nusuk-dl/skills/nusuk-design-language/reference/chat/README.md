@@ -1,6 +1,6 @@
 # Nusuk AI chat · a skill aspect of the Nusuk DL
 
-**Version:** NusukChat 2.12.0 on DL 3.12 (9 December 2026: the 19 conversation flows; 6 December: the Nusuk Companion DL file — Muslim bot and 16 expressions; Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (26 sets, 159 variants, 3 masters)
+**Version:** NusukChat 2.13.0 on DL 3.12 (13 December 2026: the companion is Bilal, Figma watch on both files; 9 December 2026: the 19 conversation flows; 6 December: the Nusuk Companion DL file — Muslim bot and 16 expressions; Companion bot messages, Screen closure, Search Country and City; 1 December: the DL's new name, NDL; 26 November: Closure; 25 November: Mixed, Loading Text, tab bar actions, Badge) · **Status:** Proposed lane · **Rules:** DESIGN.md › M9C · **Figma:** [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (26 sets, 159 variants, 3 masters)
 
 ## When to open this folder
 Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot, OTP, password, mobile, gender, passport, border number, IBAN, face scan), the conversation flows that update a pilgrim's data (Nafath, email and phone codes, name, ID, date of birth, nationality, travel document, bank details, identity and photo, document OCR), the AI tab bar (default, text, typing, recording, recorded, responding, limit reached), the Nusuk Bot and its notes, booking tickets, hotel and flight cards, location guides and option lists.
@@ -8,6 +8,7 @@ Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot,
 ## Files
 | File | What it is |
 |---|---|
+| `figma-watch/` | Change capture for 💬 Chat UI and 🧑‍🚀 Nusuk Companion: `fingerprint.js`, `baseline.json`, `diff.py`, `README.md` |
 | `components.md` | The 66 exports: status (dl / variant / new), DL parent, Figma set and node ids, props |
 | `nk-chat.js`, `nk-chat.css`, `nk-chat.tokens.css` | The code (`window.NusukChat`), built on `window.NDL` |
 | `manifest.proposed.json` | Machine-readable list of the same 66 exports |
@@ -36,6 +37,13 @@ Any work on the Nusuk AI chat: a bot answer, a question in the chat (date, slot,
 <script src="components/bundle.js"></script>
 <script src="chat/nk-chat.js"></script>
 ```
+
+## Bilal and the Figma watch (2.13.0, 13 December)
+- **Bilal:** the Nusuk companion character is named **Bilal** (بلال). In [🧑‍🚀 Nusuk Companion](https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/Nusuk-Companion?node-id=2402-18252) the sets are now **Bilal** (72465:49, was Nusuk Bot) and **Bilal Messages** (72526:538, was Nusuk Bot Messages); node ids did not change. Code: `NusukChat.Bilal` = `Bot`, `NusukChat.BilalNote` = `BotNote` (the old names keep working), `NusukChat.CHARACTER` holds the name and node ids, and the avatar's accessible name is «بلال» / “Bilal” (was «نسك AI»; pass `label` to override).
+- **Companion file layout:** 👾 Companion Details now holds only the components; the expression sheet, playground and the 16 use-case screens moved to a new 🛝 Playground page (72565:16301).
+- **Chat UI:** Screen closure icons gained Type=Disability (80959:18059) → `CLOSURE_ICONS.disability` (`assets/closure/disability.png`). Chat UI still keeps local copies named Nusuk Bot (80559:*, 160 instances).
+- **One lane, always current:** 💬 Chat UI and 🧑‍🚀 Nusuk Companion are watched together. `figma-watch/` holds `fingerprint.js` (hashes every component and top-level frame, so edits to existing layers are caught), `baseline.json` (the accepted state, 13 December) and `diff.py` (the change report). A daily scheduled check compares both files with the baseline and runs the full pass when anything changed; see `figma-watch/README.md`.
+- Migration `migrations/2026-12-13-nusuk-chat-bilal.json`.
 
 ## Conversation flows (2.12.0, 9 December)
 - **Source:** the 19 `_Chat …` sets on [💬 Chat UI](https://www.figma.com/design/b2JRq5iuFo8rvl354ggpjR/?node-id=2402-18252) (80773:*, 104 variants), read on 9 December 2026 and coded on Moha's request.

@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-13",
+ "name": "NusukChat 2.13.0: the Nusuk companion is Bilal; Disability closure icon; Figma watch",
+ "status": "proposed",
+ "figma": "https://www.figma.com/design/YGxfKOOJZt2WjLGE0AaAnZ/Nusuk-Companion?node-id=2402-18252",
+ "source": "The DL Advisor renamed the Nusuk companion character to Bilal (13 Dec 2026) and asked that every update in 🧑‍🚀 Nusuk Companion and 💬 Chat UI be captured from now on.",
+ "chat": {
+  "version": {
+   "from": "2.12.0",
+   "to": "2.13.0"
+  },
+  "changed": [
+   {
+    "component": "Bot",
+    "change": "The character is Bilal (بلال). DL: Bilal 72465:49 (was Nusuk Bot). Accessible name «بلال» / Bilal (was «نسك AI»). NusukChat.Bilal is the same component; Bot stays for compatibility."
+   },
+   {
+    "component": "BotNote",
+    "change": "DL: Bilal Messages 72526:538 (was Nusuk Bot Messages). NusukChat.BilalNote is the same component."
+   },
+   {
+    "component": "ScreenClosure",
+    "change": "CLOSURE_ICONS.disability added from Screen closure icons › Type=Disability (80959:18059, Chat UI 12 Dec 2026); the Screen closure itself still uses permit, clock, calendar and person."
+   }
+  ],
+  "added": [
+   {
+    "component": "CHARACTER",
+    "what": "NusukChat.CHARACTER = { en: 'Bilal', ar: 'بلال', file, set, messages, eyes, eye, bg } — the name and DL node ids in one place."
+   },
+   {
+    "component": "figma-watch",
+    "what": "fingerprint.js, baseline.json and diff.py: every component and top-level frame of both Figma files is hashed so edits to existing layers are caught; a daily scheduled check runs it."
+   }
+  ]
+ },
+ "openDL": [
+  "Figma: 💬 Chat UI still has local copies named Nusuk Bot / Nusuk Bot Messages / _Eyes (80559:*, 160 instances) instead of instances of Bilal from 🧑‍🚀 Nusuk Companion.",
+  "Figma: the Companion file is still not a published library, which is why the copies exist.",
+  "Figma: Bilal Messages variants keep placeholder names (Property 1=Default/Variant2-4); _Eyes keeps Expression10.",
+  "Figma: Screen closure icons Type=Time and Type=Location are in the set but unused and not yet in code."
+ ],
+ "native": {
+  "ios": "Rename the Swift type or add `typealias Bilal = NusukBot`; accessibilityLabel \"بلال\" / \"Bilal\".",
+  "android": "Rename the composable or add `@Composable fun Bilal(...) = NusukBot(...)`; contentDescription \"بلال\" / \"Bilal\"."
+ },
+ "tokens": {
+  "added": [],
+  "changed": [],
+  "removed": []
+ },
+ "breaking": [
+  "The bot's default accessible name changes from «نسك AI» to «بلال». Pass label to keep the old one."
+ ]
+}
